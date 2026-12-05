@@ -1,0 +1,6021 @@
+{
+  "id": "pathophysiology-exam-5-standard",
+  "course": "Pathophysiology",
+  "examNumber": "Exam 5",
+  "practiceName": "Exam 5 — 140-question practice bank",
+  "blueprint": {
+    "total": 50,
+    "topics": {
+      "Skin and Ortho": 25,
+      "Rheumatic and Reproductive/STI": 15
+    },
+    "subtopics": {
+      "Skin and Ortho": {
+        "Cellulitis": 2,
+        "Dermatitis": 1,
+        "Varicella-Zoster": 2,
+        "Melanoma": 1,
+        "Pressure Ulcers": 5,
+        "Burns": 4,
+        "Strains & Sprains": 1,
+        "Fractures": 6,
+        "Osteomyelitis": 1,
+        "Osteoporosis": 2
+      },
+      "Rheumatic and Reproductive/STI": {
+        "Arthritis": 3,
+        "STIs": 6,
+        "Male Reproductive Disorders": 3,
+        "Female Reproductive Disorders": 3
+      }
+    },
+    "baseTotal": 40,
+    "mixedExtra": 10,
+    "standardLabel": "Standard Exam (50 questions)",
+    "types": {
+      "sata": {
+        "min": 3,
+        "max": 8
+      },
+      "select-n": {
+        "min": 2,
+        "max": 6
+      },
+      "ordering": {
+        "min": 1,
+        "max": 3
+      },
+      "matching": {
+        "min": 2,
+        "max": 5
+      },
+      "provider-order": {
+        "min": 1,
+        "max": 3
+      },
+      "mcq": {
+        "min": 26,
+        "max": 50
+      }
+    }
+  },
+  "references": [
+    {
+      "name": "Exam 5 Worksheet Answers.pdf",
+      "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf"
+    },
+    {
+      "name": "Skin Chart.pdf",
+      "path": "Pathophysiology/Exam%205/Skin%20Chart.pdf"
+    },
+    {
+      "name": "Week 12 Questions.pdf",
+      "path": "Pathophysiology/Exam%205/Week%2012%20Questions.pdf"
+    },
+    {
+      "name": "Burn Table.pdf",
+      "path": "Pathophysiology/Exam%205/Burn%20Table.pdf"
+    },
+    {
+      "name": "Exam 5 Terms to Know.pdf",
+      "path": "Pathophysiology/Exam%205/Exam%205%20Terms%20to%20Know.pdf"
+    },
+    {
+      "name": "3140_11_Disorders of Musculoskeletal Function- Trauma, Infection, Neoplasms.pdf",
+      "path": "Pathophysiology/Exam%205/3140_11_Disorders%20of%20Musculoskeletal%20Function-%20Trauma%2C%20Infection%2C%20Neoplasms.pdf"
+    },
+    {
+      "name": "3140_12_Disorders of Musculoskeletal Function.pdf",
+      "path": "Pathophysiology/Exam%205/3140_12_Disorders%20of%20Musculoskeletal%20Function.pdf"
+    },
+    {
+      "name": "STI Chart.pdf",
+      "path": "Pathophysiology/Exam%205/STI%20Chart.pdf"
+    },
+    {
+      "name": "3140_10_Disorders of the Male Reproductive System.pdf",
+      "path": "Pathophysiology/Exam%205/3140_10_Disorders%20of%20the%20Male%20Reproductive%20System.pdf"
+    },
+    {
+      "name": "3140_10_Disorders of the Female Reproductive System.pdf",
+      "path": "Pathophysiology/Exam%205/3140_10_Disorders%20of%20the%20Female%20Reproductive%20System.pdf"
+    }
+  ],
+  "questions": [
+    {
+      "id": "patho-e5-001",
+      "topic": "Skin and Ortho",
+      "subtopic": "Cellulitis",
+      "stem": "An adult with a fissure between the toes develops a spreading area of warm, tender erythema on the lower leg. Which process best explains these findings?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 1
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o3",
+          "text": "Pressure-related tissue ischemia over a bony prominence"
+        },
+        {
+          "id": "o0",
+          "text": "Infection involving the dermis and subcutaneous tissue"
+        },
+        {
+          "id": "o1",
+          "text": "Inflammation confined to an intact epidermal surface"
+        },
+        {
+          "id": "o2",
+          "text": "Viral reactivation within a sensory ganglion"
+        }
+      ],
+      "rationale": "A skin break provides entry for a deep bacterial infection.",
+      "optionRationales": {
+        "o0": "A skin break provides entry for a deep bacterial infection.",
+        "o1": "Dermatitis can be superficial and pruritic, but the spreading warmth and tenderness favor infection.",
+        "o2": "VZV typically causes vesicles, often in a dermatomal pattern when reactivated.",
+        "o3": "A pressure injury is linked to sustained pressure, which is not described."
+      }
+    },
+    {
+      "id": "patho-e5-002",
+      "topic": "Skin and Ortho",
+      "subtopic": "Cellulitis",
+      "stem": "Which history increases concern for cellulitis when a client has a new lower-leg wound?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 1
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o2",
+          "text": "A remote healed wrist sprain"
+        },
+        {
+          "id": "o3",
+          "text": "A family history of melanoma without current lesions"
+        },
+        {
+          "id": "o0",
+          "text": "Diabetes with impaired wound healing"
+        },
+        {
+          "id": "o1",
+          "text": "Seasonal allergic rhinitis without skin injury"
+        }
+      ],
+      "rationale": "Diabetes is a listed risk factor for cellulitis.",
+      "optionRationales": {
+        "o0": "Diabetes is a listed risk factor for cellulitis.",
+        "o1": "Allergic rhinitis is associated with atopy, not this infection risk.",
+        "o2": "A healed sprain does not explain increased susceptibility at the wound.",
+        "o3": "Melanoma risk does not establish susceptibility to bacterial skin infection."
+      }
+    },
+    {
+      "id": "patho-e5-003",
+      "topic": "Skin and Ortho",
+      "subtopic": "Cellulitis",
+      "stem": "A client reports red streaks extending proximally from an infected area on the forearm. What is the nurse's best interpretation?",
+      "source": {
+        "name": "Skin Chart.pdf",
+        "path": "Pathophysiology/Exam%205/Skin%20Chart.pdf",
+        "page": 2
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o1",
+          "text": "The streaks establish that the wound is healing normally"
+        },
+        {
+          "id": "o2",
+          "text": "The streaks identify a superficial first-degree burn"
+        },
+        {
+          "id": "o3",
+          "text": "The finding establishes an inherited allergic disorder"
+        },
+        {
+          "id": "o0",
+          "text": "The infection may be extending and warrants prompt reassessment"
+        }
+      ],
+      "rationale": "The skin chart associates proximal red streaks with cellulitis and spread of infection.",
+      "optionRationales": {
+        "o0": "The skin chart associates proximal red streaks with cellulitis and spread of infection.",
+        "o1": "Normal healing does not explain new proximal erythema.",
+        "o2": "A thermal exposure and superficial burn pattern are absent.",
+        "o3": "Atopy does not cause this progression from an infected wound."
+      }
+    },
+    {
+      "id": "patho-e5-004",
+      "topic": "Skin and Ortho",
+      "subtopic": "Cellulitis",
+      "stem": "A client has unilateral leg erythema. Which additional assessment findings support cellulitis? Select all that apply.",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 1
+      },
+      "approved": true,
+      "type": "sata",
+      "correct": [
+        "o0",
+        "o1",
+        "o2"
+      ],
+      "options": [
+        {
+          "id": "o0",
+          "text": "Localized warmth"
+        },
+        {
+          "id": "o1",
+          "text": "Edema"
+        },
+        {
+          "id": "o2",
+          "text": "Tenderness"
+        },
+        {
+          "id": "o3",
+          "text": "A painless changing pigmented mole"
+        },
+        {
+          "id": "o4",
+          "text": "Grouped vesicles limited to a dermatome"
+        }
+      ],
+      "rationale": "Warmth, swelling, and pain are typical local findings in cellulitis.",
+      "optionRationales": {
+        "o0": "Warmth, swelling, and pain are typical local findings in cellulitis.",
+        "o1": "Warmth, swelling, and pain are typical local findings in cellulitis.",
+        "o2": "Warmth, swelling, and pain are typical local findings in cellulitis.",
+        "o3": "A changing pigmented lesion suggests a different skin process.",
+        "o4": "Dermatomal vesicles suggest herpes zoster."
+      }
+    },
+    {
+      "id": "patho-e5-005",
+      "topic": "Skin and Ortho",
+      "subtopic": "Cellulitis",
+      "stem": "Which client has the greatest combination of worksheet-listed risks for cellulitis?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 1
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o0",
+          "text": "A client with diabetes, peripheral vascular disease, and a foot ulcer"
+        },
+        {
+          "id": "o1",
+          "text": "A client with allergic rhinitis and intact skin"
+        },
+        {
+          "id": "o2",
+          "text": "A client with a family history of melanoma and no open lesions"
+        },
+        {
+          "id": "o3",
+          "text": "A client with a healed fracture and normal circulation"
+        }
+      ],
+      "rationale": "Diabetes, impaired peripheral circulation, and a skin break support infection risk.",
+      "optionRationales": {
+        "o0": "Diabetes, impaired peripheral circulation, and a skin break support infection risk.",
+        "o1": "Atopy is linked to dermatitis and does not provide the same combination of infection risks.",
+        "o2": "Family history concerns melanoma risk.",
+        "o3": "A healed fracture with normal circulation does not create the listed risks."
+      }
+    },
+    {
+      "id": "patho-e5-006",
+      "topic": "Skin and Ortho",
+      "subtopic": "Cellulitis",
+      "stem": "Which organisms are identified in the skin chart as common causes of cellulitis?",
+      "source": {
+        "name": "Skin Chart.pdf",
+        "path": "Pathophysiology/Exam%205/Skin%20Chart.pdf",
+        "page": 2
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o3",
+          "text": "Candida species and dermatophytes"
+        },
+        {
+          "id": "o0",
+          "text": "Staphylococcus aureus and Streptococcus species"
+        },
+        {
+          "id": "o1",
+          "text": "Varicella-zoster virus and herpes simplex virus"
+        },
+        {
+          "id": "o2",
+          "text": "Human papillomavirus and Trichomonas vaginalis"
+        }
+      ],
+      "rationale": "The chart lists staphylococcal and streptococcal bacterial infection.",
+      "optionRationales": {
+        "o0": "The chart lists staphylococcal and streptococcal bacterial infection.",
+        "o1": "These viruses produce different lesion patterns.",
+        "o2": "These organisms are associated with other infections in the supplied materials.",
+        "o3": "These are fungal organisms, not the listed usual causes of cellulitis."
+      }
+    },
+    {
+      "id": "patho-e5-007",
+      "topic": "Skin and Ortho",
+      "subtopic": "Cellulitis",
+      "stem": "A nurse is evaluating a client after treatment for cellulitis. Which trend best supports improvement in the local inflammatory findings?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 1
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o2",
+          "text": "An expanding area of tender erythema"
+        },
+        {
+          "id": "o3",
+          "text": "Increasing edema with greater pain"
+        },
+        {
+          "id": "o0",
+          "text": "Less warmth, tenderness, and swelling in the affected area"
+        },
+        {
+          "id": "o1",
+          "text": "New proximal red streaks despite less itching"
+        }
+      ],
+      "rationale": "Decreasing local warmth, pain, and edema suggests improvement.",
+      "optionRationales": {
+        "o0": "Decreasing local warmth, pain, and edema suggests improvement.",
+        "o1": "New streaking suggests extension.",
+        "o2": "An expanding tender area suggests worsening.",
+        "o3": "Increasing edema and pain do not indicate improvement."
+      }
+    },
+    {
+      "id": "patho-e5-008",
+      "topic": "Skin and Ortho",
+      "subtopic": "Cellulitis",
+      "stem": "A client with peripheral vascular disease asks why a small skin wound needs attention. Which explanation best connects the history to cellulitis risk?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 1
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o2",
+          "text": "Peripheral vascular disease directly reactivates VZV"
+        },
+        {
+          "id": "o3",
+          "text": "Impaired circulation converts a wound into an allergic reaction"
+        },
+        {
+          "id": "o0",
+          "text": "Poor circulation can reduce tissue defenses and healing around a skin break"
+        },
+        {
+          "id": "o1",
+          "text": "Poor circulation makes bacteria unable to enter the skin"
+        }
+      ],
+      "rationale": "The worksheet and skin chart link restricted circulation with cellulitis risk.",
+      "optionRationales": {
+        "o0": "The worksheet and skin chart link restricted circulation with cellulitis risk.",
+        "o1": "Restricted circulation does not prevent bacterial entry.",
+        "o2": "VZV reactivation is a separate process.",
+        "o3": "An allergic reaction is not the mechanism of bacterial infection."
+      }
+    },
+    {
+      "id": "patho-e5-009",
+      "topic": "Skin and Ortho",
+      "subtopic": "Cellulitis",
+      "stem": "Select exactly three local findings expected with cellulitis.",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 1
+      },
+      "approved": true,
+      "type": "select-n",
+      "selectCount": 3,
+      "correct": [
+        "o0",
+        "o1",
+        "o2"
+      ],
+      "options": [
+        {
+          "id": "o5",
+          "text": "A dry intact area without inflammation"
+        },
+        {
+          "id": "o0",
+          "text": "Erythema"
+        },
+        {
+          "id": "o1",
+          "text": "Warmth"
+        },
+        {
+          "id": "o2",
+          "text": "Pain"
+        },
+        {
+          "id": "o3",
+          "text": "Cool painless skin"
+        },
+        {
+          "id": "o4",
+          "text": "A changing irregularly colored mole"
+        }
+      ],
+      "rationale": "Redness, warmth, and pain are expected inflammatory findings.",
+      "optionRationales": {
+        "o0": "Redness, warmth, and pain are expected inflammatory findings.",
+        "o1": "Redness, warmth, and pain are expected inflammatory findings.",
+        "o2": "Redness, warmth, and pain are expected inflammatory findings.",
+        "o3": "Cool painless skin does not match this pattern.",
+        "o4": "Pigment change suggests a different concern.",
+        "o5": "Absence of inflammation does not support cellulitis."
+      }
+    },
+    {
+      "id": "patho-e5-010",
+      "topic": "Skin and Ortho",
+      "subtopic": "Cellulitis",
+      "stem": "The provider requests reassessment of the leg's erythema, warmth, edema, and pain. Which statements correctly interpret the request? Select all that apply.",
+      "source": {
+        "name": "Skin Chart.pdf",
+        "path": "Pathophysiology/Exam%205/Skin%20Chart.pdf",
+        "page": 2
+      },
+      "approved": true,
+      "type": "sata",
+      "correct": [
+        "o0",
+        "o1"
+      ],
+      "options": [
+        {
+          "id": "o0",
+          "text": "These assessments track the local inflammatory response"
+        },
+        {
+          "id": "o1",
+          "text": "Increasing pain and expanding erythema warrant a report"
+        },
+        {
+          "id": "o2",
+          "text": "A decrease in itching alone establishes resolution"
+        },
+        {
+          "id": "o3",
+          "text": "The absence of visible vesicles rules out a bacterial skin infection"
+        }
+      ],
+      "rationale": "The ordered findings help monitor progression or improvement of cellulitis.",
+      "optionRationales": {
+        "o0": "The ordered findings help monitor progression or improvement of cellulitis.",
+        "o1": "The ordered findings help monitor progression or improvement of cellulitis.",
+        "o2": "Itching alone does not assess the full inflammatory pattern.",
+        "o3": "Cellulitis need not produce vesicles."
+      },
+      "exhibit": {
+        "title": "Provider assessment request",
+        "text": "Reassess and report the affected area’s erythema, warmth, edema, and pain."
+      }
+    },
+    {
+      "id": "patho-e5-011",
+      "topic": "Skin and Ortho",
+      "subtopic": "Dermatitis",
+      "stem": "An itchy erythematous rash develops where a new adhesive touched the skin. Which mechanism best fits allergic contact dermatitis?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 1
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o3",
+          "text": "Pressure-related tissue ischemia"
+        },
+        {
+          "id": "o0",
+          "text": "Delayed type IV hypersensitivity"
+        },
+        {
+          "id": "o1",
+          "text": "Bacterial invasion of deep subcutaneous tissue"
+        },
+        {
+          "id": "o2",
+          "text": "Reactivation of VZV in a dorsal root ganglion"
+        }
+      ],
+      "rationale": "The worksheet describes allergic contact dermatitis as type IV hypersensitivity.",
+      "optionRationales": {
+        "o0": "The worksheet describes allergic contact dermatitis as type IV hypersensitivity.",
+        "o1": "Deep bacterial invasion fits cellulitis.",
+        "o2": "VZV reactivation produces shingles.",
+        "o3": "The exposure pattern supports a reaction to contact rather than pressure."
+      }
+    },
+    {
+      "id": "patho-e5-012",
+      "topic": "Skin and Ortho",
+      "subtopic": "Dermatitis",
+      "stem": "A client with eczema also has asthma and allergic rhinitis. What link is described in the course chart?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 1
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o3",
+          "text": "An infection caused by a latent herpes virus"
+        },
+        {
+          "id": "o0",
+          "text": "An inherited tendency toward allergic responses"
+        },
+        {
+          "id": "o1",
+          "text": "A bacterial infection spreading from the respiratory tract"
+        },
+        {
+          "id": "o2",
+          "text": "An injury caused by sustained pressure"
+        }
+      ],
+      "rationale": "Atopic dermatitis is associated with an atopic tendency and this allergic triad.",
+      "optionRationales": {
+        "o0": "Atopic dermatitis is associated with an atopic tendency and this allergic triad.",
+        "o1": "The pattern does not establish bacterial spread.",
+        "o2": "Pressure injury has a different mechanism.",
+        "o3": "Eczema is not a herpes reactivation."
+      }
+    },
+    {
+      "id": "patho-e5-013",
+      "topic": "Skin and Ortho",
+      "subtopic": "Dermatitis",
+      "stem": "Which finding is most consistent with dermatitis?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 1
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o2",
+          "text": "A painless chancre"
+        },
+        {
+          "id": "o3",
+          "text": "Deep tissue loss with exposed tendon"
+        },
+        {
+          "id": "o0",
+          "text": "Pruritic erythema with small vesicles"
+        },
+        {
+          "id": "o1",
+          "text": "A shortened externally rotated leg"
+        }
+      ],
+      "rationale": "Pruritus, erythema, vesicles, and mild edema are listed manifestations.",
+      "optionRationales": {
+        "o0": "Pruritus, erythema, vesicles, and mild edema are listed manifestations.",
+        "o1": "The leg finding suggests fracture.",
+        "o2": "A chancre is associated with primary syphilis.",
+        "o3": "Exposed tendon describes a deep pressure injury."
+      }
+    },
+    {
+      "id": "patho-e5-014",
+      "topic": "Skin and Ortho",
+      "subtopic": "Dermatitis",
+      "stem": "Which history most directly supports contact dermatitis over atopic dermatitis?",
+      "source": {
+        "name": "Skin Chart.pdf",
+        "path": "Pathophysiology/Exam%205/Skin%20Chart.pdf",
+        "page": 1
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o1",
+          "text": "Recurrent eczema with asthma"
+        },
+        {
+          "id": "o2",
+          "text": "A long history of allergic rhinitis and flexural rash"
+        },
+        {
+          "id": "o3",
+          "text": "An inherited tendency toward allergic skin reactions"
+        },
+        {
+          "id": "o0",
+          "text": "A localized rash following exposure to a new topical product"
+        }
+      ],
+      "rationale": "A direct exposure pattern supports contact dermatitis.",
+      "optionRationales": {
+        "o0": "A direct exposure pattern supports contact dermatitis.",
+        "o1": "Asthma with eczema supports atopy.",
+        "o2": "This pattern supports atopic dermatitis.",
+        "o3": "An inherited tendency describes atopy."
+      }
+    },
+    {
+      "id": "patho-e5-015",
+      "topic": "Skin and Ortho",
+      "subtopic": "Dermatitis",
+      "stem": "A patient asks whether dermatitis means a bacterial infection. Which explanation is accurate?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 1
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o0",
+          "text": "Dermatitis means skin inflammation and may arise from hypersensitivity"
+        },
+        {
+          "id": "o1",
+          "text": "Dermatitis specifically means infection of subcutaneous tissue"
+        },
+        {
+          "id": "o2",
+          "text": "Dermatitis means reactivation of a sensory nerve virus"
+        },
+        {
+          "id": "o3",
+          "text": "Dermatitis identifies malignant pigment-producing cells"
+        }
+      ],
+      "rationale": "The worksheet defines dermatitis as inflammation of skin.",
+      "optionRationales": {
+        "o0": "The worksheet defines dermatitis as inflammation of skin.",
+        "o1": "Deep skin infection describes cellulitis.",
+        "o2": "VZV reactivation describes shingles.",
+        "o3": "Melanoma is a separate neoplastic process."
+      }
+    },
+    {
+      "id": "patho-e5-016",
+      "topic": "Skin and Ortho",
+      "subtopic": "Dermatitis",
+      "stem": "Select exactly two features associated with atopic dermatitis in the supplied chart.",
+      "source": {
+        "name": "Skin Chart.pdf",
+        "path": "Pathophysiology/Exam%205/Skin%20Chart.pdf",
+        "page": 1
+      },
+      "approved": true,
+      "type": "select-n",
+      "selectCount": 2,
+      "correct": [
+        "o0",
+        "o1"
+      ],
+      "options": [
+        {
+          "id": "o0",
+          "text": "Recurrent eczema"
+        },
+        {
+          "id": "o1",
+          "text": "Association with asthma or allergic rhinitis"
+        },
+        {
+          "id": "o2",
+          "text": "A twisted spermatic cord"
+        },
+        {
+          "id": "o3",
+          "text": "A painless genital chancre"
+        },
+        {
+          "id": "o4",
+          "text": "Exposed bone in a wound"
+        }
+      ],
+      "rationale": "Eczema and the allergic triad fit atopic dermatitis.",
+      "optionRationales": {
+        "o0": "Eczema and the allergic triad fit atopic dermatitis.",
+        "o1": "Eczema and the allergic triad fit atopic dermatitis.",
+        "o2": "Torsion affects testicular blood flow.",
+        "o3": "A chancre points to syphilis.",
+        "o4": "Exposed bone identifies deep tissue damage."
+      }
+    },
+    {
+      "id": "patho-e5-017",
+      "topic": "Skin and Ortho",
+      "subtopic": "Dermatitis",
+      "stem": "A nurse compares contact and atopic dermatitis. Which statement is supported by the worksheet?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 1
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o3",
+          "text": "Both are stages of melanoma"
+        },
+        {
+          "id": "o0",
+          "text": "Both can produce itchy inflammatory skin changes"
+        },
+        {
+          "id": "o1",
+          "text": "Both are caused by Staphylococcus aureus"
+        },
+        {
+          "id": "o2",
+          "text": "Both require VZV reactivation"
+        }
+      ],
+      "rationale": "Both are inflammatory skin disorders that can itch.",
+      "optionRationales": {
+        "o0": "Both are inflammatory skin disorders that can itch.",
+        "o1": "Bacterial infection is not their defining cause.",
+        "o2": "VZV causes chickenpox and shingles.",
+        "o3": "They are not stages of skin cancer."
+      }
+    },
+    {
+      "id": "patho-e5-018",
+      "topic": "Skin and Ortho",
+      "subtopic": "Dermatitis",
+      "stem": "A child has chronic itchy flexural lesions and a family history of allergic disease. Which diagnosis best fits the history?",
+      "source": {
+        "name": "Skin Chart.pdf",
+        "path": "Pathophysiology/Exam%205/Skin%20Chart.pdf",
+        "page": 1
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o2",
+          "text": "Herpes zoster"
+        },
+        {
+          "id": "o3",
+          "text": "Malignant melanoma"
+        },
+        {
+          "id": "o0",
+          "text": "Atopic dermatitis"
+        },
+        {
+          "id": "o1",
+          "text": "Cellulitis"
+        }
+      ],
+      "rationale": "Chronic eczema and inherited atopy fit atopic dermatitis.",
+      "optionRationales": {
+        "o0": "Chronic eczema and inherited atopy fit atopic dermatitis.",
+        "o1": "Cellulitis is more consistent with spreading warmth, pain, and infection.",
+        "o2": "Zoster causes a painful dermatomal eruption.",
+        "o3": "Melanoma involves a changing suspicious pigmented lesion."
+      }
+    },
+    {
+      "id": "patho-e5-019",
+      "topic": "Skin and Ortho",
+      "subtopic": "Dermatitis",
+      "stem": "A new vesicular rash is limited to an area that contacted an allergen. Which finding would favor a local hypersensitivity response over cellulitis?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 1
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o1",
+          "text": "Increasing deep tenderness with spreading warmth"
+        },
+        {
+          "id": "o2",
+          "text": "Proximal red streaks from an infected wound"
+        },
+        {
+          "id": "o3",
+          "text": "A painful edematous area around a chronic ulcer"
+        },
+        {
+          "id": "o0",
+          "text": "Prominent itching in the exposure pattern"
+        }
+      ],
+      "rationale": "Itching confined to the contact distribution supports dermatitis.",
+      "optionRationales": {
+        "o0": "Itching confined to the contact distribution supports dermatitis.",
+        "o1": "Spreading warmth and tenderness favor infection.",
+        "o2": "Red streaks suggest spread of infection.",
+        "o3": "A painful inflamed ulcer can be an entry point for cellulitis."
+      }
+    },
+    {
+      "id": "patho-e5-020",
+      "topic": "Skin and Ortho",
+      "subtopic": "Dermatitis",
+      "stem": "Match each term to its meaning.",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 1
+      },
+      "approved": true,
+      "type": "matching",
+      "targets": [
+        {
+          "id": "o3",
+          "text": "Inherited tendency toward allergic response"
+        },
+        {
+          "id": "o2",
+          "text": "Small fluid-filled lesions"
+        },
+        {
+          "id": "o1",
+          "text": "Redness"
+        },
+        {
+          "id": "o0",
+          "text": "Itching"
+        }
+      ],
+      "pairs": [
+        {
+          "id": "p0",
+          "prompt": "Pruritus",
+          "correct": "o0"
+        },
+        {
+          "id": "p1",
+          "prompt": "Erythema",
+          "correct": "o1"
+        },
+        {
+          "id": "p2",
+          "prompt": "Vesicles",
+          "correct": "o2"
+        },
+        {
+          "id": "p3",
+          "prompt": "Atopic",
+          "correct": "o3"
+        }
+      ],
+      "rationale": "These terms describe symptoms, lesion morphology, and allergic predisposition.",
+      "optionRationales": {
+        "Pruritus": "Pruritus corresponds to itching.",
+        "Erythema": "Erythema corresponds to redness.",
+        "Vesicles": "Vesicles corresponds to small fluid-filled lesions.",
+        "Atopic": "Atopic corresponds to inherited tendency toward allergic response."
+      }
+    },
+    {
+      "id": "patho-e5-021",
+      "topic": "Skin and Ortho",
+      "subtopic": "Varicella-Zoster",
+      "stem": "An adult develops painful grouped vesicles in a narrow band on one side of the trunk. Which diagnosis best fits?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 1
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o0",
+          "text": "Herpes zoster"
+        },
+        {
+          "id": "o1",
+          "text": "Primary varicella"
+        },
+        {
+          "id": "o2",
+          "text": "Cellulitis"
+        },
+        {
+          "id": "o3",
+          "text": "Contact dermatitis"
+        }
+      ],
+      "rationale": "Shingles produces painful vesicles along a dermatome.",
+      "optionRationales": {
+        "o0": "Shingles produces painful vesicles along a dermatome.",
+        "o1": "Primary varicella is more widespread.",
+        "o2": "Cellulitis causes a warm tender inflammatory area rather than this vesicular band.",
+        "o3": "Contact dermatitis follows an exposure distribution."
+      }
+    },
+    {
+      "id": "patho-e5-022",
+      "topic": "Skin and Ortho",
+      "subtopic": "Varicella-Zoster",
+      "stem": "A child has widespread itchy vesicles in various areas of the body. Which virus causes this illness and later can cause shingles?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 1
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o3",
+          "text": "A dermatophyte"
+        },
+        {
+          "id": "o0",
+          "text": "Varicella-zoster virus"
+        },
+        {
+          "id": "o1",
+          "text": "Human papillomavirus"
+        },
+        {
+          "id": "o2",
+          "text": "Herpes simplex virus"
+        }
+      ],
+      "rationale": "VZV causes varicella and can later reactivate as zoster.",
+      "optionRationales": {
+        "o0": "VZV causes varicella and can later reactivate as zoster.",
+        "o1": "HPV causes warts and certain cancers.",
+        "o2": "HSV causes a different herpes infection.",
+        "o3": "Dermatophytes cause fungal skin disorders."
+      }
+    },
+    {
+      "id": "patho-e5-023",
+      "topic": "Skin and Ortho",
+      "subtopic": "Varicella-Zoster",
+      "stem": "Which process explains shingles years after childhood chickenpox?",
+      "source": {
+        "name": "Skin Chart.pdf",
+        "path": "Pathophysiology/Exam%205/Skin%20Chart.pdf",
+        "page": 4
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o2",
+          "text": "Transformation of a nevus into melanoma"
+        },
+        {
+          "id": "o3",
+          "text": "A type IV response to an adhesive"
+        },
+        {
+          "id": "o0",
+          "text": "Reactivation of latent VZV in a sensory ganglion"
+        },
+        {
+          "id": "o1",
+          "text": "A new bacterial infection of the dermis"
+        }
+      ],
+      "rationale": "VZV can remain latent and reactivate along a sensory nerve.",
+      "optionRationales": {
+        "o0": "VZV can remain latent and reactivate along a sensory nerve.",
+        "o1": "This describes cellulitis.",
+        "o2": "Nevus transformation concerns melanoma.",
+        "o3": "This mechanism concerns allergic contact dermatitis."
+      }
+    },
+    {
+      "id": "patho-e5-024",
+      "topic": "Skin and Ortho",
+      "subtopic": "Varicella-Zoster",
+      "stem": "A parent asks why scratching chickenpox lesions should be discouraged. Which complication is the teaching intended to reduce?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 1
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o2",
+          "text": "Development of BPH"
+        },
+        {
+          "id": "o3",
+          "text": "Autoimmune synovitis"
+        },
+        {
+          "id": "o0",
+          "text": "Secondary bacterial infection"
+        },
+        {
+          "id": "o1",
+          "text": "Formation of a comminuted fracture"
+        }
+      ],
+      "rationale": "Scratching can break skin and introduce bacteria.",
+      "optionRationales": {
+        "o0": "Scratching can break skin and introduce bacteria.",
+        "o1": "Bone injury is unrelated to scratching.",
+        "o2": "BPH is a prostate disorder.",
+        "o3": "Synovitis is an arthritis process."
+      }
+    },
+    {
+      "id": "patho-e5-025",
+      "topic": "Skin and Ortho",
+      "subtopic": "Varicella-Zoster",
+      "stem": "What does the term dermatome explain in a client with shingles?",
+      "source": {
+        "name": "Skin Chart.pdf",
+        "path": "Pathophysiology/Exam%205/Skin%20Chart.pdf",
+        "page": 4
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o1",
+          "text": "The rash must involve both sides of the body equally"
+        },
+        {
+          "id": "o2",
+          "text": "The rash is limited to the epidermis by definition"
+        },
+        {
+          "id": "o3",
+          "text": "The rash identifies blood flow through a specific artery"
+        },
+        {
+          "id": "o0",
+          "text": "The rash follows skin supplied by a spinal sensory nerve root"
+        }
+      ],
+      "rationale": "A dermatome is a sensory distribution and explains the bandlike eruption.",
+      "optionRationales": {
+        "o0": "A dermatome is a sensory distribution and explains the bandlike eruption.",
+        "o1": "Zoster is usually unilateral in the chart.",
+        "o2": "Dermatome refers to innervation, not depth.",
+        "o3": "It describes a nerve territory rather than an arterial one."
+      }
+    },
+    {
+      "id": "patho-e5-026",
+      "topic": "Skin and Ortho",
+      "subtopic": "Varicella-Zoster",
+      "stem": "Which paired descriptions correctly distinguish chickenpox and shingles?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 1
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o0",
+          "text": "Widespread pruritic vesicles and unilateral painful dermatomal vesicles"
+        },
+        {
+          "id": "o1",
+          "text": "Unilateral painful vesicles and a painless chancre"
+        },
+        {
+          "id": "o2",
+          "text": "A warm diffuse leg infection and a changing mole"
+        },
+        {
+          "id": "o3",
+          "text": "Nonblanchable intact skin and exposed adipose"
+        }
+      ],
+      "rationale": "The first pattern fits varicella and the second fits zoster.",
+      "optionRationales": {
+        "o0": "The first pattern fits varicella and the second fits zoster.",
+        "o1": "A chancre is a syphilis lesion.",
+        "o2": "These findings concern cellulitis and melanoma.",
+        "o3": "These findings concern pressure injuries."
+      }
+    },
+    {
+      "id": "patho-e5-027",
+      "topic": "Skin and Ortho",
+      "subtopic": "Varicella-Zoster",
+      "stem": "Select exactly two findings that support shingles in an adult with a vesicular eruption.",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 1
+      },
+      "approved": true,
+      "type": "select-n",
+      "selectCount": 2,
+      "correct": [
+        "o0",
+        "o1"
+      ],
+      "options": [
+        {
+          "id": "o3",
+          "text": "A painless chancre"
+        },
+        {
+          "id": "o4",
+          "text": "Exposed subcutaneous fat"
+        },
+        {
+          "id": "o0",
+          "text": "Pain in the affected area"
+        },
+        {
+          "id": "o1",
+          "text": "A unilateral dermatomal pattern"
+        },
+        {
+          "id": "o2",
+          "text": "Generalized evenly distributed rash as the defining pattern"
+        }
+      ],
+      "rationale": "Pain and a dermatomal distribution favor zoster.",
+      "optionRationales": {
+        "o0": "Pain and a dermatomal distribution favor zoster.",
+        "o1": "Pain and a dermatomal distribution favor zoster.",
+        "o2": "Generalized vesicles favor varicella.",
+        "o3": "A chancre suggests primary syphilis.",
+        "o4": "Exposed fat is a wound-depth finding."
+      }
+    },
+    {
+      "id": "patho-e5-028",
+      "topic": "Skin and Ortho",
+      "subtopic": "Varicella-Zoster",
+      "stem": "The nurse reviews a child’s chickenpox lesions. Which sequence matches the lesion progression in the skin chart?",
+      "source": {
+        "name": "Skin Chart.pdf",
+        "path": "Pathophysiology/Exam%205/Skin%20Chart.pdf",
+        "page": 3
+      },
+      "approved": true,
+      "type": "ordering",
+      "correct": [
+        "o0",
+        "o1",
+        "o2",
+        "o3"
+      ],
+      "options": [
+        {
+          "id": "o2",
+          "text": "Vesicles open"
+        },
+        {
+          "id": "o0",
+          "text": "Macules appear"
+        },
+        {
+          "id": "o3",
+          "text": "Scabs form"
+        },
+        {
+          "id": "o1",
+          "text": "Fluid-filled vesicles develop"
+        }
+      ],
+      "rationale": "The chart describes progression from macules to vesicles that open and then scab.",
+      "optionRationales": {}
+    },
+    {
+      "id": "patho-e5-029",
+      "topic": "Skin and Ortho",
+      "subtopic": "Varicella-Zoster",
+      "stem": "A client with chickenpox develops new warmth, pus, and increasing tenderness around scratched lesions. What should the nurse suspect?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 1
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o2",
+          "text": "A benign effect of dermatomal innervation"
+        },
+        {
+          "id": "o3",
+          "text": "Malignant transformation of all vesicles"
+        },
+        {
+          "id": "o0",
+          "text": "A secondary bacterial infection"
+        },
+        {
+          "id": "o1",
+          "text": "Expected resolution without complication"
+        }
+      ],
+      "rationale": "New localized inflammatory drainage around broken lesions suggests bacterial superinfection.",
+      "optionRationales": {
+        "o0": "New localized inflammatory drainage around broken lesions suggests bacterial superinfection.",
+        "o1": "These findings are not simply healing scabs.",
+        "o2": "Dermatomal innervation does not explain pus.",
+        "o3": "The presentation does not suggest melanoma."
+      }
+    },
+    {
+      "id": "patho-e5-030",
+      "topic": "Skin and Ortho",
+      "subtopic": "Varicella-Zoster",
+      "stem": "A client with a history of varicella develops shingles while immunosuppressed. Which explanation is most consistent with the chart?",
+      "source": {
+        "name": "Skin Chart.pdf",
+        "path": "Pathophysiology/Exam%205/Skin%20Chart.pdf",
+        "page": 4
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o1",
+          "text": "Immunosuppression eliminates the latent virus"
+        },
+        {
+          "id": "o2",
+          "text": "A new HPV infection converts into VZV"
+        },
+        {
+          "id": "o3",
+          "text": "A bacterial skin infection becomes a sensory ganglion"
+        },
+        {
+          "id": "o0",
+          "text": "Reduced immune control permits latent virus reactivation"
+        }
+      ],
+      "rationale": "The chart identifies immunosuppression as a possible trigger for VZV reactivation.",
+      "optionRationales": {
+        "o0": "The chart identifies immunosuppression as a possible trigger for VZV reactivation.",
+        "o1": "Reduced immune control does not eradicate the virus.",
+        "o2": "HPV and VZV are distinct viruses.",
+        "o3": "Bacterial infection does not become a ganglion."
+      }
+    },
+    {
+      "id": "patho-e5-031",
+      "topic": "Skin and Ortho",
+      "subtopic": "Melanoma",
+      "stem": "A client reports that a long-standing mole has become larger and changed shape over several weeks. Which feature of ABCDE does this change demonstrate?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 2
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o0",
+          "text": "Evolution"
+        },
+        {
+          "id": "o1",
+          "text": "Symmetry"
+        },
+        {
+          "id": "o2",
+          "text": "Uniform color"
+        },
+        {
+          "id": "o3",
+          "text": "A regular border"
+        }
+      ],
+      "rationale": "Evolution means a lesion is changing over time and warrants evaluation.",
+      "optionRationales": {
+        "o0": "Evolution means a lesion is changing over time and warrants evaluation.",
+        "o1": "Symmetry describes matching halves, not a recent change.",
+        "o2": "Uniform color is not the change described.",
+        "o3": "A regular border does not explain changing size and shape."
+      }
+    },
+    {
+      "id": "patho-e5-032",
+      "topic": "Skin and Ortho",
+      "subtopic": "Melanoma",
+      "stem": "Which lesion description is most concerning using the course’s melanoma criteria?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 2
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o0",
+          "text": "Asymmetric lesion with uneven color and an irregular border"
+        },
+        {
+          "id": "o1",
+          "text": "Symmetric lesion with a uniform color and smooth border"
+        },
+        {
+          "id": "o2",
+          "text": "Stable lesion with the same size for years"
+        },
+        {
+          "id": "o3",
+          "text": "Round lesion with matching halves and no recent change"
+        }
+      ],
+      "rationale": "Asymmetry, irregular borders, and color variation are concerning ABCDE findings.",
+      "optionRationales": {
+        "o0": "Asymmetry, irregular borders, and color variation are concerning ABCDE findings.",
+        "o1": "These features are more reassuring.",
+        "o2": "Stability lacks the concerning change described.",
+        "o3": "Matching halves and no evolution are less suspicious."
+      }
+    },
+    {
+      "id": "patho-e5-033",
+      "topic": "Skin and Ortho",
+      "subtopic": "Melanoma",
+      "stem": "Which history increases melanoma risk?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 2
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o3",
+          "text": "A remote episode of bacterial cellulitis"
+        },
+        {
+          "id": "o0",
+          "text": "Repeated unprotected UV exposure"
+        },
+        {
+          "id": "o1",
+          "text": "A single healed ankle sprain"
+        },
+        {
+          "id": "o2",
+          "text": "A history of BPH without skin lesions"
+        }
+      ],
+      "rationale": "Unprotected UV radiation is a listed risk factor.",
+      "optionRationales": {
+        "o0": "Unprotected UV radiation is a listed risk factor.",
+        "o1": "A sprain does not establish melanoma risk.",
+        "o2": "BPH does not explain melanoma risk.",
+        "o3": "A past bacterial infection is not a listed melanoma risk."
+      }
+    },
+    {
+      "id": "patho-e5-034",
+      "topic": "Skin and Ortho",
+      "subtopic": "Melanoma",
+      "stem": "A client with a first-degree relative who had melanoma asks what to report. Which change is most important?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 2
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o2",
+          "text": "A small stable lesion with uniform pigment"
+        },
+        {
+          "id": "o3",
+          "text": "An unchanged smooth border"
+        },
+        {
+          "id": "o0",
+          "text": "A mole that develops uneven color and changes size"
+        },
+        {
+          "id": "o1",
+          "text": "A mole remaining symmetric and unchanged"
+        }
+      ],
+      "rationale": "Family history increases risk, and new pigment or size changes warrant evaluation.",
+      "optionRationales": {
+        "o0": "Family history increases risk, and new pigment or size changes warrant evaluation.",
+        "o1": "Lack of change is less concerning.",
+        "o2": "Uniform stable pigment lacks the described warning signs.",
+        "o3": "An unchanged border does not show evolution."
+      }
+    },
+    {
+      "id": "patho-e5-035",
+      "topic": "Skin and Ortho",
+      "subtopic": "Melanoma",
+      "stem": "Why is prompt assessment of a suspicious melanoma important?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 2
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o1",
+          "text": "It remains confined to the epidermis indefinitely"
+        },
+        {
+          "id": "o2",
+          "text": "Its main danger is spreading bacteria to nearby skin"
+        },
+        {
+          "id": "o3",
+          "text": "It causes immediate bone demineralization"
+        },
+        {
+          "id": "o0",
+          "text": "It can grow quickly and metastasize"
+        }
+      ],
+      "rationale": "The worksheet emphasizes rapid growth and metastatic potential.",
+      "optionRationales": {
+        "o0": "The worksheet emphasizes rapid growth and metastatic potential.",
+        "o1": "Indefinite confinement contradicts the source.",
+        "o2": "Melanoma is a malignancy, not a bacterial infection.",
+        "o3": "Bone loss is not its defining process."
+      }
+    },
+    {
+      "id": "patho-e5-036",
+      "topic": "Skin and Ortho",
+      "subtopic": "Melanoma",
+      "stem": "Select exactly three changes included in the course’s ABCDE approach.",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 2
+      },
+      "approved": true,
+      "type": "select-n",
+      "selectCount": 3,
+      "correct": [
+        "o0",
+        "o1",
+        "o2"
+      ],
+      "options": [
+        {
+          "id": "o3",
+          "text": "Perfect symmetry"
+        },
+        {
+          "id": "o4",
+          "text": "A consistently smooth border"
+        },
+        {
+          "id": "o5",
+          "text": "Uniform pigment that has not changed"
+        },
+        {
+          "id": "o0",
+          "text": "Asymmetry"
+        },
+        {
+          "id": "o1",
+          "text": "Irregular border"
+        },
+        {
+          "id": "o2",
+          "text": "Nonuniform color"
+        }
+      ],
+      "rationale": "The selected changes correspond to A, B, and C.",
+      "optionRationales": {
+        "o0": "The selected changes correspond to A, B, and C.",
+        "o1": "The selected changes correspond to A, B, and C.",
+        "o2": "The selected changes correspond to A, B, and C.",
+        "o3": "Symmetry is not the concerning A finding.",
+        "o4": "A smooth border does not indicate irregularity.",
+        "o5": "Stable uniform color lacks the C warning sign."
+      }
+    },
+    {
+      "id": "patho-e5-037",
+      "topic": "Skin and Ortho",
+      "subtopic": "Melanoma",
+      "stem": "A pigmented lesion has begun bleeding and changing texture. Which nursing response best fits the source description?",
+      "source": {
+        "name": "Skin Chart.pdf",
+        "path": "Pathophysiology/Exam%205/Skin%20Chart.pdf",
+        "page": 6
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o0",
+          "text": "Arrange evaluation of the changing lesion"
+        },
+        {
+          "id": "o1",
+          "text": "Assume bleeding rules out melanoma"
+        },
+        {
+          "id": "o2",
+          "text": "Reassure the client that texture change is protective"
+        },
+        {
+          "id": "o3",
+          "text": "Treat the lesion as an expected pressure injury"
+        }
+      ],
+      "rationale": "The skin chart lists changing texture and bleeding among concerning changes.",
+      "optionRationales": {
+        "o0": "The skin chart lists changing texture and bleeding among concerning changes.",
+        "o1": "Bleeding does not exclude melanoma.",
+        "o2": "Texture change is not protective.",
+        "o3": "No pressure mechanism is described."
+      }
+    },
+    {
+      "id": "patho-e5-038",
+      "topic": "Skin and Ortho",
+      "subtopic": "Melanoma",
+      "stem": "Which client has the greatest combination of worksheet-listed melanoma risks?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 2
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o3",
+          "text": "A client with a treated UTI and no changing skin lesions"
+        },
+        {
+          "id": "o0",
+          "text": "A light-skinned client with family history and repeated unprotected sun exposure"
+        },
+        {
+          "id": "o1",
+          "text": "A client with intact skin and no family history or UV exposure"
+        },
+        {
+          "id": "o2",
+          "text": "A client with a recent tendon strain and protected sun exposure"
+        }
+      ],
+      "rationale": "Light skin, family history, and UV exposure are all listed risks.",
+      "optionRationales": {
+        "o0": "Light skin, family history, and UV exposure are all listed risks.",
+        "o1": "The listed combination is absent.",
+        "o2": "A tendon strain is unrelated.",
+        "o3": "A UTI does not explain melanoma susceptibility."
+      }
+    },
+    {
+      "id": "patho-e5-039",
+      "topic": "Skin and Ortho",
+      "subtopic": "Melanoma",
+      "stem": "Match each ABCDE component to its meaning.",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 2
+      },
+      "approved": true,
+      "type": "matching",
+      "targets": [
+        {
+          "id": "o4",
+          "text": "Evolution over time"
+        },
+        {
+          "id": "o3",
+          "text": "Large diameter"
+        },
+        {
+          "id": "o2",
+          "text": "Color variation"
+        },
+        {
+          "id": "o1",
+          "text": "Border irregularity"
+        },
+        {
+          "id": "o0",
+          "text": "Asymmetry"
+        }
+      ],
+      "pairs": [
+        {
+          "id": "p0",
+          "prompt": "A",
+          "correct": "o0"
+        },
+        {
+          "id": "p1",
+          "prompt": "B",
+          "correct": "o1"
+        },
+        {
+          "id": "p2",
+          "prompt": "C",
+          "correct": "o2"
+        },
+        {
+          "id": "p3",
+          "prompt": "D",
+          "correct": "o3"
+        },
+        {
+          "id": "p4",
+          "prompt": "E",
+          "correct": "o4"
+        }
+      ],
+      "rationale": "ABCDE organizes the suspicious features described in the worksheet.",
+      "optionRationales": {
+        "A": "A corresponds to asymmetry.",
+        "B": "B corresponds to border irregularity.",
+        "C": "C corresponds to color variation.",
+        "D": "D corresponds to large diameter.",
+        "E": "E corresponds to evolution over time."
+      }
+    },
+    {
+      "id": "patho-e5-040",
+      "topic": "Skin and Ortho",
+      "subtopic": "Melanoma",
+      "stem": "A nurse compares a stable nevus with a suspected melanoma. Which finding most strengthens concern for malignancy?",
+      "source": {
+        "name": "Skin Chart.pdf",
+        "path": "Pathophysiology/Exam%205/Skin%20Chart.pdf",
+        "page": 6
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o2",
+          "text": "A smooth unchanged edge"
+        },
+        {
+          "id": "o3",
+          "text": "A color that remains uniform over years"
+        },
+        {
+          "id": "o0",
+          "text": "Rapid change in shape and pigmentation"
+        },
+        {
+          "id": "o1",
+          "text": "A long history of uniform size"
+        }
+      ],
+      "rationale": "The chart emphasizes changes in size, shape, color, and growth.",
+      "optionRationales": {
+        "o0": "The chart emphasizes changes in size, shape, color, and growth.",
+        "o1": "Long-term stability is less concerning.",
+        "o2": "An unchanged regular edge lacks the border warning sign.",
+        "o3": "Uniform stable pigment lacks color variation."
+      }
+    },
+    {
+      "id": "patho-e5-041",
+      "topic": "Skin and Ortho",
+      "subtopic": "Pressure Ulcers",
+      "stem": "A client’s sacrum has intact skin with persistent nonblanchable erythema. Which pressure injury stage fits?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 2
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o1",
+          "text": "Stage 2"
+        },
+        {
+          "id": "o2",
+          "text": "Stage 3"
+        },
+        {
+          "id": "o3",
+          "text": "Stage 4"
+        },
+        {
+          "id": "o0",
+          "text": "Stage 1"
+        }
+      ],
+      "rationale": "Intact skin with nonblanchable erythema fits stage 1.",
+      "optionRationales": {
+        "o0": "Intact skin with nonblanchable erythema fits stage 1.",
+        "o1": "Stage 2 involves partial-thickness skin loss.",
+        "o2": "Stage 3 involves deeper loss with exposed adipose.",
+        "o3": "Stage 4 involves exposed deep structures."
+      }
+    },
+    {
+      "id": "patho-e5-042",
+      "topic": "Skin and Ortho",
+      "subtopic": "Pressure Ulcers",
+      "stem": "A heel wound has partial-thickness skin loss with exposed dermis and no visible fat. Which stage fits?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 2
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o0",
+          "text": "Stage 2"
+        },
+        {
+          "id": "o1",
+          "text": "Stage 1"
+        },
+        {
+          "id": "o2",
+          "text": "Stage 3"
+        },
+        {
+          "id": "o3",
+          "text": "Stage 4"
+        }
+      ],
+      "rationale": "Partial-thickness loss without exposed adipose fits stage 2.",
+      "optionRationales": {
+        "o0": "Partial-thickness loss without exposed adipose fits stage 2.",
+        "o1": "Stage 1 skin remains intact.",
+        "o2": "Stage 3 exposes subcutaneous fat.",
+        "o3": "Stage 4 exposes deeper tissue such as tendon or bone."
+      }
+    },
+    {
+      "id": "patho-e5-043",
+      "topic": "Skin and Ortho",
+      "subtopic": "Pressure Ulcers",
+      "stem": "Use the original wound image and the assessment finding of exposed adipose without visible tendon, muscle, or bone. Which pressure injury stage fits?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 2,
+        "relatedSources": [
+          {
+            "name": "Week 12 Questions.pdf",
+            "path": "Pathophysiology/Exam%205/Week%2012%20Questions.pdf",
+            "page": 22
+          }
+        ]
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o3",
+          "text": "Stage 4"
+        },
+        {
+          "id": "o0",
+          "text": "Stage 3"
+        },
+        {
+          "id": "o1",
+          "text": "Stage 1"
+        },
+        {
+          "id": "o2",
+          "text": "Stage 2"
+        }
+      ],
+      "rationale": "Visible adipose supports stage 3 depth.",
+      "optionRationales": {
+        "o0": "Visible adipose supports stage 3 depth.",
+        "o1": "Stage 1 has intact skin.",
+        "o2": "Stage 2 does not expose adipose.",
+        "o3": "Stage 4 requires exposed deep structures."
+      },
+      "sourceImage": {
+        "path": "Pathophysiology/Exam%205/Week%2012%20Questions.pdf",
+        "page": 22,
+        "crop": [
+          626,
+          301,
+          783,
+          472
+        ]
+      }
+    },
+    {
+      "id": "patho-e5-044",
+      "topic": "Skin and Ortho",
+      "subtopic": "Pressure Ulcers",
+      "stem": "A pressure injury exposes tendon. Which classification is most consistent with the worksheet?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 2
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o3",
+          "text": "Stage 1"
+        },
+        {
+          "id": "o0",
+          "text": "Stage 4"
+        },
+        {
+          "id": "o1",
+          "text": "Stage 2"
+        },
+        {
+          "id": "o2",
+          "text": "Stage 3"
+        }
+      ],
+      "rationale": "Exposed tendon is a stage 4 feature.",
+      "optionRationales": {
+        "o0": "Exposed tendon is a stage 4 feature.",
+        "o1": "Stage 2 is more superficial.",
+        "o2": "Stage 3 can expose fat but not tendon.",
+        "o3": "Stage 1 skin is intact."
+      }
+    },
+    {
+      "id": "patho-e5-045",
+      "topic": "Skin and Ortho",
+      "subtopic": "Pressure Ulcers",
+      "stem": "The original image shows a wound whose depth is obscured by adherent covering. Why can the nurse not assign a visible depth stage?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 2,
+        "relatedSources": [
+          {
+            "name": "Week 12 Questions.pdf",
+            "path": "Pathophysiology/Exam%205/Week%2012%20Questions.pdf",
+            "page": 21
+          }
+        ]
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o2",
+          "text": "Slough proves that only epidermis is involved"
+        },
+        {
+          "id": "o3",
+          "text": "Any concealed wound must be stage 1"
+        },
+        {
+          "id": "o0",
+          "text": "The true depth is concealed, making the injury unstageable"
+        },
+        {
+          "id": "o1",
+          "text": "Every slough-covered wound is automatically stage 2"
+        }
+      ],
+      "rationale": "The worksheet defines unstageable injury by an obscured wound bed.",
+      "optionRationales": {
+        "o0": "The worksheet defines unstageable injury by an obscured wound bed.",
+        "o1": "Slough does not establish partial-thickness depth.",
+        "o2": "The depth cannot be determined from the covering.",
+        "o3": "Stage 1 has intact skin."
+      },
+      "sourceImage": {
+        "path": "Pathophysiology/Exam%205/Week%2012%20Questions.pdf",
+        "page": 21,
+        "crop": [
+          542,
+          52,
+          748,
+          247
+        ]
+      }
+    },
+    {
+      "id": "patho-e5-046",
+      "topic": "Skin and Ortho",
+      "subtopic": "Pressure Ulcers",
+      "stem": "Which client has the greatest combination of pressure injury risks?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 2
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o1",
+          "text": "An ambulatory client who changes position and eats adequately"
+        },
+        {
+          "id": "o2",
+          "text": "A client with a stable mole who walks independently"
+        },
+        {
+          "id": "o3",
+          "text": "A client with mild eczema who repositions independently"
+        },
+        {
+          "id": "o0",
+          "text": "An immobile incontinent client with poor nutritional intake"
+        }
+      ],
+      "rationale": "Immobility, moisture, and poor nutrition are listed risks.",
+      "optionRationales": {
+        "o0": "Immobility, moisture, and poor nutrition are listed risks.",
+        "o1": "Movement and adequate intake reduce this combination of risks.",
+        "o2": "A mole is not the listed pressure mechanism.",
+        "o3": "Independent repositioning reduces prolonged pressure."
+      }
+    },
+    {
+      "id": "patho-e5-047",
+      "topic": "Skin and Ortho",
+      "subtopic": "Pressure Ulcers",
+      "stem": "The care plan specifies assisted repositioning every two hours and support for mobility. Which actions follow the plan? Select all that apply.",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 2
+      },
+      "approved": true,
+      "type": "sata",
+      "correct": [
+        "o0",
+        "o1",
+        "o2"
+      ],
+      "options": [
+        {
+          "id": "o3",
+          "text": "Leave the client in one position when skin is already red"
+        },
+        {
+          "id": "o4",
+          "text": "Use a preventive dressing as a replacement for repositioning"
+        },
+        {
+          "id": "o0",
+          "text": "Document and complete scheduled repositioning"
+        },
+        {
+          "id": "o1",
+          "text": "Assist with safe movement as tolerated"
+        },
+        {
+          "id": "o2",
+          "text": "Check moisture around pressure points"
+        }
+      ],
+      "rationale": "The selected actions address pressure, activity, and moisture.",
+      "optionRationales": {
+        "o0": "The selected actions address pressure, activity, and moisture.",
+        "o1": "The selected actions address pressure, activity, and moisture.",
+        "o2": "The selected actions address pressure, activity, and moisture.",
+        "o3": "Persistent pressure can worsen injury.",
+        "o4": "A dressing supplements rather than replaces position changes."
+      }
+    },
+    {
+      "id": "patho-e5-048",
+      "topic": "Skin and Ortho",
+      "subtopic": "Pressure Ulcers",
+      "stem": "What is the purpose of the Braden scale in the supplied materials?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 2
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o0",
+          "text": "Assess risk for pressure injury"
+        },
+        {
+          "id": "o1",
+          "text": "Determine melanoma stage"
+        },
+        {
+          "id": "o2",
+          "text": "Measure burn surface area"
+        },
+        {
+          "id": "o3",
+          "text": "Diagnose bacterial cellulitis"
+        }
+      ],
+      "rationale": "The worksheet identifies Braden as a pressure injury risk tool.",
+      "optionRationales": {
+        "o0": "The worksheet identifies Braden as a pressure injury risk tool.",
+        "o1": "It is not a melanoma staging tool.",
+        "o2": "Rule of nines estimates burn area.",
+        "o3": "Cellulitis diagnosis uses infection findings."
+      }
+    },
+    {
+      "id": "patho-e5-049",
+      "topic": "Skin and Ortho",
+      "subtopic": "Pressure Ulcers",
+      "stem": "A client slides down in bed while the skin remains against the sheet. Which risk mechanism is illustrated?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 2
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o3",
+          "text": "Bone resorption"
+        },
+        {
+          "id": "o0",
+          "text": "Shear"
+        },
+        {
+          "id": "o1",
+          "text": "A type I hypersensitivity response"
+        },
+        {
+          "id": "o2",
+          "text": "Viral reactivation"
+        }
+      ],
+      "rationale": "Opposing movement between tissue layers creates shear.",
+      "optionRationales": {
+        "o0": "Opposing movement between tissue layers creates shear.",
+        "o1": "Allergy does not explain the mechanical force.",
+        "o2": "Viral latency is unrelated.",
+        "o3": "Bone resorption is not a skin mechanical injury."
+      }
+    },
+    {
+      "id": "patho-e5-050",
+      "topic": "Skin and Ortho",
+      "subtopic": "Pressure Ulcers",
+      "stem": "Match each wound finding to its classification.",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 2
+      },
+      "approved": true,
+      "type": "matching",
+      "targets": [
+        {
+          "id": "o3",
+          "text": "Unstageable"
+        },
+        {
+          "id": "o2",
+          "text": "Stage 4"
+        },
+        {
+          "id": "o1",
+          "text": "Stage 3"
+        },
+        {
+          "id": "o0",
+          "text": "Stage 1"
+        }
+      ],
+      "pairs": [
+        {
+          "id": "p0",
+          "prompt": "Intact nonblanchable erythema",
+          "correct": "o0"
+        },
+        {
+          "id": "p1",
+          "prompt": "Exposed adipose without deep structures",
+          "correct": "o1"
+        },
+        {
+          "id": "p2",
+          "prompt": "Exposed bone",
+          "correct": "o2"
+        },
+        {
+          "id": "p3",
+          "prompt": "Depth hidden by eschar",
+          "correct": "o3"
+        }
+      ],
+      "rationale": "Classification depends on visible tissue depth and whether the wound bed can be assessed.",
+      "optionRationales": {
+        "Intact nonblanchable erythema": "Intact nonblanchable erythema corresponds to stage 1.",
+        "Exposed adipose without deep structures": "Exposed adipose without deep structures corresponds to stage 3.",
+        "Exposed bone": "Exposed bone corresponds to stage 4.",
+        "Depth hidden by eschar": "Depth hidden by eschar corresponds to unstageable."
+      }
+    },
+    {
+      "id": "patho-e5-051",
+      "topic": "Skin and Ortho",
+      "subtopic": "Burns",
+      "stem": "A client has a painful dry red sunburn limited to the epidermis. Which classification fits?",
+      "source": {
+        "name": "Burn Table.pdf",
+        "path": "Pathophysiology/Exam%205/Burn%20Table.pdf",
+        "page": 1
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o1",
+          "text": "Second-degree partial-thickness burn"
+        },
+        {
+          "id": "o2",
+          "text": "Third-degree full-thickness burn"
+        },
+        {
+          "id": "o3",
+          "text": "Fourth-degree burn"
+        },
+        {
+          "id": "o0",
+          "text": "First-degree superficial burn"
+        }
+      ],
+      "rationale": "The burn table describes epidermal redness, dryness, and pain as superficial.",
+      "optionRationales": {
+        "o0": "The burn table describes epidermal redness, dryness, and pain as superficial.",
+        "o1": "Partial-thickness injury extends into dermis.",
+        "o2": "Third degree involves all dermis.",
+        "o3": "Fourth degree extends into deeper structures."
+      }
+    },
+    {
+      "id": "patho-e5-052",
+      "topic": "Skin and Ortho",
+      "subtopic": "Burns",
+      "stem": "The original source image accompanies a moist painful blistered wound involving part of the dermis. Which burn classification fits?",
+      "source": {
+        "name": "Burn Table.pdf",
+        "path": "Pathophysiology/Exam%205/Burn%20Table.pdf",
+        "page": 1,
+        "relatedSources": [
+          {
+            "name": "Week 12 Questions.pdf",
+            "path": "Pathophysiology/Exam%205/Week%2012%20Questions.pdf",
+            "page": 41
+          }
+        ]
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o1",
+          "text": "First-degree burn"
+        },
+        {
+          "id": "o2",
+          "text": "Third-degree burn"
+        },
+        {
+          "id": "o3",
+          "text": "Fourth-degree burn"
+        },
+        {
+          "id": "o0",
+          "text": "Second-degree burn"
+        }
+      ],
+      "rationale": "Partial dermal involvement with painful blisters fits second degree.",
+      "optionRationales": {
+        "o0": "Partial dermal involvement with painful blisters fits second degree.",
+        "o1": "First degree is limited to epidermis.",
+        "o2": "Third degree destroys all dermis.",
+        "o3": "Fourth degree reaches muscle or bone."
+      },
+      "sourceImage": {
+        "path": "Pathophysiology/Exam%205/Week%2012%20Questions.pdf",
+        "page": 41,
+        "crop": [
+          612,
+          291,
+          758,
+          430
+        ]
+      }
+    },
+    {
+      "id": "patho-e5-053",
+      "topic": "Skin and Ortho",
+      "subtopic": "Burns",
+      "stem": "A burn destroys the epidermis and the entire dermis. Which depth is most accurate?",
+      "source": {
+        "name": "Burn Table.pdf",
+        "path": "Pathophysiology/Exam%205/Burn%20Table.pdf",
+        "page": 1
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o0",
+          "text": "Full thickness, third degree"
+        },
+        {
+          "id": "o1",
+          "text": "Superficial, first degree"
+        },
+        {
+          "id": "o2",
+          "text": "Partial thickness, second degree"
+        },
+        {
+          "id": "o3",
+          "text": "Fourth degree solely because the dermis is involved"
+        }
+      ],
+      "rationale": "Complete dermal destruction fits third-degree full-thickness injury.",
+      "optionRationales": {
+        "o0": "Complete dermal destruction fits third-degree full-thickness injury.",
+        "o1": "Epidermal-only damage is superficial.",
+        "o2": "Partial-thickness injury spares part of dermis.",
+        "o3": "Fourth-degree injury extends into structures beyond skin."
+      }
+    },
+    {
+      "id": "patho-e5-054",
+      "topic": "Skin and Ortho",
+      "subtopic": "Burns",
+      "stem": "The original source image accompanies a burn with muscle or tendon involvement. Which classification is supported?",
+      "source": {
+        "name": "Burn Table.pdf",
+        "path": "Pathophysiology/Exam%205/Burn%20Table.pdf",
+        "page": 1,
+        "relatedSources": [
+          {
+            "name": "Week 12 Questions.pdf",
+            "path": "Pathophysiology/Exam%205/Week%2012%20Questions.pdf",
+            "page": 41
+          }
+        ]
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o3",
+          "text": "Superficial burn"
+        },
+        {
+          "id": "o0",
+          "text": "Fourth-degree burn"
+        },
+        {
+          "id": "o1",
+          "text": "First-degree burn"
+        },
+        {
+          "id": "o2",
+          "text": "Second-degree burn"
+        }
+      ],
+      "rationale": "The table identifies deep structural involvement as fourth degree.",
+      "optionRationales": {
+        "o0": "The table identifies deep structural involvement as fourth degree.",
+        "o1": "First degree is epidermal.",
+        "o2": "Second degree is partial dermal.",
+        "o3": "This injury extends well beyond superficial skin."
+      },
+      "sourceImage": {
+        "path": "Pathophysiology/Exam%205/Week%2012%20Questions.pdf",
+        "page": 41,
+        "crop": [
+          151,
+          53,
+          422,
+          188
+        ]
+      }
+    },
+    {
+      "id": "patho-e5-055",
+      "topic": "Skin and Ortho",
+      "subtopic": "Burns",
+      "stem": "Why can a large burn cause hypovolemic shock?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 3
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o2",
+          "text": "Vasoconstriction permanently increases circulating volume"
+        },
+        {
+          "id": "o3",
+          "text": "The burn eliminates the stress response"
+        },
+        {
+          "id": "o0",
+          "text": "Inflammatory capillary leakage moves fluid out of circulation"
+        },
+        {
+          "id": "o1",
+          "text": "The skin barrier prevents movement of fluid into tissues"
+        }
+      ],
+      "rationale": "Inflammation and increased permeability permit fluid loss from the vascular space.",
+      "optionRationales": {
+        "o0": "Inflammation and increased permeability permit fluid loss from the vascular space.",
+        "o1": "The barrier is damaged, and permeability rises.",
+        "o2": "This does not describe the source mechanism.",
+        "o3": "Burns trigger a stress response."
+      }
+    },
+    {
+      "id": "patho-e5-056",
+      "topic": "Skin and Ortho",
+      "subtopic": "Burns",
+      "stem": "Which burn assessment has the highest priority after a client was trapped in a smoke-filled room?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 3
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o2",
+          "text": "Long-term joint stiffness"
+        },
+        {
+          "id": "o3",
+          "text": "Baseline preference for clothing"
+        },
+        {
+          "id": "o0",
+          "text": "Breathing and possible inhalation injury"
+        },
+        {
+          "id": "o1",
+          "text": "The cosmetic appearance of a healed scar"
+        }
+      ],
+      "rationale": "Toxic inhalation can compromise respiration and is immediately important.",
+      "optionRationales": {
+        "o0": "Toxic inhalation can compromise respiration and is immediately important.",
+        "o1": "Scar appearance is a later concern.",
+        "o2": "Contracture concerns are less immediate than breathing.",
+        "o3": "Clothing preference does not address the acute threat."
+      }
+    },
+    {
+      "id": "patho-e5-057",
+      "topic": "Skin and Ortho",
+      "subtopic": "Burns",
+      "stem": "Why does an extensive burn increase infection risk?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 3
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o1",
+          "text": "The burn sterilizes the wound for the entire recovery period"
+        },
+        {
+          "id": "o2",
+          "text": "Skin loss prevents organisms from entering tissue"
+        },
+        {
+          "id": "o3",
+          "text": "The immune response no longer interacts with the wound"
+        },
+        {
+          "id": "o0",
+          "text": "The protective skin barrier is lost"
+        }
+      ],
+      "rationale": "Open injured skin removes a first line of defense.",
+      "optionRationales": {
+        "o0": "Open injured skin removes a first line of defense.",
+        "o1": "Heat exposure does not maintain a sterile wound.",
+        "o2": "Barrier loss increases entry risk.",
+        "o3": "Inflammation and immune responses remain relevant."
+      }
+    },
+    {
+      "id": "patho-e5-058",
+      "topic": "Skin and Ortho",
+      "subtopic": "Burns",
+      "stem": "What explains increased energy needs after a major burn?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 3
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o0",
+          "text": "A stress-related hypermetabolic response and heat loss"
+        },
+        {
+          "id": "o1",
+          "text": "A sustained reduction in metabolic activity"
+        },
+        {
+          "id": "o2",
+          "text": "Improved insulation from skin destruction"
+        },
+        {
+          "id": "o3",
+          "text": "Complete suppression of tissue repair"
+        }
+      ],
+      "rationale": "The worksheet links burns to hypermetabolism and heat loss.",
+      "optionRationales": {
+        "o0": "The worksheet links burns to hypermetabolism and heat loss.",
+        "o1": "Metabolic demand rises rather than falls.",
+        "o2": "Skin loss reduces insulation.",
+        "o3": "Healing requires energy."
+      }
+    },
+    {
+      "id": "patho-e5-059",
+      "topic": "Skin and Ortho",
+      "subtopic": "Burns",
+      "stem": "For this adult estimate, one entire arm is 9% of total body surface area and the anterior trunk is 18%. Both entire arms and the anterior trunk are burned. What percentage is involved?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 3
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o3",
+          "text": "18%"
+        },
+        {
+          "id": "o0",
+          "text": "36%"
+        },
+        {
+          "id": "o1",
+          "text": "27%"
+        },
+        {
+          "id": "o2",
+          "text": "45%"
+        }
+      ],
+      "rationale": "Two arms contribute 18%, and the anterior trunk adds 18%, totaling 36%.",
+      "optionRationales": {
+        "o0": "Two arms contribute 18%, and the anterior trunk adds 18%, totaling 36%.",
+        "o1": "27% counts only one arm and the trunk.",
+        "o2": "45% adds an extra 9% region.",
+        "o3": "18% counts only the trunk or both arms, not both together."
+      }
+    },
+    {
+      "id": "patho-e5-060",
+      "topic": "Skin and Ortho",
+      "subtopic": "Burns",
+      "stem": "The team orders close fluid balance, vital-sign, and breathing assessments after an extensive burn. Which interpretations are accurate? Select all that apply.",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 3
+      },
+      "approved": true,
+      "type": "sata",
+      "correct": [
+        "o0",
+        "o1"
+      ],
+      "options": [
+        {
+          "id": "o3",
+          "text": "Reduced pain proves that the burn is superficial"
+        },
+        {
+          "id": "o0",
+          "text": "Fluid balance and vital signs help identify inadequate circulating volume"
+        },
+        {
+          "id": "o1",
+          "text": "Breathing assessment addresses potential inhalation injury"
+        },
+        {
+          "id": "o2",
+          "text": "A dry wound rules out internal fluid shifts"
+        }
+      ],
+      "rationale": "Fluid and respiratory monitoring address major acute complications.",
+      "optionRationales": {
+        "o0": "Fluid and respiratory monitoring address major acute complications.",
+        "o1": "Fluid and respiratory monitoring address major acute complications.",
+        "o2": "Wound appearance cannot exclude systemic fluid shifts.",
+        "o3": "Deep burns may have reduced pain from tissue destruction."
+      },
+      "exhibit": {
+        "title": "Provider orders",
+        "text": "Monitor intake/output, vital signs, and respiratory status closely following an extensive burn."
+      }
+    },
+    {
+      "id": "patho-e5-061",
+      "topic": "Skin and Ortho",
+      "subtopic": "Strains & Sprains",
+      "stem": "After a twisting ankle injury, imaging and examination indicate damage to a ligament. Which term fits?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 3
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o2",
+          "text": "Comminuted fracture"
+        },
+        {
+          "id": "o3",
+          "text": "Osteomyelitis"
+        },
+        {
+          "id": "o0",
+          "text": "Sprain"
+        },
+        {
+          "id": "o1",
+          "text": "Strain"
+        }
+      ],
+      "rationale": "A sprain affects a ligament, which connects bone to bone.",
+      "optionRationales": {
+        "o0": "A sprain affects a ligament, which connects bone to bone.",
+        "o1": "A strain affects muscle or tendon.",
+        "o2": "A comminuted fracture breaks bone into fragments.",
+        "o3": "Osteomyelitis is bone infection."
+      }
+    },
+    {
+      "id": "patho-e5-062",
+      "topic": "Skin and Ortho",
+      "subtopic": "Strains & Sprains",
+      "stem": "An athlete has an injury to the tendon connecting calf muscle to the heel. Which course term best describes this tissue injury?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 3
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o1",
+          "text": "Sprain"
+        },
+        {
+          "id": "o2",
+          "text": "Open fracture"
+        },
+        {
+          "id": "o3",
+          "text": "Displaced fracture"
+        },
+        {
+          "id": "o0",
+          "text": "Strain"
+        }
+      ],
+      "rationale": "The worksheet associates tendon injury with a strain.",
+      "optionRationales": {
+        "o0": "The worksheet associates tendon injury with a strain.",
+        "o1": "Sprain refers to ligament injury.",
+        "o2": "An open fracture involves a bone break and skin opening.",
+        "o3": "Displacement concerns bone alignment."
+      }
+    },
+    {
+      "id": "patho-e5-063",
+      "topic": "Skin and Ortho",
+      "subtopic": "Strains & Sprains",
+      "stem": "Which anatomical connection explains why a ligament injury is a sprain?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 3
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o0",
+          "text": "Bone to bone"
+        },
+        {
+          "id": "o1",
+          "text": "Muscle to bone"
+        },
+        {
+          "id": "o2",
+          "text": "Skin to epidermis"
+        },
+        {
+          "id": "o3",
+          "text": "Nerve to ganglion"
+        }
+      ],
+      "rationale": "Ligaments connect one bone to another.",
+      "optionRationales": {
+        "o0": "Ligaments connect one bone to another.",
+        "o1": "Tendons connect muscle to bone.",
+        "o2": "Skin layers do not define a ligament.",
+        "o3": "A nerve connection does not define the injured joint support tissue."
+      }
+    },
+    {
+      "id": "patho-e5-064",
+      "topic": "Skin and Ortho",
+      "subtopic": "Strains & Sprains",
+      "stem": "Which description most directly supports a strain instead of a sprain?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 3
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o0",
+          "text": "The injured structure transfers muscle force to bone"
+        },
+        {
+          "id": "o1",
+          "text": "The injured structure connects two bones at a joint"
+        },
+        {
+          "id": "o2",
+          "text": "The skin opens over a broken bone"
+        },
+        {
+          "id": "o3",
+          "text": "The bone breaks into several fragments"
+        }
+      ],
+      "rationale": "Tendon transmits muscle force to bone.",
+      "optionRationales": {
+        "o0": "Tendon transmits muscle force to bone.",
+        "o1": "A bone-to-bone connection is a ligament.",
+        "o2": "An open wound over a fracture defines an open fracture.",
+        "o3": "Multiple fragments describe a comminuted fracture."
+      }
+    },
+    {
+      "id": "patho-e5-065",
+      "topic": "Skin and Ortho",
+      "subtopic": "Strains & Sprains",
+      "stem": "A client says that every painful ankle injury is a fracture. Which assessment information distinguishes a sprain?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 3
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o3",
+          "text": "Tenderness began after a fall"
+        },
+        {
+          "id": "o0",
+          "text": "The identified injury is in a ligament rather than a bone break"
+        },
+        {
+          "id": "o1",
+          "text": "Swelling is present after activity"
+        },
+        {
+          "id": "o2",
+          "text": "Pain occurs when the ankle moves"
+        }
+      ],
+      "rationale": "The tissue injured distinguishes the conditions.",
+      "optionRationales": {
+        "o0": "The tissue injured distinguishes the conditions.",
+        "o1": "Swelling can occur with multiple injury types.",
+        "o2": "Pain with movement is not specific.",
+        "o3": "Trauma can cause either soft-tissue or bone injury."
+      }
+    },
+    {
+      "id": "patho-e5-066",
+      "topic": "Skin and Ortho",
+      "subtopic": "Strains & Sprains",
+      "stem": "A chart states tendon injury, but a handoff calls it a ligament sprain. What should the nurse clarify?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 3
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o2",
+          "text": "Whether a mole has changed color"
+        },
+        {
+          "id": "o3",
+          "text": "Whether the client has a urinary infection"
+        },
+        {
+          "id": "o0",
+          "text": "Whether the injury involves tendon or ligament"
+        },
+        {
+          "id": "o1",
+          "text": "Whether the client has ever had eczema"
+        }
+      ],
+      "rationale": "The tissue determines whether the course term is strain or sprain.",
+      "optionRationales": {
+        "o0": "The tissue determines whether the course term is strain or sprain.",
+        "o1": "Atopy does not resolve the anatomical discrepancy.",
+        "o2": "Mole changes do not clarify the injury.",
+        "o3": "Urinary infection is unrelated."
+      }
+    },
+    {
+      "id": "patho-e5-067",
+      "topic": "Skin and Ortho",
+      "subtopic": "Strains & Sprains",
+      "stem": "Match each structure or term to its description.",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 3
+      },
+      "approved": true,
+      "type": "matching",
+      "targets": [
+        {
+          "id": "o3",
+          "text": "Injury involving ligament"
+        },
+        {
+          "id": "o2",
+          "text": "Injury involving tendon or muscle"
+        },
+        {
+          "id": "o1",
+          "text": "Connects bone to bone"
+        },
+        {
+          "id": "o0",
+          "text": "Connects muscle to bone"
+        }
+      ],
+      "pairs": [
+        {
+          "id": "p0",
+          "prompt": "Tendon",
+          "correct": "o0"
+        },
+        {
+          "id": "p1",
+          "prompt": "Ligament",
+          "correct": "o1"
+        },
+        {
+          "id": "p2",
+          "prompt": "Strain",
+          "correct": "o2"
+        },
+        {
+          "id": "p3",
+          "prompt": "Sprain",
+          "correct": "o3"
+        }
+      ],
+      "rationale": "Anatomy distinguishes tendon or muscle strain from ligament sprain.",
+      "optionRationales": {
+        "Tendon": "Tendon corresponds to connects muscle to bone.",
+        "Ligament": "Ligament corresponds to connects bone to bone.",
+        "Strain": "Strain corresponds to injury involving tendon or muscle.",
+        "Sprain": "Sprain corresponds to injury involving ligament."
+      }
+    },
+    {
+      "id": "patho-e5-068",
+      "topic": "Skin and Ortho",
+      "subtopic": "Strains & Sprains",
+      "stem": "Two clients have ankle swelling. One has a tendon injury and the other a ligament injury. Which statement is accurate?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 3
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o1",
+          "text": "Both injuries are sprains because both cause swelling"
+        },
+        {
+          "id": "o2",
+          "text": "Both injuries are fractures because both are painful"
+        },
+        {
+          "id": "o3",
+          "text": "The ligament injury is a strain and the tendon injury is a sprain"
+        },
+        {
+          "id": "o0",
+          "text": "The tendon injury is a strain and the ligament injury is a sprain"
+        }
+      ],
+      "rationale": "Swelling alone does not change the tissue-based definitions.",
+      "optionRationales": {
+        "o0": "Swelling alone does not change the tissue-based definitions.",
+        "o1": "Symptoms do not make both ligament injuries.",
+        "o2": "Pain does not establish a bone break.",
+        "o3": "This reverses the definitions."
+      }
+    },
+    {
+      "id": "patho-e5-069",
+      "topic": "Skin and Ortho",
+      "subtopic": "Strains & Sprains",
+      "stem": "Select exactly two statements that correctly connect the injury to the affected structure.",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 3
+      },
+      "approved": true,
+      "type": "select-n",
+      "selectCount": 2,
+      "correct": [
+        "o0",
+        "o1"
+      ],
+      "options": [
+        {
+          "id": "o1",
+          "text": "A strain can injure a muscle-to-bone connection"
+        },
+        {
+          "id": "o2",
+          "text": "A sprain requires an open skin wound"
+        },
+        {
+          "id": "o3",
+          "text": "A strain is defined by multiple bone fragments"
+        },
+        {
+          "id": "o4",
+          "text": "A sprain means bloodborne bone infection"
+        },
+        {
+          "id": "o0",
+          "text": "A sprain can injure a bone-to-bone connection"
+        }
+      ],
+      "rationale": "The two selected statements follow ligament and tendon anatomy.",
+      "optionRationales": {
+        "o0": "The two selected statements follow ligament and tendon anatomy.",
+        "o1": "The two selected statements follow ligament and tendon anatomy.",
+        "o2": "An open wound is not required for a sprain.",
+        "o3": "Bone fragments define a comminuted fracture.",
+        "o4": "Bloodborne bone infection is osteomyelitis."
+      }
+    },
+    {
+      "id": "patho-e5-070",
+      "topic": "Skin and Ortho",
+      "subtopic": "Strains & Sprains",
+      "stem": "A client’s MRI report describes an intact bone and damaged ankle ligaments. Which explanation best fits the report?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 3
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o3",
+          "text": "Ligament damage establishes bone infection"
+        },
+        {
+          "id": "o0",
+          "text": "The supporting ligaments are injured, consistent with a sprain"
+        },
+        {
+          "id": "o1",
+          "text": "The report confirms a tendon strain because the bone is intact"
+        },
+        {
+          "id": "o2",
+          "text": "An intact bone establishes an incomplete fracture"
+        }
+      ],
+      "rationale": "Damaged ligaments support a sprain diagnosis.",
+      "optionRationales": {
+        "o0": "Damaged ligaments support a sprain diagnosis.",
+        "o1": "The injured structure is ligament, not tendon.",
+        "o2": "An intact bone does not establish a fracture.",
+        "o3": "Ligament damage alone does not demonstrate infection."
+      }
+    },
+    {
+      "id": "patho-e5-071",
+      "topic": "Skin and Ortho",
+      "subtopic": "Fractures",
+      "stem": "A fracture communicates with an open wound at the injury site. Which classification is most appropriate?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 3
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o2",
+          "text": "Nondisplaced fracture by definition"
+        },
+        {
+          "id": "o3",
+          "text": "Incomplete fracture by definition"
+        },
+        {
+          "id": "o0",
+          "text": "Open fracture"
+        },
+        {
+          "id": "o1",
+          "text": "Closed fracture"
+        }
+      ],
+      "rationale": "An opening at the fracture site defines an open fracture.",
+      "optionRationales": {
+        "o0": "An opening at the fracture site defines an open fracture.",
+        "o1": "Closed fracture skin remains intact.",
+        "o2": "Skin status does not establish alignment.",
+        "o3": "Skin status does not establish whether all bone layers are broken."
+      }
+    },
+    {
+      "id": "patho-e5-072",
+      "topic": "Skin and Ortho",
+      "subtopic": "Fractures",
+      "stem": "Radiographs show several small bone fragments at the injury site. Which term fits?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 3
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o2",
+          "text": "Nondisplaced"
+        },
+        {
+          "id": "o3",
+          "text": "Incomplete"
+        },
+        {
+          "id": "o0",
+          "text": "Comminuted"
+        },
+        {
+          "id": "o1",
+          "text": "Transverse"
+        }
+      ],
+      "rationale": "Comminution describes multiple fragments.",
+      "optionRationales": {
+        "o0": "Comminution describes multiple fragments.",
+        "o1": "Transverse describes direction of the fracture line.",
+        "o2": "Nondisplaced describes alignment.",
+        "o3": "Incomplete describes a break through only part of the bone."
+      }
+    },
+    {
+      "id": "patho-e5-073",
+      "topic": "Skin and Ortho",
+      "subtopic": "Fractures",
+      "stem": "A twisting injury produces a corkscrew fracture line. Which type is most consistent?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 3
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o1",
+          "text": "Transverse"
+        },
+        {
+          "id": "o2",
+          "text": "Closed by definition"
+        },
+        {
+          "id": "o3",
+          "text": "Nondisplaced by definition"
+        },
+        {
+          "id": "o0",
+          "text": "Spiral"
+        }
+      ],
+      "rationale": "A twisting force is associated with a spiral fracture.",
+      "optionRationales": {
+        "o0": "A twisting force is associated with a spiral fracture.",
+        "o1": "Transverse is a horizontal break.",
+        "o2": "Force does not establish skin integrity.",
+        "o3": "A twisting mechanism does not establish alignment."
+      }
+    },
+    {
+      "id": "patho-e5-074",
+      "topic": "Skin and Ortho",
+      "subtopic": "Fractures",
+      "stem": "Following a lower-leg fracture, pain becomes severe with increasing tightness and altered sensation. What process best explains these findings?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 4
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o0",
+          "text": "Rising compartment pressure compromises circulation and nerve function"
+        },
+        {
+          "id": "o1",
+          "text": "Low pressure in the fascia increases perfusion"
+        },
+        {
+          "id": "o2",
+          "text": "Normal remodeling produces an acute loss of sensation"
+        },
+        {
+          "id": "o3",
+          "text": "A local allergic reaction improves tissue oxygenation"
+        }
+      ],
+      "rationale": "Edema in a confined compartment can cause ischemia and nerve dysfunction.",
+      "optionRationales": {
+        "o0": "Edema in a confined compartment can cause ischemia and nerve dysfunction.",
+        "o1": "The concern is rising pressure and impaired flow.",
+        "o2": "Remodeling does not explain acute progressive neurovascular changes.",
+        "o3": "The injury pattern is not an allergic improvement."
+      }
+    },
+    {
+      "id": "patho-e5-075",
+      "topic": "Skin and Ortho",
+      "subtopic": "Fractures",
+      "stem": "A client becomes dyspneic and develops petechiae 24 hours after a femur fracture. Which complication fits?",
+      "source": {
+        "name": "Exam 5 Terms to Know.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Terms%20to%20Know.pdf",
+        "page": 1
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o3",
+          "text": "BPH-related retention"
+        },
+        {
+          "id": "o0",
+          "text": "Fat embolism"
+        },
+        {
+          "id": "o1",
+          "text": "Uncomplicated callus formation"
+        },
+        {
+          "id": "o2",
+          "text": "Localized dermatitis"
+        }
+      ],
+      "rationale": "A long-bone fracture, respiratory change, and petechiae support fat embolism in the supplied terms.",
+      "optionRationales": {
+        "o0": "A long-bone fracture, respiratory change, and petechiae support fat embolism in the supplied terms.",
+        "o1": "Callus formation does not explain acute respiratory symptoms.",
+        "o2": "Dermatitis does not account for this fracture-related systemic pattern.",
+        "o3": "Retention does not explain dyspnea with petechiae."
+      }
+    },
+    {
+      "id": "patho-e5-076",
+      "topic": "Skin and Ortho",
+      "subtopic": "Fractures",
+      "stem": "Which client has multiple worksheet-listed factors that can delay fracture healing?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 4
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o3",
+          "text": "A client with stable alignment and no local soft-tissue injury"
+        },
+        {
+          "id": "o0",
+          "text": "An older client with diabetes, poor nutrition, and impaired circulation"
+        },
+        {
+          "id": "o1",
+          "text": "A young client with good nutrition and an aligned closed fracture"
+        },
+        {
+          "id": "o2",
+          "text": "A client without chronic disease whose tissue perfusion is adequate"
+        }
+      ],
+      "rationale": "Age, disease, poor nutrition, and perfusion problems can delay repair.",
+      "optionRationales": {
+        "o0": "Age, disease, poor nutrition, and perfusion problems can delay repair.",
+        "o1": "This profile has fewer of the listed delays.",
+        "o2": "Adequate perfusion supports healing.",
+        "o3": "Stable alignment and less tissue damage favor repair."
+      }
+    },
+    {
+      "id": "patho-e5-077",
+      "topic": "Skin and Ortho",
+      "subtopic": "Fractures",
+      "stem": "A client falls and has hip pain with a shortened, rotated leg. What should the nurse suspect?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 5
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o2",
+          "text": "Uncomplicated strain established by appearance alone"
+        },
+        {
+          "id": "o3",
+          "text": "Osteomyelitis established by appearance alone"
+        },
+        {
+          "id": "o0",
+          "text": "Hip fracture"
+        },
+        {
+          "id": "o1",
+          "text": "Contact dermatitis"
+        }
+      ],
+      "rationale": "The worksheet describes a shortened, rotated limb with hip fracture.",
+      "optionRationales": {
+        "o0": "The worksheet describes a shortened, rotated limb with hip fracture.",
+        "o1": "Dermatitis does not alter limb length.",
+        "o2": "Appearance raises concern for fracture rather than confirming a simple strain.",
+        "o3": "This appearance does not establish infection."
+      }
+    },
+    {
+      "id": "patho-e5-078",
+      "topic": "Skin and Ortho",
+      "subtopic": "Fractures",
+      "stem": "Arrange these events in the sequence of fracture repair described in the supplied trauma slides.",
+      "source": {
+        "name": "3140_11_Disorders of Musculoskeletal Function- Trauma, Infection, Neoplasms.pdf",
+        "path": "Pathophysiology/Exam%205/3140_11_Disorders%20of%20Musculoskeletal%20Function-%20Trauma%2C%20Infection%2C%20Neoplasms.pdf",
+        "page": 10
+      },
+      "approved": true,
+      "type": "ordering",
+      "correct": [
+        "o0",
+        "o1",
+        "o2",
+        "o3"
+      ],
+      "options": [
+        {
+          "id": "o2",
+          "text": "Callus forms and ossifies"
+        },
+        {
+          "id": "o0",
+          "text": "Hematoma forms"
+        },
+        {
+          "id": "o3",
+          "text": "Bone remodels"
+        },
+        {
+          "id": "o1",
+          "text": "Cells proliferate at the injury"
+        }
+      ],
+      "rationale": "The trauma slides progress from hematoma and cellular proliferation to callus, ossification, and remodeling.",
+      "optionRationales": {}
+    },
+    {
+      "id": "patho-e5-079",
+      "topic": "Skin and Ortho",
+      "subtopic": "Fractures",
+      "stem": "Select exactly three complications that can follow fractures.",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 4
+      },
+      "approved": true,
+      "type": "select-n",
+      "selectCount": 3,
+      "correct": [
+        "o0",
+        "o1",
+        "o2"
+      ],
+      "options": [
+        {
+          "id": "o0",
+          "text": "Compartment syndrome"
+        },
+        {
+          "id": "o1",
+          "text": "Fat embolism"
+        },
+        {
+          "id": "o2",
+          "text": "Venous thromboembolism from immobility"
+        },
+        {
+          "id": "o3",
+          "text": "Primary syphilis"
+        },
+        {
+          "id": "o4",
+          "text": "Inherited atopic dermatitis"
+        },
+        {
+          "id": "o5",
+          "text": "BPH"
+        }
+      ],
+      "rationale": "Pressure, marrow fat, and immobility explain the selected complications.",
+      "optionRationales": {
+        "o0": "Pressure, marrow fat, and immobility explain the selected complications.",
+        "o1": "Pressure, marrow fat, and immobility explain the selected complications.",
+        "o2": "Pressure, marrow fat, and immobility explain the selected complications.",
+        "o3": "Syphilis is a separate infection.",
+        "o4": "Atopy is not a fracture complication.",
+        "o5": "BPH is not caused by a fracture."
+      }
+    },
+    {
+      "id": "patho-e5-080",
+      "topic": "Skin and Ortho",
+      "subtopic": "Fractures",
+      "stem": "Match the fracture term to its defining feature.",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 3
+      },
+      "approved": true,
+      "type": "matching",
+      "targets": [
+        {
+          "id": "o3",
+          "text": "Only part of the bone is broken"
+        },
+        {
+          "id": "o2",
+          "text": "Skin remains intact"
+        },
+        {
+          "id": "o1",
+          "text": "Fragments are not aligned"
+        },
+        {
+          "id": "o0",
+          "text": "Horizontal fracture line"
+        }
+      ],
+      "pairs": [
+        {
+          "id": "p0",
+          "prompt": "Transverse",
+          "correct": "o0"
+        },
+        {
+          "id": "p1",
+          "prompt": "Displaced",
+          "correct": "o1"
+        },
+        {
+          "id": "p2",
+          "prompt": "Closed",
+          "correct": "o2"
+        },
+        {
+          "id": "p3",
+          "prompt": "Incomplete",
+          "correct": "o3"
+        }
+      ],
+      "rationale": "Direction, alignment, skin integrity, and completeness describe different aspects of a fracture.",
+      "optionRationales": {
+        "Transverse": "Transverse corresponds to horizontal fracture line.",
+        "Displaced": "Displaced corresponds to fragments are not aligned.",
+        "Closed": "Closed corresponds to skin remains intact.",
+        "Incomplete": "Incomplete corresponds to only part of the bone is broken."
+      }
+    },
+    {
+      "id": "patho-e5-081",
+      "topic": "Skin and Ortho",
+      "subtopic": "Osteomyelitis",
+      "stem": "A client develops bone infection after bacteria enter through an open wound. Which route explains the infection?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 5
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o3",
+          "text": "Degenerative cartilage wear"
+        },
+        {
+          "id": "o0",
+          "text": "Direct inoculation"
+        },
+        {
+          "id": "o1",
+          "text": "Latent viral reactivation"
+        },
+        {
+          "id": "o2",
+          "text": "Type IV hypersensitivity"
+        }
+      ],
+      "rationale": "The worksheet identifies direct bacterial entry through a wound.",
+      "optionRationales": {
+        "o0": "The worksheet identifies direct bacterial entry through a wound.",
+        "o1": "Viral reactivation explains a different disease.",
+        "o2": "Delayed allergy is not bone infection.",
+        "o3": "Degeneration explains OA."
+      }
+    },
+    {
+      "id": "patho-e5-082",
+      "topic": "Skin and Ortho",
+      "subtopic": "Osteomyelitis",
+      "stem": "A client develops osteomyelitis after a bloodstream infection. What route of spread occurred?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 5
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o2",
+          "text": "Pressure-induced ischemia alone"
+        },
+        {
+          "id": "o3",
+          "text": "Mechanical cartilage erosion"
+        },
+        {
+          "id": "o0",
+          "text": "Hematogenous spread"
+        },
+        {
+          "id": "o1",
+          "text": "Direct contact with a skin allergen"
+        }
+      ],
+      "rationale": "Hematogenous means spread through the bloodstream.",
+      "optionRationales": {
+        "o0": "Hematogenous means spread through the bloodstream.",
+        "o1": "An allergen causes a different response.",
+        "o2": "Pressure alone does not establish bacterial entry into bone.",
+        "o3": "Cartilage wear is not the infection route."
+      }
+    },
+    {
+      "id": "patho-e5-083",
+      "topic": "Skin and Ortho",
+      "subtopic": "Osteomyelitis",
+      "stem": "Which client has the greatest combination of listed risks for osteomyelitis?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 5
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o1",
+          "text": "A client with seasonal allergies and intact skin"
+        },
+        {
+          "id": "o2",
+          "text": "A client with a healed sprain and normal circulation"
+        },
+        {
+          "id": "o3",
+          "text": "A client with a stable nevus and no open wounds"
+        },
+        {
+          "id": "o0",
+          "text": "A client with diabetes, peripheral vascular disease, and an infected foot wound"
+        }
+      ],
+      "rationale": "Diabetes, poor circulation, and a wound increase infection vulnerability.",
+      "optionRationales": {
+        "o0": "Diabetes, poor circulation, and a wound increase infection vulnerability.",
+        "o1": "Atopy is not the listed risk combination.",
+        "o2": "A healed sprain does not supply an infection route.",
+        "o3": "A stable nevus does not establish bone infection risk."
+      }
+    },
+    {
+      "id": "patho-e5-084",
+      "topic": "Skin and Ortho",
+      "subtopic": "Osteomyelitis",
+      "stem": "Why should a chronic infected wound in a client with diabetes prompt concern beyond the skin?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 5
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o1",
+          "text": "Every wound is limited permanently to the epidermis"
+        },
+        {
+          "id": "o2",
+          "text": "Diabetes prevents direct bacterial entry"
+        },
+        {
+          "id": "o3",
+          "text": "A skin infection must become an autoimmune joint disease"
+        },
+        {
+          "id": "o0",
+          "text": "Bacteria can enter deeper tissue and involve bone"
+        }
+      ],
+      "rationale": "Direct entry can allow extension into bone, especially in a high-risk client.",
+      "optionRationales": {
+        "o0": "Direct entry can allow extension into bone, especially in a high-risk client.",
+        "o1": "Wounds can involve deeper structures.",
+        "o2": "Diabetes does not protect against bacterial entry.",
+        "o3": "Infection does not have to become an autoimmune process."
+      }
+    },
+    {
+      "id": "patho-e5-085",
+      "topic": "Skin and Ortho",
+      "subtopic": "Osteomyelitis",
+      "stem": "Which history specifically suggests hematogenous osteomyelitis?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 5
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o0",
+          "text": "Recent bacteremia followed by suspected bone infection"
+        },
+        {
+          "id": "o1",
+          "text": "A new adhesive rash without systemic infection"
+        },
+        {
+          "id": "o2",
+          "text": "A remote ankle sprain with full recovery"
+        },
+        {
+          "id": "o3",
+          "text": "A stable pressure mark that resolves after repositioning"
+        }
+      ],
+      "rationale": "Bacteremia provides a bloodstream source for seeding bone.",
+      "optionRationales": {
+        "o0": "Bacteremia provides a bloodstream source for seeding bone.",
+        "o1": "A contact rash is not bloodstream infection.",
+        "o2": "A healed sprain does not explain seeding.",
+        "o3": "A resolving pressure mark does not identify an infection route."
+      }
+    },
+    {
+      "id": "patho-e5-086",
+      "topic": "Skin and Ortho",
+      "subtopic": "Osteomyelitis",
+      "stem": "Select exactly three populations the worksheet identifies as being at increased risk for osteomyelitis.",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 5
+      },
+      "approved": true,
+      "type": "select-n",
+      "selectCount": 3,
+      "correct": [
+        "o0",
+        "o1",
+        "o2"
+      ],
+      "options": [
+        {
+          "id": "o1",
+          "text": "People with peripheral vascular disease"
+        },
+        {
+          "id": "o2",
+          "text": "Immunocompromised people"
+        },
+        {
+          "id": "o3",
+          "text": "People with an isolated stable mole"
+        },
+        {
+          "id": "o4",
+          "text": "People with a remote healed sprain"
+        },
+        {
+          "id": "o5",
+          "text": "People with a minor refractive error alone"
+        },
+        {
+          "id": "o0",
+          "text": "People with diabetes"
+        }
+      ],
+      "rationale": "The selected populations have the listed infection or perfusion vulnerabilities.",
+      "optionRationales": {
+        "o0": "The selected populations have the listed infection or perfusion vulnerabilities.",
+        "o1": "The selected populations have the listed infection or perfusion vulnerabilities.",
+        "o2": "The selected populations have the listed infection or perfusion vulnerabilities.",
+        "o3": "A stable mole is not a listed risk.",
+        "o4": "A healed sprain is not a listed population risk.",
+        "o5": "An isolated refractive error is unrelated."
+      }
+    },
+    {
+      "id": "patho-e5-087",
+      "topic": "Skin and Ortho",
+      "subtopic": "Osteomyelitis",
+      "stem": "Which comparison correctly distinguishes cellulitis from osteomyelitis?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 5
+      },
+      "approved": true,
+      "type": "sata",
+      "correct": [
+        "o0",
+        "o1"
+      ],
+      "options": [
+        {
+          "id": "o3",
+          "text": "Cellulitis affects ligaments; osteomyelitis affects tendons"
+        },
+        {
+          "id": "o4",
+          "text": "Osteomyelitis means cartilage degeneration without infection"
+        },
+        {
+          "id": "o0",
+          "text": "Cellulitis involves deep skin tissue"
+        },
+        {
+          "id": "o1",
+          "text": " osteomyelitis involves bone"
+        },
+        {
+          "id": "o2",
+          "text": "Both terms mean inflammation limited to epidermis"
+        }
+      ],
+      "rationale": "The anatomical site differentiates these infections.",
+      "optionRationales": {
+        "o0": "The anatomical site differentiates these infections.",
+        "o1": "The anatomical site differentiates these infections.",
+        "o2": "Cellulitis reaches dermis and subcutaneous tissue, while osteomyelitis is deeper in bone.",
+        "o3": "These are not the structures defining the infections.",
+        "o4": "Degenerative cartilage change describes OA."
+      }
+    },
+    {
+      "id": "patho-e5-088",
+      "topic": "Skin and Ortho",
+      "subtopic": "Osteomyelitis",
+      "stem": "A high-risk client has no open wound but develops bone infection. Which explanation remains possible?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 5
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o2",
+          "text": "Bone infection requires visible skin damage over the site"
+        },
+        {
+          "id": "o3",
+          "text": "Only viral reactivation can infect bone beneath intact skin"
+        },
+        {
+          "id": "o0",
+          "text": "Bacteria reached bone through the bloodstream"
+        },
+        {
+          "id": "o1",
+          "text": "An intact skin surface excludes osteomyelitis"
+        }
+      ],
+      "rationale": "Hematogenous infection can occur without a local wound.",
+      "optionRationales": {
+        "o0": "Hematogenous infection can occur without a local wound.",
+        "o1": "Intact skin does not exclude bloodstream spread.",
+        "o2": "A visible wound is required only for some direct-entry routes.",
+        "o3": "The supplied mechanism is bacterial spread."
+      }
+    },
+    {
+      "id": "patho-e5-089",
+      "topic": "Skin and Ortho",
+      "subtopic": "Osteomyelitis",
+      "stem": "The provider asks the nurse to document wounds and recent bloodstream infections in a client with suspected osteomyelitis. Which statements explain this request? Select all that apply.",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 5
+      },
+      "approved": true,
+      "type": "sata",
+      "correct": [
+        "o0",
+        "o1"
+      ],
+      "options": [
+        {
+          "id": "o1",
+          "text": "A bloodstream infection can seed bone"
+        },
+        {
+          "id": "o2",
+          "text": "A closed skin surface rules out every route"
+        },
+        {
+          "id": "o3",
+          "text": "The history determines that the disease is noninfectious"
+        },
+        {
+          "id": "o0",
+          "text": "An open wound can provide a direct entry route"
+        }
+      ],
+      "rationale": "Both routes are identified in the worksheet.",
+      "optionRationales": {
+        "o0": "Both routes are identified in the worksheet.",
+        "o1": "Both routes are identified in the worksheet.",
+        "o2": "Hematogenous spread can occur with intact skin.",
+        "o3": "The history evaluates infectious routes."
+      }
+    },
+    {
+      "id": "patho-e5-090",
+      "topic": "Skin and Ortho",
+      "subtopic": "Osteomyelitis",
+      "stem": "Which clinical history should be included in a handoff about osteomyelitis risk?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 5
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o0",
+          "text": "Immunosuppression and poor circulation near a chronic wound"
+        },
+        {
+          "id": "o1",
+          "text": "A favorite sunscreen brand without skin injury"
+        },
+        {
+          "id": "o2",
+          "text": "A stable childhood birthmark"
+        },
+        {
+          "id": "o3",
+          "text": "A resolved episode of itching after a new detergent"
+        }
+      ],
+      "rationale": "The selected history identifies impaired defenses and a possible route of infection.",
+      "optionRationales": {
+        "o0": "The selected history identifies impaired defenses and a possible route of infection.",
+        "o1": "Product preference alone does not explain bone infection risk.",
+        "o2": "A stable birthmark is unrelated.",
+        "o3": "A resolved contact reaction is not the relevant infection pathway."
+      }
+    },
+    {
+      "id": "patho-e5-091",
+      "topic": "Skin and Ortho",
+      "subtopic": "Osteoporosis",
+      "stem": "Why can osteoporosis cause a fracture after relatively minor trauma?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 5
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o3",
+          "text": "A ligament injury eliminates the bone matrix"
+        },
+        {
+          "id": "o0",
+          "text": "Reduced bone mass and density weaken the skeleton"
+        },
+        {
+          "id": "o1",
+          "text": "Excess bone density prevents normal movement"
+        },
+        {
+          "id": "o2",
+          "text": "An acute bacterial infection dissolves every joint"
+        }
+      ],
+      "rationale": "Lower mass and increased porosity reduce bone strength.",
+      "optionRationales": {
+        "o0": "Lower mass and increased porosity reduce bone strength.",
+        "o1": "The problem is reduced strength, not excess density.",
+        "o2": "This is not the defining infectious process.",
+        "o3": "Ligament injury does not define osteoporosis."
+      }
+    },
+    {
+      "id": "patho-e5-092",
+      "topic": "Skin and Ortho",
+      "subtopic": "Osteoporosis",
+      "stem": "Which history increases osteoporosis risk in a postmenopausal client?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 5
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o3",
+          "text": "No smoking and adequate calcium intake"
+        },
+        {
+          "id": "o0",
+          "text": "Reduced estrogen exposure after menopause"
+        },
+        {
+          "id": "o1",
+          "text": "Increased lifelong estrogen with no other risks"
+        },
+        {
+          "id": "o2",
+          "text": "Regular weight-bearing activity with adequate nutrition"
+        }
+      ],
+      "rationale": "The worksheet links postmenopausal hormone changes to increased bone loss.",
+      "optionRationales": {
+        "o0": "The worksheet links postmenopausal hormone changes to increased bone loss.",
+        "o1": "This reverses the listed hormone relationship.",
+        "o2": "Mechanical loading and adequate nutrition are more supportive.",
+        "o3": "These choices avoid listed modifiable risks."
+      }
+    },
+    {
+      "id": "patho-e5-093",
+      "topic": "Skin and Ortho",
+      "subtopic": "Osteoporosis",
+      "stem": "Why can prolonged immobility contribute to bone loss?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 5
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o2",
+          "text": "Immobility guarantees increased bone formation"
+        },
+        {
+          "id": "o3",
+          "text": "Reduced activity permanently prevents osteoclast function"
+        },
+        {
+          "id": "o0",
+          "text": "Less mechanical stress reduces stimulation that maintains bone"
+        },
+        {
+          "id": "o1",
+          "text": "Immobility increases muscle loading on the skeleton"
+        }
+      ],
+      "rationale": "The worksheet associates reduced muscle-generated mechanical stress with osteoporosis.",
+      "optionRationales": {
+        "o0": "The worksheet associates reduced muscle-generated mechanical stress with osteoporosis.",
+        "o1": "Immobility lowers rather than increases loading.",
+        "o2": "Reduced activity does not guarantee formation.",
+        "o3": "It does not permanently stop resorption."
+      }
+    },
+    {
+      "id": "patho-e5-094",
+      "topic": "Skin and Ortho",
+      "subtopic": "Osteoporosis",
+      "stem": "Which nutrient pattern raises concern for reduced bone maintenance?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 5
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o1",
+          "text": "Adequate calcium and vitamin D with varied protein sources"
+        },
+        {
+          "id": "o2",
+          "text": "A balanced intake meeting nutritional needs"
+        },
+        {
+          "id": "o3",
+          "text": "Adequate intake with routine prescribed follow-up"
+        },
+        {
+          "id": "o0",
+          "text": "Low calcium, vitamin D, and protein intake"
+        }
+      ],
+      "rationale": "The worksheet lists deficiencies of these nutrients as risks.",
+      "optionRationales": {
+        "o0": "The worksheet lists deficiencies of these nutrients as risks.",
+        "o1": "Adequate intake avoids those listed deficits.",
+        "o2": "A balanced diet does not demonstrate the specified risk.",
+        "o3": "Routine monitoring and adequate intake do not create the deficiency pattern."
+      }
+    },
+    {
+      "id": "patho-e5-095",
+      "topic": "Skin and Ortho",
+      "subtopic": "Osteoporosis",
+      "stem": "A client with osteoporosis develops increasing thoracic curvature. Which complication is consistent with the worksheet?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 5
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o0",
+          "text": "Kyphosis associated with vertebral compression"
+        },
+        {
+          "id": "o1",
+          "text": "A spiral fracture of every rib"
+        },
+        {
+          "id": "o2",
+          "text": "Testicular torsion"
+        },
+        {
+          "id": "o3",
+          "text": "Acute contact dermatitis"
+        }
+      ],
+      "rationale": "Osteoporosis can lead to vertebral compression and kyphosis.",
+      "optionRationales": {
+        "o0": "Osteoporosis can lead to vertebral compression and kyphosis.",
+        "o1": "This is not the described mechanism of spinal curvature.",
+        "o2": "Torsion is unrelated.",
+        "o3": "Dermatitis does not produce structural spinal change."
+      }
+    },
+    {
+      "id": "patho-e5-096",
+      "topic": "Skin and Ortho",
+      "subtopic": "Osteoporosis",
+      "stem": "Which condition can increase bone resorption and contribute to osteoporosis?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 5
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o0",
+          "text": "Hyperparathyroidism"
+        },
+        {
+          "id": "o1",
+          "text": "An isolated benign nevus"
+        },
+        {
+          "id": "o2",
+          "text": "A resolved muscle strain"
+        },
+        {
+          "id": "o3",
+          "text": "BPH without renal complications"
+        }
+      ],
+      "rationale": "The worksheet links PTH excess to breakdown of bone.",
+      "optionRationales": {
+        "o0": "The worksheet links PTH excess to breakdown of bone.",
+        "o1": "A nevus does not increase resorption.",
+        "o2": "A resolved strain does not establish endocrine bone loss.",
+        "o3": "Uncomplicated BPH does not provide the listed mechanism."
+      }
+    },
+    {
+      "id": "patho-e5-097",
+      "topic": "Skin and Ortho",
+      "subtopic": "Osteoporosis",
+      "stem": "Select exactly three worksheet-listed osteoporosis risks.",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 5
+      },
+      "approved": true,
+      "type": "select-n",
+      "selectCount": 3,
+      "correct": [
+        "o0",
+        "o1",
+        "o2"
+      ],
+      "options": [
+        {
+          "id": "o5",
+          "text": "Adequate protein intake"
+        },
+        {
+          "id": "o0",
+          "text": "Long-term steroid exposure"
+        },
+        {
+          "id": "o1",
+          "text": "Smoking"
+        },
+        {
+          "id": "o2",
+          "text": "Sedentary lifestyle"
+        },
+        {
+          "id": "o3",
+          "text": "Regular mechanical loading"
+        },
+        {
+          "id": "o4",
+          "text": "Adequate calcium intake"
+        }
+      ],
+      "rationale": "Steroids, smoking, and inactivity are listed risks.",
+      "optionRationales": {
+        "o0": "Steroids, smoking, and inactivity are listed risks.",
+        "o1": "Steroids, smoking, and inactivity are listed risks.",
+        "o2": "Steroids, smoking, and inactivity are listed risks.",
+        "o3": "Regular loading supports bone maintenance.",
+        "o4": "Adequate calcium avoids a deficiency risk.",
+        "o5": "Adequate protein supports tissue maintenance."
+      }
+    },
+    {
+      "id": "patho-e5-098",
+      "topic": "Skin and Ortho",
+      "subtopic": "Osteoporosis",
+      "stem": "Which injury pattern is especially consistent with an osteoporosis complication?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 5
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o2",
+          "text": "A painless primary chancre"
+        },
+        {
+          "id": "o3",
+          "text": "A unilateral vesicular eruption"
+        },
+        {
+          "id": "o0",
+          "text": "Hip fracture after a low-energy fall"
+        },
+        {
+          "id": "o1",
+          "text": "An adhesive rash on intact skin"
+        }
+      ],
+      "rationale": "Fragile bone can fracture with relatively low-energy trauma, including at the hip.",
+      "optionRationales": {
+        "o0": "Fragile bone can fracture with relatively low-energy trauma, including at the hip.",
+        "o1": "Dermatitis is unrelated to reduced bone density.",
+        "o2": "Syphilis is an infection.",
+        "o3": "Zoster is viral reactivation."
+      }
+    },
+    {
+      "id": "patho-e5-099",
+      "topic": "Skin and Ortho",
+      "subtopic": "Osteoporosis",
+      "stem": "A client asks why alcohol use is included in the bone-health history. Which answer matches the worksheet?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 5
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o1",
+          "text": "Alcohol always increases mineral deposition"
+        },
+        {
+          "id": "o2",
+          "text": "Alcohol prevents bone resorption"
+        },
+        {
+          "id": "o3",
+          "text": "Alcohol strengthens bone by replacing calcium"
+        },
+        {
+          "id": "o0",
+          "text": "Alcohol can inhibit osteoblast activity"
+        }
+      ],
+      "rationale": "The worksheet states that alcohol inhibits osteoblasts.",
+      "optionRationales": {
+        "o0": "The worksheet states that alcohol inhibits osteoblasts.",
+        "o1": "It does not invariably increase bone formation.",
+        "o2": "It does not prevent resorption.",
+        "o3": "Alcohol does not replace calcium."
+      }
+    },
+    {
+      "id": "patho-e5-100",
+      "topic": "Skin and Ortho",
+      "subtopic": "Osteoporosis",
+      "stem": "Match each osteoporosis factor to its connection with bone weakness.",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 5
+      },
+      "approved": true,
+      "type": "matching",
+      "targets": [
+        {
+          "id": "o3",
+          "text": "Increased bone resorption"
+        },
+        {
+          "id": "o2",
+          "text": "Fewer materials needed for bone maintenance"
+        },
+        {
+          "id": "o1",
+          "text": "Reduced mechanical loading"
+        },
+        {
+          "id": "o0",
+          "text": "Reduced estrogen-related protection"
+        }
+      ],
+      "pairs": [
+        {
+          "id": "p0",
+          "prompt": "Postmenopause",
+          "correct": "o0"
+        },
+        {
+          "id": "p1",
+          "prompt": "Immobility",
+          "correct": "o1"
+        },
+        {
+          "id": "p2",
+          "prompt": "Nutritional deficits",
+          "correct": "o2"
+        },
+        {
+          "id": "p3",
+          "prompt": "Hyperparathyroidism",
+          "correct": "o3"
+        }
+      ],
+      "rationale": "The factors weaken bone through hormonal, mechanical, nutritional, or resorptive pathways.",
+      "optionRationales": {
+        "Postmenopause": "Postmenopause corresponds to reduced estrogen-related protection.",
+        "Immobility": "Immobility corresponds to reduced mechanical loading.",
+        "Nutritional deficits": "Nutritional deficits corresponds to fewer materials needed for bone maintenance.",
+        "Hyperparathyroidism": "Hyperparathyroidism corresponds to increased bone resorption."
+      }
+    },
+    {
+      "id": "patho-e5-101",
+      "topic": "Rheumatic and Reproductive/STI",
+      "subtopic": "Arthritis",
+      "stem": "A client has symmetric hand swelling, prolonged morning stiffness, and fatigue. Which process best fits?",
+      "source": {
+        "name": "3140_12_Disorders of Musculoskeletal Function.pdf",
+        "path": "Pathophysiology/Exam%205/3140_12_Disorders%20of%20Musculoskeletal%20Function.pdf",
+        "page": 3
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o0",
+          "text": "Autoimmune inflammation of synovial tissue"
+        },
+        {
+          "id": "o1",
+          "text": "Localized cartilage wear as the only mechanism"
+        },
+        {
+          "id": "o2",
+          "text": "Bacterial infection of the bone marrow"
+        },
+        {
+          "id": "o3",
+          "text": "Acute ligament tearing"
+        }
+      ],
+      "rationale": "The supplied RA slides describe systemic autoimmune synovitis with symmetric joint findings.",
+      "optionRationales": {
+        "o0": "The supplied RA slides describe systemic autoimmune synovitis with symmetric joint findings.",
+        "o1": "OA is degenerative and does not explain the systemic inflammatory pattern as well.",
+        "o2": "Osteomyelitis is an infection of bone.",
+        "o3": "A ligament injury does not explain chronic symmetric inflammation."
+      }
+    },
+    {
+      "id": "patho-e5-102",
+      "topic": "Rheumatic and Reproductive/STI",
+      "subtopic": "Arthritis",
+      "stem": "An older client’s knee pain worsens after prolonged walking and is accompanied by crepitus. Which process is most consistent?",
+      "source": {
+        "name": "3140_12_Disorders of Musculoskeletal Function.pdf",
+        "path": "Pathophysiology/Exam%205/3140_12_Disorders%20of%20Musculoskeletal%20Function.pdf",
+        "page": 5
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o3",
+          "text": "Direct bacterial entry into bone"
+        },
+        {
+          "id": "o0",
+          "text": "Degeneration of articular cartilage"
+        },
+        {
+          "id": "o1",
+          "text": "Autoimmune destruction of skin melanocytes"
+        },
+        {
+          "id": "o2",
+          "text": "Latent virus reactivation"
+        }
+      ],
+      "rationale": "OA involves cartilage breakdown and use-related pain with crepitus.",
+      "optionRationales": {
+        "o0": "OA involves cartilage breakdown and use-related pain with crepitus.",
+        "o1": "This does not describe OA or the joint pattern.",
+        "o2": "Viral reactivation does not explain this chronic mechanical pattern.",
+        "o3": "Bone infection has a different mechanism."
+      }
+    },
+    {
+      "id": "patho-e5-103",
+      "topic": "Rheumatic and Reproductive/STI",
+      "subtopic": "Arthritis",
+      "stem": "A client with inflammatory arthritis develops ulnar deviation. Which condition is most associated with this deformity in the course materials?",
+      "source": {
+        "name": "3140_12_Disorders of Musculoskeletal Function.pdf",
+        "path": "Pathophysiology/Exam%205/3140_12_Disorders%20of%20Musculoskeletal%20Function.pdf",
+        "page": 3
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o2",
+          "text": "Cellulitis"
+        },
+        {
+          "id": "o3",
+          "text": "Osteoporosis alone"
+        },
+        {
+          "id": "o0",
+          "text": "Rheumatoid arthritis"
+        },
+        {
+          "id": "o1",
+          "text": "An uncomplicated tendon strain"
+        }
+      ],
+      "rationale": "Ulnar deviation is a listed RA deformity.",
+      "optionRationales": {
+        "o0": "Ulnar deviation is a listed RA deformity.",
+        "o1": "A strain does not explain the chronic joint deformity pattern.",
+        "o2": "Cellulitis affects skin tissue.",
+        "o3": "Osteoporosis affects bone density, not this characteristic joint deformity."
+      }
+    },
+    {
+      "id": "patho-e5-104",
+      "topic": "Rheumatic and Reproductive/STI",
+      "subtopic": "Arthritis",
+      "stem": "Which symptom pattern favors OA over RA?",
+      "source": {
+        "name": "3140_12_Disorders of Musculoskeletal Function.pdf",
+        "path": "Pathophysiology/Exam%205/3140_12_Disorders%20of%20Musculoskeletal%20Function.pdf",
+        "page": 5
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o2",
+          "text": "Symmetric soft swollen joints with ulnar deviation"
+        },
+        {
+          "id": "o3",
+          "text": "Systemic inflammatory findings with hand deformities"
+        },
+        {
+          "id": "o0",
+          "text": "Pain increases with joint use and crepitus is present"
+        },
+        {
+          "id": "o1",
+          "text": "Prolonged morning stiffness with systemic fatigue"
+        }
+      ],
+      "rationale": "Use-related pain and crepitus support OA.",
+      "optionRationales": {
+        "o0": "Use-related pain and crepitus support OA.",
+        "o1": "Prolonged inflammatory stiffness and fatigue favor RA.",
+        "o2": "This describes a typical RA pattern.",
+        "o3": "Systemic inflammation and listed deformities favor RA."
+      }
+    },
+    {
+      "id": "patho-e5-105",
+      "topic": "Rheumatic and Reproductive/STI",
+      "subtopic": "Arthritis",
+      "stem": "Why can RA affect tissues outside the joints?",
+      "source": {
+        "name": "3140_12_Disorders of Musculoskeletal Function.pdf",
+        "path": "Pathophysiology/Exam%205/3140_12_Disorders%20of%20Musculoskeletal%20Function.pdf",
+        "page": 3
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o1",
+          "text": "It is limited to friction at one cartilage surface"
+        },
+        {
+          "id": "o2",
+          "text": "It is caused solely by loss of calcium from bone"
+        },
+        {
+          "id": "o3",
+          "text": "It is a local strain with no immune involvement"
+        },
+        {
+          "id": "o0",
+          "text": "It is a systemic autoimmune inflammatory disease"
+        }
+      ],
+      "rationale": "The worksheet and slides describe systemic effects from RA.",
+      "optionRationales": {
+        "o0": "The worksheet and slides describe systemic effects from RA.",
+        "o1": "That description better fits a local degenerative concept.",
+        "o2": "Calcium loss does not define RA.",
+        "o3": "RA involves immunity and inflammation."
+      }
+    },
+    {
+      "id": "patho-e5-106",
+      "topic": "Rheumatic and Reproductive/STI",
+      "subtopic": "Arthritis",
+      "stem": "Match each finding to the condition it most strongly supports in this comparison.",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 6
+      },
+      "approved": true,
+      "type": "matching",
+      "targets": [
+        {
+          "id": "o3",
+          "text": "Osteoarthritis"
+        },
+        {
+          "id": "o2",
+          "text": "Rheumatoid arthritis"
+        },
+        {
+          "id": "o1",
+          "text": "Osteoarthritis"
+        },
+        {
+          "id": "o0",
+          "text": "Rheumatoid arthritis"
+        }
+      ],
+      "pairs": [
+        {
+          "id": "p0",
+          "prompt": "Ulnar deviation",
+          "correct": "o0"
+        },
+        {
+          "id": "p1",
+          "prompt": "Activity-related pain with crepitus",
+          "correct": "o1"
+        },
+        {
+          "id": "p2",
+          "prompt": "Soft spongy inflammatory joint swelling",
+          "correct": "o2"
+        },
+        {
+          "id": "p3",
+          "prompt": "Degenerative cartilage loss",
+          "correct": "o3"
+        }
+      ],
+      "rationale": "The worksheet distinguishes inflammatory RA from degenerative OA using these patterns.",
+      "optionRationales": {
+        "Ulnar deviation": "Ulnar deviation corresponds to rheumatoid arthritis.",
+        "Activity-related pain with crepitus": "Activity-related pain with crepitus corresponds to osteoarthritis.",
+        "Soft spongy inflammatory joint swelling": "Soft spongy inflammatory joint swelling corresponds to rheumatoid arthritis.",
+        "Degenerative cartilage loss": "Degenerative cartilage loss corresponds to osteoarthritis."
+      }
+    },
+    {
+      "id": "patho-e5-107",
+      "topic": "Rheumatic and Reproductive/STI",
+      "subtopic": "Arthritis",
+      "stem": "Select exactly three findings consistent with the RA description in the supplied slides.",
+      "source": {
+        "name": "3140_12_Disorders of Musculoskeletal Function.pdf",
+        "path": "Pathophysiology/Exam%205/3140_12_Disorders%20of%20Musculoskeletal%20Function.pdf",
+        "page": 3
+      },
+      "approved": true,
+      "type": "select-n",
+      "selectCount": 3,
+      "correct": [
+        "o0",
+        "o1",
+        "o2"
+      ],
+      "options": [
+        {
+          "id": "o3",
+          "text": "Isolated painful vesicles in a dermatome"
+        },
+        {
+          "id": "o4",
+          "text": "A shortened rotated limb after a fall"
+        },
+        {
+          "id": "o5",
+          "text": "An intact nonblanchable sacral lesion"
+        },
+        {
+          "id": "o0",
+          "text": "Symmetric joint swelling"
+        },
+        {
+          "id": "o1",
+          "text": "Prolonged morning stiffness"
+        },
+        {
+          "id": "o2",
+          "text": "Joint deformities"
+        }
+      ],
+      "rationale": "The selected findings fit chronic inflammatory arthritis.",
+      "optionRationales": {
+        "o0": "The selected findings fit chronic inflammatory arthritis.",
+        "o1": "The selected findings fit chronic inflammatory arthritis.",
+        "o2": "The selected findings fit chronic inflammatory arthritis.",
+        "o3": "Dermatomal vesicles suggest shingles.",
+        "o4": "The limb finding suggests hip fracture.",
+        "o5": "The skin finding suggests a pressure injury."
+      }
+    },
+    {
+      "id": "patho-e5-108",
+      "topic": "Rheumatic and Reproductive/STI",
+      "subtopic": "Arthritis",
+      "stem": "Imaging shows joint-space narrowing and osteophytes in a client with chronic use-related pain. Which diagnosis best fits?",
+      "source": {
+        "name": "3140_12_Disorders of Musculoskeletal Function.pdf",
+        "path": "Pathophysiology/Exam%205/3140_12_Disorders%20of%20Musculoskeletal%20Function.pdf",
+        "page": 5
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o3",
+          "text": "Acute testicular torsion"
+        },
+        {
+          "id": "o0",
+          "text": "Osteoarthritis"
+        },
+        {
+          "id": "o1",
+          "text": "Primary syphilis"
+        },
+        {
+          "id": "o2",
+          "text": "Cellulitis"
+        }
+      ],
+      "rationale": "The OA slides describe cartilage loss, narrowing, and osteophytes.",
+      "optionRationales": {
+        "o0": "The OA slides describe cartilage loss, narrowing, and osteophytes.",
+        "o1": "Syphilis does not explain this degenerative radiographic pattern.",
+        "o2": "Cellulitis is a skin infection.",
+        "o3": "Torsion affects the spermatic cord."
+      }
+    },
+    {
+      "id": "patho-e5-109",
+      "topic": "Rheumatic and Reproductive/STI",
+      "subtopic": "Arthritis",
+      "stem": "Which complication listed in the worksheet reflects RA’s systemic nature?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 6
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o2",
+          "text": "BPH"
+        },
+        {
+          "id": "o3",
+          "text": "Contact dermatitis from adhesive"
+        },
+        {
+          "id": "o0",
+          "text": "Vasculitis"
+        },
+        {
+          "id": "o1",
+          "text": "Primary varicella"
+        }
+      ],
+      "rationale": "Vascular inflammation is listed among RA’s systemic complications.",
+      "optionRationales": {
+        "o0": "Vascular inflammation is listed among RA’s systemic complications.",
+        "o1": "Varicella is a viral infection.",
+        "o2": "BPH is prostate enlargement.",
+        "o3": "An adhesive reaction is a separate local hypersensitivity process."
+      }
+    },
+    {
+      "id": "patho-e5-110",
+      "topic": "Rheumatic and Reproductive/STI",
+      "subtopic": "Arthritis",
+      "stem": "A client with RA says that morning stiffness limits dressing before it eases with movement. Which assessment best helps characterize the inflammatory pattern?",
+      "source": {
+        "name": "3140_12_Disorders of Musculoskeletal Function.pdf",
+        "path": "Pathophysiology/Exam%205/3140_12_Disorders%20of%20Musculoskeletal%20Function.pdf",
+        "page": 3
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o1",
+          "text": "Assume any stiffness establishes a fracture"
+        },
+        {
+          "id": "o2",
+          "text": "Classify the disease solely from the client’s age"
+        },
+        {
+          "id": "o3",
+          "text": "Use the absence of skin vesicles as the defining assessment"
+        },
+        {
+          "id": "o0",
+          "text": "Ask how long the morning stiffness lasts and which joints are affected"
+        }
+      ],
+      "rationale": "Duration and joint distribution help distinguish the inflammatory pattern described in RA.",
+      "optionRationales": {
+        "o0": "Duration and joint distribution help distinguish the inflammatory pattern described in RA.",
+        "o1": "Stiffness alone does not diagnose fracture.",
+        "o2": "Age alone does not characterize arthritis type.",
+        "o3": "Vesicles are not the defining comparison."
+      }
+    },
+    {
+      "id": "patho-e5-111",
+      "topic": "Rheumatic and Reproductive/STI",
+      "subtopic": "STIs",
+      "stem": "A client has a painless genital chancre after a sexual exposure. Which stage and infection best fit?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 6
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o0",
+          "text": "Primary syphilis"
+        },
+        {
+          "id": "o1",
+          "text": "Secondary syphilis"
+        },
+        {
+          "id": "o2",
+          "text": "Tertiary syphilis"
+        },
+        {
+          "id": "o3",
+          "text": "Vesicular genital herpes"
+        }
+      ],
+      "rationale": "A painless chancre is the primary syphilis manifestation.",
+      "optionRationales": {
+        "o0": "A painless chancre is the primary syphilis manifestation.",
+        "o1": "Secondary disease has a rash and systemic symptoms.",
+        "o2": "Tertiary disease causes late organ injury.",
+        "o3": "HSV vesicles are generally painful and follow a different progression."
+      }
+    },
+    {
+      "id": "patho-e5-112",
+      "topic": "Rheumatic and Reproductive/STI",
+      "subtopic": "STIs",
+      "stem": "A client with untreated syphilis develops a nonpruritic rash and flu-like symptoms. Which stage fits?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 6
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o0",
+          "text": "Secondary"
+        },
+        {
+          "id": "o1",
+          "text": "Primary"
+        },
+        {
+          "id": "o2",
+          "text": "Tertiary"
+        },
+        {
+          "id": "o3",
+          "text": "HSV prodrome"
+        }
+      ],
+      "rationale": "The worksheet assigns rash and flu-like symptoms to secondary syphilis.",
+      "optionRationales": {
+        "o0": "The worksheet assigns rash and flu-like symptoms to secondary syphilis.",
+        "o1": "Primary disease produces a chancre.",
+        "o2": "Tertiary disease involves late organ injury.",
+        "o3": "HSV prodrome causes local burning, itching, or tingling."
+      }
+    },
+    {
+      "id": "patho-e5-113",
+      "topic": "Rheumatic and Reproductive/STI",
+      "subtopic": "STIs",
+      "stem": "A client asks which listed STI is caused by a protozoan. Which answer is correct?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 6
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o3",
+          "text": "Genital herpes"
+        },
+        {
+          "id": "o0",
+          "text": "Trichomoniasis"
+        },
+        {
+          "id": "o1",
+          "text": "Gonorrhea"
+        },
+        {
+          "id": "o2",
+          "text": "Syphilis"
+        }
+      ],
+      "rationale": "Trichomonas vaginalis is a protozoan.",
+      "optionRationales": {
+        "o0": "Trichomonas vaginalis is a protozoan.",
+        "o1": "Gonorrhea is bacterial.",
+        "o2": "Syphilis is bacterial.",
+        "o3": "HSV is viral."
+      }
+    },
+    {
+      "id": "patho-e5-114",
+      "topic": "Rheumatic and Reproductive/STI",
+      "subtopic": "STIs",
+      "stem": "Which discharge description is particularly associated with trichomoniasis in the worksheet?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 6
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o2",
+          "text": "Clusters of dry crusted vesicles"
+        },
+        {
+          "id": "o3",
+          "text": "A changing pigmented lesion"
+        },
+        {
+          "id": "o0",
+          "text": "Green-yellow frothy discharge"
+        },
+        {
+          "id": "o1",
+          "text": "No discharge with a single painless chancre"
+        }
+      ],
+      "rationale": "The worksheet identifies frothy green-yellow discharge.",
+      "optionRationales": {
+        "o0": "The worksheet identifies frothy green-yellow discharge.",
+        "o1": "A chancre suggests primary syphilis.",
+        "o2": "Vesicles and crusting fit herpes evolution.",
+        "o3": "Pigment change concerns melanoma."
+      }
+    },
+    {
+      "id": "patho-e5-115",
+      "topic": "Rheumatic and Reproductive/STI",
+      "subtopic": "STIs",
+      "stem": "Which HPV type pair is linked to cervical cancer in the course materials?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 6
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o1",
+          "text": "6 and 11"
+        },
+        {
+          "id": "o2",
+          "text": "1 and 4"
+        },
+        {
+          "id": "o3",
+          "text": "All types carry the same specified risk"
+        },
+        {
+          "id": "o0",
+          "text": "16 and 18"
+        }
+      ],
+      "rationale": "HPV 16 and 18 are the listed high-risk cervical cancer types.",
+      "optionRationales": {
+        "o0": "HPV 16 and 18 are the listed high-risk cervical cancer types.",
+        "o1": "Types 6 and 11 are associated with genital warts.",
+        "o2": "The skin chart relates other HPV types to cutaneous warts.",
+        "o3": "The course distinguishes low- and high-risk types."
+      }
+    },
+    {
+      "id": "patho-e5-116",
+      "topic": "Rheumatic and Reproductive/STI",
+      "subtopic": "STIs",
+      "stem": "Which HPV types are most associated with genital warts in the worksheet?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 6
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o1",
+          "text": "16 and 18"
+        },
+        {
+          "id": "o2",
+          "text": "The types are not differentiated in the materials"
+        },
+        {
+          "id": "o3",
+          "text": "No HPV type causes genital warts"
+        },
+        {
+          "id": "o0",
+          "text": "6 and 11"
+        }
+      ],
+      "rationale": "Types 6 and 11 are the listed wart-associated types.",
+      "optionRationales": {
+        "o0": "Types 6 and 11 are the listed wart-associated types.",
+        "o1": "Types 16 and 18 are emphasized for cervical cancer.",
+        "o2": "The worksheet differentiates the types.",
+        "o3": "HPV does cause genital warts."
+      }
+    },
+    {
+      "id": "patho-e5-117",
+      "topic": "Rheumatic and Reproductive/STI",
+      "subtopic": "STIs",
+      "stem": "Arrange the local HSV lesion course described in the worksheet.",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 7
+      },
+      "approved": true,
+      "type": "ordering",
+      "correct": [
+        "o0",
+        "o1",
+        "o2",
+        "o3"
+      ],
+      "options": [
+        {
+          "id": "o2",
+          "text": "Lesions rupture and ulcerate"
+        },
+        {
+          "id": "o0",
+          "text": "Burning or tingling begins at the site"
+        },
+        {
+          "id": "o3",
+          "text": "Crusting occurs"
+        },
+        {
+          "id": "o1",
+          "text": "Vesicles appear"
+        }
+      ],
+      "rationale": "The course sequence is prodrome, vesicular stage, ulcerative stage, then crusting.",
+      "optionRationales": {}
+    },
+    {
+      "id": "patho-e5-118",
+      "topic": "Rheumatic and Reproductive/STI",
+      "subtopic": "STIs",
+      "stem": "An asymptomatic client asks why a partner’s STI diagnosis matters. Which explanation is most accurate?",
+      "source": {
+        "name": "STI Chart.pdf",
+        "path": "Pathophysiology/Exam%205/STI%20Chart.pdf",
+        "page": 1
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o3",
+          "text": "Only a client with fever can transmit an STI"
+        },
+        {
+          "id": "o0",
+          "text": "Infection may be present and transmitted before symptoms appear"
+        },
+        {
+          "id": "o1",
+          "text": "The absence of symptoms excludes infection"
+        },
+        {
+          "id": "o2",
+          "text": "Testing is useful only after visible ulcers appear"
+        }
+      ],
+      "rationale": "The STI chart describes an incubation interval and asymptomatic transmission.",
+      "optionRationales": {
+        "o0": "The STI chart describes an incubation interval and asymptomatic transmission.",
+        "o1": "Symptoms are not required to have infection.",
+        "o2": "Several infections may have no ulcers.",
+        "o3": "Fever is not required for transmission."
+      }
+    },
+    {
+      "id": "patho-e5-119",
+      "topic": "Rheumatic and Reproductive/STI",
+      "subtopic": "STIs",
+      "stem": "Select exactly three infections classified as bacterial in the worksheet.",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 6
+      },
+      "approved": true,
+      "type": "select-n",
+      "selectCount": 3,
+      "correct": [
+        "o0",
+        "o1",
+        "o2"
+      ],
+      "options": [
+        {
+          "id": "o0",
+          "text": "Gonorrhea"
+        },
+        {
+          "id": "o1",
+          "text": "Chlamydia"
+        },
+        {
+          "id": "o2",
+          "text": "Syphilis"
+        },
+        {
+          "id": "o3",
+          "text": "Trichomoniasis"
+        },
+        {
+          "id": "o4",
+          "text": "HSV"
+        },
+        {
+          "id": "o5",
+          "text": "HPV"
+        }
+      ],
+      "rationale": "The three selected infections are bacterial.",
+      "optionRationales": {
+        "o0": "The three selected infections are bacterial.",
+        "o1": "The three selected infections are bacterial.",
+        "o2": "The three selected infections are bacterial.",
+        "o3": "Trichomoniasis is protozoal.",
+        "o4": "HSV is viral.",
+        "o5": "HPV is viral."
+      }
+    },
+    {
+      "id": "patho-e5-120",
+      "topic": "Rheumatic and Reproductive/STI",
+      "subtopic": "STIs",
+      "stem": "Which new complication in untreated syphilis is consistent with tertiary disease?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 7
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o2",
+          "text": "An isolated first episode of local HSV tingling"
+        },
+        {
+          "id": "o3",
+          "text": "Simple warts caused by HPV 6"
+        },
+        {
+          "id": "o0",
+          "text": "Neurologic impairment from neurosyphilis"
+        },
+        {
+          "id": "o1",
+          "text": "A fresh painless chancre as the defining late stage"
+        }
+      ],
+      "rationale": "Late syphilis can cause neurologic and other organ injury.",
+      "optionRationales": {
+        "o0": "Late syphilis can cause neurologic and other organ injury.",
+        "o1": "Chancre is the primary stage.",
+        "o2": "HSV is a separate infection.",
+        "o3": "Genital warts are not a syphilis stage."
+      }
+    },
+    {
+      "id": "patho-e5-121",
+      "topic": "Rheumatic and Reproductive/STI",
+      "subtopic": "Male Reproductive Disorders",
+      "stem": "A client has a weak urinary stream, hesitancy, nocturia, and dribbling. Which mechanism best fits BPH?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 7
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o1",
+          "text": "Twisting of the spermatic cord impairs urinary flow"
+        },
+        {
+          "id": "o2",
+          "text": "A skin hypersensitivity response narrows the bladder"
+        },
+        {
+          "id": "o3",
+          "text": "Bone resorption compresses the urethra"
+        },
+        {
+          "id": "o0",
+          "text": "Enlarged prostate tissue obstructs urinary outflow"
+        }
+      ],
+      "rationale": "Prostate enlargement can impede outflow and cause lower urinary tract symptoms.",
+      "optionRationales": {
+        "o0": "Prostate enlargement can impede outflow and cause lower urinary tract symptoms.",
+        "o1": "Torsion affects testicular blood flow.",
+        "o2": "Skin hypersensitivity does not explain this pattern.",
+        "o3": "Bone resorption is unrelated."
+      }
+    },
+    {
+      "id": "patho-e5-122",
+      "topic": "Rheumatic and Reproductive/STI",
+      "subtopic": "Male Reproductive Disorders",
+      "stem": "A client with progressive BPH develops inability to void and bladder distention. Which complication is most directly demonstrated?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 7
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o0",
+          "text": "Urinary retention"
+        },
+        {
+          "id": "o1",
+          "text": "Testicular torsion"
+        },
+        {
+          "id": "o2",
+          "text": "Primary syphilis"
+        },
+        {
+          "id": "o3",
+          "text": "Osteomyelitis"
+        }
+      ],
+      "rationale": "Inability to empty the bladder demonstrates retention.",
+      "optionRationales": {
+        "o0": "Inability to empty the bladder demonstrates retention.",
+        "o1": "Torsion usually causes sudden unilateral scrotal pain.",
+        "o2": "A chancre would suggest syphilis.",
+        "o3": "Bone infection does not explain the outflow symptoms."
+      }
+    },
+    {
+      "id": "patho-e5-123",
+      "topic": "Rheumatic and Reproductive/STI",
+      "subtopic": "Male Reproductive Disorders",
+      "stem": "A teenager reports sudden severe unilateral scrotal pain and swelling. Which concern requires immediate escalation?",
+      "source": {
+        "name": "3140_10_Disorders of the Male Reproductive System.pdf",
+        "path": "Pathophysiology/Exam%205/3140_10_Disorders%20of%20the%20Male%20Reproductive%20System.pdf",
+        "page": 8
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o3",
+          "text": "A chronic asymptomatic nevus"
+        },
+        {
+          "id": "o0",
+          "text": "Testicular torsion"
+        },
+        {
+          "id": "o1",
+          "text": "Stable BPH"
+        },
+        {
+          "id": "o2",
+          "text": "Uncomplicated dermatitis"
+        }
+      ],
+      "rationale": "Twisting of the cord can abruptly compromise testicular circulation.",
+      "optionRationales": {
+        "o0": "Twisting of the cord can abruptly compromise testicular circulation.",
+        "o1": "BPH usually presents with urinary outflow symptoms in older clients.",
+        "o2": "Dermatitis does not explain acute testicular ischemic pain.",
+        "o3": "A nevus is unrelated to the emergency."
+      }
+    },
+    {
+      "id": "patho-e5-124",
+      "topic": "Rheumatic and Reproductive/STI",
+      "subtopic": "Male Reproductive Disorders",
+      "stem": "Why is testicular torsion time-sensitive?",
+      "source": {
+        "name": "3140_10_Disorders of the Male Reproductive System.pdf",
+        "path": "Pathophysiology/Exam%205/3140_10_Disorders%20of%20the%20Male%20Reproductive%20System.pdf",
+        "page": 8
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o3",
+          "text": "It affects only skin sensation without circulation"
+        },
+        {
+          "id": "o0",
+          "text": "Cord twisting can cut off testicular blood supply"
+        },
+        {
+          "id": "o1",
+          "text": "It immediately causes low bone density"
+        },
+        {
+          "id": "o2",
+          "text": "It is always a painless disorder"
+        }
+      ],
+      "rationale": "The cord contains vessels supplying the testis, so twisting can cause ischemia.",
+      "optionRationales": {
+        "o0": "The cord contains vessels supplying the testis, so twisting can cause ischemia.",
+        "o1": "Bone density is unrelated.",
+        "o2": "Sudden pain is characteristic.",
+        "o3": "The emergency is impaired blood supply."
+      }
+    },
+    {
+      "id": "patho-e5-125",
+      "topic": "Rheumatic and Reproductive/STI",
+      "subtopic": "Male Reproductive Disorders",
+      "stem": "Which symptom pattern favors torsion rather than uncomplicated BPH?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 7
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o2",
+          "text": "Long-standing urinary hesitancy"
+        },
+        {
+          "id": "o3",
+          "text": "End-of-stream dribbling"
+        },
+        {
+          "id": "o0",
+          "text": "Sudden unilateral scrotal pain"
+        },
+        {
+          "id": "o1",
+          "text": "Gradual weak stream with nocturia"
+        }
+      ],
+      "rationale": "Sudden scrotal pain fits torsion.",
+      "optionRationales": {
+        "o0": "Sudden scrotal pain fits torsion.",
+        "o1": "Weak stream and nocturia fit BPH.",
+        "o2": "Hesitancy fits outflow obstruction.",
+        "o3": "Dribbling is a BPH symptom."
+      }
+    },
+    {
+      "id": "patho-e5-126",
+      "topic": "Rheumatic and Reproductive/STI",
+      "subtopic": "Male Reproductive Disorders",
+      "stem": "Why can urinary retention increase UTI risk in a client with BPH?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 7
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o1",
+          "text": "Prostate enlargement sterilizes retained urine"
+        },
+        {
+          "id": "o2",
+          "text": "Nocturia permanently prevents bacterial growth"
+        },
+        {
+          "id": "o3",
+          "text": "The prostate directly releases VZV into urine"
+        },
+        {
+          "id": "o0",
+          "text": "Urine remains in the bladder instead of emptying adequately"
+        }
+      ],
+      "rationale": "Incomplete emptying favors urinary stasis and infection.",
+      "optionRationales": {
+        "o0": "Incomplete emptying favors urinary stasis and infection.",
+        "o1": "Enlargement does not sterilize urine.",
+        "o2": "Frequency does not guarantee complete emptying.",
+        "o3": "VZV is not the described mechanism."
+      }
+    },
+    {
+      "id": "patho-e5-127",
+      "topic": "Rheumatic and Reproductive/STI",
+      "subtopic": "Male Reproductive Disorders",
+      "stem": "Select exactly three symptoms associated with BPH in the worksheet.",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 7
+      },
+      "approved": true,
+      "type": "select-n",
+      "selectCount": 3,
+      "correct": [
+        "o0",
+        "o1",
+        "o2"
+      ],
+      "options": [
+        {
+          "id": "o0",
+          "text": "Difficulty starting the stream"
+        },
+        {
+          "id": "o1",
+          "text": "Weak stream"
+        },
+        {
+          "id": "o2",
+          "text": "Nocturia"
+        },
+        {
+          "id": "o3",
+          "text": "Sudden painful scrotal swelling"
+        },
+        {
+          "id": "o4",
+          "text": "A painless genital chancre"
+        },
+        {
+          "id": "o5",
+          "text": "A dermatomal vesicular eruption"
+        }
+      ],
+      "rationale": "The selected symptoms fit progressive bladder outlet obstruction.",
+      "optionRationales": {
+        "o0": "The selected symptoms fit progressive bladder outlet obstruction.",
+        "o1": "The selected symptoms fit progressive bladder outlet obstruction.",
+        "o2": "The selected symptoms fit progressive bladder outlet obstruction.",
+        "o3": "The scrotal emergency suggests torsion.",
+        "o4": "A chancre suggests primary syphilis.",
+        "o5": "Dermatomal vesicles suggest shingles."
+      }
+    },
+    {
+      "id": "patho-e5-128",
+      "topic": "Rheumatic and Reproductive/STI",
+      "subtopic": "Male Reproductive Disorders",
+      "stem": "A client with BPH develops rising concern for postrenal complications. What mechanism explains the risk?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 7
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o0",
+          "text": "Urinary outflow obstruction causes urine to back up"
+        },
+        {
+          "id": "o1",
+          "text": "Autoimmune synovitis damages the kidneys directly"
+        },
+        {
+          "id": "o2",
+          "text": "Torsion of a spermatic cord blocks both ureters"
+        },
+        {
+          "id": "o3",
+          "text": "A skin rash prevents bladder filling"
+        }
+      ],
+      "rationale": "The worksheet links BPH with retention and postrenal effects.",
+      "optionRationales": {
+        "o0": "The worksheet links BPH with retention and postrenal effects.",
+        "o1": "RA is a separate process.",
+        "o2": "Spermatic cord torsion does not obstruct the ureters.",
+        "o3": "Skin rash does not explain this outflow mechanism."
+      }
+    },
+    {
+      "id": "patho-e5-129",
+      "topic": "Rheumatic and Reproductive/STI",
+      "subtopic": "Male Reproductive Disorders",
+      "stem": "The provider requests urgent evaluation of sudden scrotal pain for possible torsion. Which statements correctly explain the urgency? Select all that apply.",
+      "source": {
+        "name": "3140_10_Disorders of the Male Reproductive System.pdf",
+        "path": "Pathophysiology/Exam%205/3140_10_Disorders%20of%20the%20Male%20Reproductive%20System.pdf",
+        "page": 8
+      },
+      "approved": true,
+      "type": "sata",
+      "correct": [
+        "o0",
+        "o1"
+      ],
+      "options": [
+        {
+          "id": "o3",
+          "text": "Evaluation can wait until chronic urinary symptoms appear"
+        },
+        {
+          "id": "o0",
+          "text": "Impaired blood flow can threaten the testis"
+        },
+        {
+          "id": "o1",
+          "text": "A sudden unilateral presentation is a concerning cue"
+        },
+        {
+          "id": "o2",
+          "text": "Pain relief is guaranteed by changing position"
+        }
+      ],
+      "rationale": "Torsion is an ischemic emergency with sudden pain.",
+      "optionRationales": {
+        "o0": "Torsion is an ischemic emergency with sudden pain.",
+        "o1": "Torsion is an ischemic emergency with sudden pain.",
+        "o2": "The worksheet notes that position does not reliably relieve the pain.",
+        "o3": "Chronic BPH symptoms are not needed for torsion."
+      },
+      "exhibit": {
+        "title": "Provider plan",
+        "text": "Urgent evaluation of sudden unilateral scrotal pain for possible testicular torsion."
+      }
+    },
+    {
+      "id": "patho-e5-130",
+      "topic": "Rheumatic and Reproductive/STI",
+      "subtopic": "Male Reproductive Disorders",
+      "stem": "Match each finding to the problem it most strongly suggests.",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 7
+      },
+      "approved": true,
+      "type": "matching",
+      "targets": [
+        {
+          "id": "o2",
+          "text": "Urinary retention"
+        },
+        {
+          "id": "o1",
+          "text": "Possible testicular torsion"
+        },
+        {
+          "id": "o0",
+          "text": "BPH-related outflow obstruction"
+        }
+      ],
+      "pairs": [
+        {
+          "id": "p0",
+          "prompt": "Weak stream with hesitancy",
+          "correct": "o0"
+        },
+        {
+          "id": "p1",
+          "prompt": "Sudden unilateral scrotal pain",
+          "correct": "o1"
+        },
+        {
+          "id": "p2",
+          "prompt": "Distended bladder with inability to void",
+          "correct": "o2"
+        }
+      ],
+      "rationale": "The findings distinguish gradual obstruction, acute testicular ischemia, and failure to empty the bladder.",
+      "optionRationales": {
+        "Weak stream with hesitancy": "Weak stream with hesitancy corresponds to bph-related outflow obstruction.",
+        "Sudden unilateral scrotal pain": "Sudden unilateral scrotal pain corresponds to possible testicular torsion.",
+        "Distended bladder with inability to void": "Distended bladder with inability to void corresponds to urinary retention."
+      }
+    },
+    {
+      "id": "patho-e5-131",
+      "topic": "Rheumatic and Reproductive/STI",
+      "subtopic": "Female Reproductive Disorders",
+      "stem": "Which history contains multiple breast cancer risks listed in the worksheet?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 7
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o1",
+          "text": "A short history of adhesive rash with no family history"
+        },
+        {
+          "id": "o2",
+          "text": "A healed ankle sprain and active lifestyle"
+        },
+        {
+          "id": "o3",
+          "text": "A treated episode of cellulitis with no breast changes"
+        },
+        {
+          "id": "o0",
+          "text": "First-degree family history, early menarche, and late menopause"
+        }
+      ],
+      "rationale": "The selected history combines inherited risk and prolonged estrogen exposure.",
+      "optionRationales": {
+        "o0": "The selected history combines inherited risk and prolonged estrogen exposure.",
+        "o1": "A local rash is not the listed risk combination.",
+        "o2": "A sprain is unrelated.",
+        "o3": "Past cellulitis is not the listed risk pattern."
+      }
+    },
+    {
+      "id": "patho-e5-132",
+      "topic": "Rheumatic and Reproductive/STI",
+      "subtopic": "Female Reproductive Disorders",
+      "stem": "Why should a BRCA-associated family history be included in breast risk assessment?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 7
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o1",
+          "text": "BRCA history proves that a current mass is benign"
+        },
+        {
+          "id": "o2",
+          "text": "A family history eliminates the need to assess breast changes"
+        },
+        {
+          "id": "o3",
+          "text": "BRCA variants directly cause bacterial PID"
+        },
+        {
+          "id": "o0",
+          "text": "Inherited variants can increase susceptibility to breast cancer"
+        }
+      ],
+      "rationale": "The worksheet lists BRCA 1 and 2 as risk factors.",
+      "optionRationales": {
+        "o0": "The worksheet lists BRCA 1 and 2 as risk factors.",
+        "o1": "Inherited risk does not establish a benign diagnosis.",
+        "o2": "Risk history strengthens the need for assessment.",
+        "o3": "PID is an infectious inflammatory process."
+      }
+    },
+    {
+      "id": "patho-e5-133",
+      "topic": "Rheumatic and Reproductive/STI",
+      "subtopic": "Female Reproductive Disorders",
+      "stem": "A young adult with a prior STI develops lower abdominal pain, fever, and mucopurulent discharge. Which condition best fits?",
+      "source": {
+        "name": "3140_10_Disorders of the Female Reproductive System.pdf",
+        "path": "Pathophysiology/Exam%205/3140_10_Disorders%20of%20the%20Female%20Reproductive%20System.pdf",
+        "page": 4
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o0",
+          "text": "Pelvic inflammatory disease"
+        },
+        {
+          "id": "o1",
+          "text": "BPH"
+        },
+        {
+          "id": "o2",
+          "text": "Atopic dermatitis"
+        },
+        {
+          "id": "o3",
+          "text": "Osteoporosis"
+        }
+      ],
+      "rationale": "The worksheet describes this risk and symptom combination for PID.",
+      "optionRationales": {
+        "o0": "The worksheet describes this risk and symptom combination for PID.",
+        "o1": "BPH is a prostate outflow disorder.",
+        "o2": "Dermatitis does not explain pelvic pain and discharge.",
+        "o3": "Bone loss does not cause this inflammatory pattern."
+      }
+    },
+    {
+      "id": "patho-e5-134",
+      "topic": "Rheumatic and Reproductive/STI",
+      "subtopic": "Female Reproductive Disorders",
+      "stem": "Which history increases concern for PID?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 8
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o3",
+          "text": "A stable benign skin lesion"
+        },
+        {
+          "id": "o0",
+          "text": "Previous STI and multiple sexual partners"
+        },
+        {
+          "id": "o1",
+          "text": "A remote healed femur fracture"
+        },
+        {
+          "id": "o2",
+          "text": "Family history of melanoma alone"
+        }
+      ],
+      "rationale": "The worksheet lists prior STI and multiple partners among risks.",
+      "optionRationales": {
+        "o0": "The worksheet lists prior STI and multiple partners among risks.",
+        "o1": "A healed fracture is not a listed PID risk.",
+        "o2": "Melanoma family history concerns a different disease.",
+        "o3": "A stable lesion does not explain ascending infection risk."
+      }
+    },
+    {
+      "id": "patho-e5-135",
+      "topic": "Rheumatic and Reproductive/STI",
+      "subtopic": "Female Reproductive Disorders",
+      "stem": "A client with suspected PID says pelvic pain worsens during intercourse and movement. What term describes pain during intercourse?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 8
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o2",
+          "text": "Pruritus"
+        },
+        {
+          "id": "o3",
+          "text": "Crepitus"
+        },
+        {
+          "id": "o0",
+          "text": "Dyspareunia"
+        },
+        {
+          "id": "o1",
+          "text": "Nocturia"
+        }
+      ],
+      "rationale": "The worksheet identifies dyspareunia as pain associated with sex.",
+      "optionRationales": {
+        "o0": "The worksheet identifies dyspareunia as pain associated with sex.",
+        "o1": "Nocturia is nighttime urination.",
+        "o2": "Pruritus is itching.",
+        "o3": "Crepitus is a crackling sensation or sound."
+      }
+    },
+    {
+      "id": "patho-e5-136",
+      "topic": "Rheumatic and Reproductive/STI",
+      "subtopic": "Female Reproductive Disorders",
+      "stem": "Why is follow-up important after PID even if acute pain improves?",
+      "source": {
+        "name": "3140_10_Disorders of the Female Reproductive System.pdf",
+        "path": "Pathophysiology/Exam%205/3140_10_Disorders%20of%20the%20Female%20Reproductive%20System.pdf",
+        "page": 5
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o2",
+          "text": "PID always prevents any additional infection"
+        },
+        {
+          "id": "o3",
+          "text": "The disorder affects only the surface skin"
+        },
+        {
+          "id": "o0",
+          "text": "Inflammation can lead to reproductive damage and infertility"
+        },
+        {
+          "id": "o1",
+          "text": "Pain improvement proves there can be no future complication"
+        }
+      ],
+      "rationale": "The supplied reproductive slides list infertility among complications.",
+      "optionRationales": {
+        "o0": "The supplied reproductive slides list infertility among complications.",
+        "o1": "Symptom improvement does not erase the possibility of tissue damage.",
+        "o2": "It does not confer protection against future infection.",
+        "o3": "PID involves the upper reproductive tract."
+      }
+    },
+    {
+      "id": "patho-e5-137",
+      "topic": "Rheumatic and Reproductive/STI",
+      "subtopic": "Female Reproductive Disorders",
+      "stem": "Select exactly three breast cancer risks listed in the worksheet.",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 7
+      },
+      "approved": true,
+      "type": "select-n",
+      "selectCount": 3,
+      "correct": [
+        "o0",
+        "o1",
+        "o2"
+      ],
+      "options": [
+        {
+          "id": "o5",
+          "text": "Normal urinary flow"
+        },
+        {
+          "id": "o0",
+          "text": "First-degree family history"
+        },
+        {
+          "id": "o1",
+          "text": "Thoracic radiation"
+        },
+        {
+          "id": "o2",
+          "text": "Increasing age"
+        },
+        {
+          "id": "o3",
+          "text": "An isolated recent ligament sprain"
+        },
+        {
+          "id": "o4",
+          "text": "A healed contact rash"
+        }
+      ],
+      "rationale": "The selected factors are listed breast cancer risks.",
+      "optionRationales": {
+        "o0": "The selected factors are listed breast cancer risks.",
+        "o1": "The selected factors are listed breast cancer risks.",
+        "o2": "The selected factors are listed breast cancer risks.",
+        "o3": "A sprain is unrelated.",
+        "o4": "A healed rash is not a listed breast cancer risk.",
+        "o5": "Urinary flow does not determine breast cancer risk."
+      }
+    },
+    {
+      "id": "patho-e5-138",
+      "topic": "Rheumatic and Reproductive/STI",
+      "subtopic": "Female Reproductive Disorders",
+      "stem": "The team requests evaluation of pelvic tenderness, temperature, and vaginal discharge in possible PID. Which statements are accurate? Select all that apply.",
+      "source": {
+        "name": "3140_10_Disorders of the Female Reproductive System.pdf",
+        "path": "Pathophysiology/Exam%205/3140_10_Disorders%20of%20the%20Female%20Reproductive%20System.pdf",
+        "page": 4
+      },
+      "approved": true,
+      "type": "sata",
+      "correct": [
+        "o0",
+        "o1"
+      ],
+      "options": [
+        {
+          "id": "o0",
+          "text": "Pelvic pain and fever support an inflammatory process"
+        },
+        {
+          "id": "o1",
+          "text": "Mucopurulent discharge is a relevant clinical cue"
+        },
+        {
+          "id": "o2",
+          "text": "A previous STI excludes PID"
+        },
+        {
+          "id": "o3",
+          "text": "Pain after sex makes infection impossible"
+        }
+      ],
+      "rationale": "The worksheet includes pain, fever, and mucopurulent discharge.",
+      "optionRationales": {
+        "o0": "The worksheet includes pain, fever, and mucopurulent discharge.",
+        "o1": "The worksheet includes pain, fever, and mucopurulent discharge.",
+        "o2": "Previous STI is a risk factor rather than an exclusion.",
+        "o3": "Dyspareunia can occur with PID."
+      },
+      "exhibit": {
+        "title": "Provider assessment request",
+        "text": "Assess pelvic pain, temperature, and vaginal discharge in possible PID."
+      }
+    },
+    {
+      "id": "patho-e5-139",
+      "topic": "Rheumatic and Reproductive/STI",
+      "subtopic": "Female Reproductive Disorders",
+      "stem": "A client with a history of breast cancer asks why the nurse documents ovarian cancer in the family history. Which explanation follows the worksheet?",
+      "source": {
+        "name": "Exam 5 Worksheet Answers.pdf",
+        "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+        "page": 7
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o3",
+          "text": "A family history alone confirms current ovarian cancer"
+        },
+        {
+          "id": "o0",
+          "text": "Breast and ovarian cancer risk can be associated"
+        },
+        {
+          "id": "o1",
+          "text": "A history of either cancer excludes the other"
+        },
+        {
+          "id": "o2",
+          "text": "Ovarian cancer is caused by breast surgery"
+        }
+      ],
+      "rationale": "The worksheet notes the association of breast and ovarian cancer risk.",
+      "optionRationales": {
+        "o0": "The worksheet notes the association of breast and ovarian cancer risk.",
+        "o1": "The diseases do not exclude one another.",
+        "o2": "Surgery is not the stated cause.",
+        "o3": "Risk does not establish a current diagnosis."
+      }
+    },
+    {
+      "id": "patho-e5-140",
+      "topic": "Rheumatic and Reproductive/STI",
+      "subtopic": "Female Reproductive Disorders",
+      "stem": "Which description correctly identifies tissues that may be involved in PID?",
+      "source": {
+        "name": "3140_10_Disorders of the Female Reproductive System.pdf",
+        "path": "Pathophysiology/Exam%205/3140_10_Disorders%20of%20the%20Female%20Reproductive%20System.pdf",
+        "page": 4
+      },
+      "approved": true,
+      "type": "mcq",
+      "correct": "o0",
+      "options": [
+        {
+          "id": "o3",
+          "text": "Articular cartilage and synovium"
+        },
+        {
+          "id": "o0",
+          "text": "Uterus, fallopian tubes, and ovaries"
+        },
+        {
+          "id": "o1",
+          "text": "Epidermis alone"
+        },
+        {
+          "id": "o2",
+          "text": "Bladder outlet and prostate"
+        }
+      ],
+      "rationale": "The reproductive slides describe inflammation of the upper genital tract.",
+      "optionRationales": {
+        "o0": "The reproductive slides describe inflammation of the upper genital tract.",
+        "o1": "That location would be a skin disorder.",
+        "o2": "Those structures are not the female upper reproductive tract.",
+        "o3": "Those structures concern joint disease."
+      }
+    }
+  ]
+}

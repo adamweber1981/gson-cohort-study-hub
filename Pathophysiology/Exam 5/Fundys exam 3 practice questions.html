@@ -1,0 +1,513 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Fundamentals NCLEX Practice</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=IBM+Plex+Mono:wght@400;600&display=swap">
+<style>
+/* Layout: a fixed left "sidebar of options" + a main stage that shows either the room scene or the open tool. */
+:root{
+  --paper:#eef2f5; --panel:#ffffff; --panel-2:#f6f8fa; --ink:#1b2735; --muted:#5a6676; --line:#d5dde5;
+  --accent:#1d6a86; --accent-ink:#ffffff; --accent-soft:#dcedf3;
+  --flag:#e2ad00; --flag-soft:#fff4cc; --flag-ink:#4a3800;
+  --ok:#2f7d4f; --ok-soft:#e1f2e7; --bad:#b23b3b; --bad-soft:#f9e3e3;
+  --bubble-pt:#ffffff; --bubble-rn:#dcedf3;
+  /* scene */
+  --wall:#dfe7ec; --wall-2:#cfdae1; --floor:#b9c4cb; --floor-2:#aab6be; --window:#cfe6f2; --frame:#8b99a5;
+  --linen:#fbfcfd; --blanket:#8fb7c9; --metal:#9aa7b2; --skin:#e8b996; --skin-2:#c98f6b; --hair:#d7d7d7; --hair-2:#5b5550; --shirt:#6d7f62; --pants:#3f4c5a;
+  --mon-bg:#06090c; --mon-hr:#3fe08a; --mon-sp:#41d6f2; --mon-bp:#f2f2f2; --mon-rr:#f5d547; --mon-tp:#d9b3ff;
+  --font-ui:"Atkinson Hyperlegible", "Segoe UI", system-ui, sans-serif;
+  --font-head:"Bricolage Grotesque", "Atkinson Hyperlegible", system-ui, sans-serif;
+  --font-data:"IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --paper:#0f151c; --panel:#17202a; --panel-2:#1c2733; --ink:#e4ebf2; --muted:#98a6b6; --line:#2b3746;
+  --accent:#62b6d4; --accent-ink:#06141b; --accent-soft:#18323e;
+  --flag:#f0c238; --flag-soft:#3a3115; --flag-ink:#ffe8a0;
+  --ok:#6fcf97; --ok-soft:#173225; --bad:#f08a8a; --bad-soft:#3a1d1f;
+  --bubble-pt:#1f2a36; --bubble-rn:#18323e;
+  --wall:#2a3742; --wall-2:#23303a; --floor:#3a4650; --floor-2:#323d46; --window:#29465a; --frame:#55636f;
+  --linen:#d9e0e6; --blanket:#4f7f95; --metal:#6f7d89;
+  color-scheme:dark }}
+:root[data-theme="dark"]{
+  --paper:#0f151c; --panel:#17202a; --panel-2:#1c2733; --ink:#e4ebf2; --muted:#98a6b6; --line:#2b3746;
+  --accent:#62b6d4; --accent-ink:#06141b; --accent-soft:#18323e;
+  --flag:#f0c238; --flag-soft:#3a3115; --flag-ink:#ffe8a0;
+  --ok:#6fcf97; --ok-soft:#173225; --bad:#f08a8a; --bad-soft:#3a1d1f;
+  --bubble-pt:#1f2a36; --bubble-rn:#18323e;
+  --wall:#2a3742; --wall-2:#23303a; --floor:#3a4650; --floor-2:#323d46; --window:#29465a; --frame:#55636f;
+  --linen:#d9e0e6; --blanket:#4f7f95; --metal:#6f7d89;
+  color-scheme:dark }
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{background:var(--paper);color:var(--ink);font-family:var(--font-ui);font-size:16px;line-height:1.5}
+button,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+h1,h2,h3{font-family:var(--font-head);text-wrap:balance;line-height:1.15;margin:0}
+.app{display:grid;grid-template-columns:270px minmax(0,1fr);min-height:100%}
+/* sidebar */
+.side{background:var(--panel);border-right:1px solid var(--line);padding-block:20px;padding-inline:16px;display:flex;flex-direction:column;gap:18px;position:sticky;top:env(safe-area-inset-top,0px);height:100vh;overflow-y:auto}
+.brand{display:flex;gap:10px;align-items:center}
+.band{width:34px;height:14px;border-radius:7px;background:var(--flag);box-shadow:inset 0 0 0 2px color-mix(in srgb,var(--flag) 70%,#000)}
+.brand h1{font-size:1.15rem}
+.brand small{display:block;color:var(--muted);font-size:.8rem;font-family:var(--font-ui)}
+.who{font-size:.85rem;color:var(--muted)}
+.who b{color:var(--ink)}
+.navgroup{display:flex;flex-direction:column;gap:4px}
+.navgroup h2{font-family:var(--font-ui);font-size:.72rem;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);margin:0 0 4px 6px}
+.nav{display:flex;align-items:center;gap:10px;width:100%;text-align:left;background:transparent;border:1px solid transparent;border-radius:8px;padding:9px 10px}
+.nav:hover{background:var(--panel-2)}
+.nav[aria-current="true"]{background:var(--accent-soft);border-color:color-mix(in srgb,var(--accent) 40%,transparent)}
+.nav .ic{width:26px;height:26px;flex:0 0 26px;display:grid;place-items:center;border-radius:6px;background:var(--panel-2);border:1px solid var(--line)}
+.nav .ic svg{width:16px;height:16px;stroke:var(--accent);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.nav .lbl{flex:1;min-width:0}
+.nav .meta{font-family:var(--font-data);font-size:.72rem;color:var(--muted)}
+.nav .meta.done{color:var(--ok)}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--line)}
+.dot.on{background:var(--ok)}
+.side .tip{font-size:.8rem;color:var(--muted);border-top:1px solid var(--line);padding-top:12px;margin-top:auto}
+/* main */
+.main{min-width:0;padding-block:24px 48px;padding-inline:24px}
+.view{max-width:980px;margin:0 auto;display:flex;flex-direction:column;gap:18px}
+.vhead{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;justify-content:space-between}
+.vhead h2{font-size:1.6rem}
+.vhead p{margin:4px 0 0;color:var(--muted);max-width:62ch}
+.back{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:8px 12px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px}
+.eyebrow{font-size:.72rem;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.btn{background:var(--accent);color:var(--accent-ink);border:0;border-radius:8px;padding:10px 16px;font-weight:700}
+.btn.ghost{background:var(--panel);color:var(--ink);border:1px solid var(--line)}
+.btn.warn{background:var(--bad);color:#fff}
+textarea{width:100%;min-height:84px;resize:vertical;background:var(--panel-2);border:1px solid var(--line);border-radius:8px;padding:10px 12px;line-height:1.45}
+textarea:focus{border-color:var(--accent)}
+.hint{font-size:.85rem;color:var(--muted)}
+/* scene */
+.scene{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.scene svg{display:block;width:100%;height:auto}
+.hot{cursor:pointer}
+.hot .halo{fill:transparent;stroke:var(--flag);stroke-width:3;stroke-dasharray:6 5;opacity:0;transition:opacity .15s}
+.hot:hover .halo,.hot:focus .halo{opacity:1}
+.hot:focus{outline:none}
+.tag rect{fill:var(--panel);stroke:var(--line)}
+.tag text{fill:var(--ink);font-family:var(--font-ui);font-size:13px;font-weight:700}
+.hot:hover .tag rect,.hot:focus .tag rect{fill:var(--flag-soft);stroke:var(--flag)}
+.quick{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.quick button{display:flex;flex-direction:column;justify-content:flex-start;gap:4px;text-align:left;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px}
+.quick button:hover{border-color:var(--accent)}
+.quick b{display:block}
+.quick span{font-size:.85rem;color:var(--muted)}
+/* conversation */
+.talk{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:18px;align-items:start}
+.transcript{display:flex;flex-direction:column;gap:12px;min-height:220px}
+.empty{color:var(--muted);font-style:italic}
+.bub{max-width:88%;padding:10px 14px;border-radius:12px;border:1px solid var(--line)}
+.bub.rn{align-self:flex-end;background:var(--bubble-rn);border-bottom-right-radius:3px}
+.bub.pt{align-self:flex-start;background:var(--bubble-pt);border-bottom-left-radius:3px}
+.bub .who2{display:block;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.qs{display:flex;flex-direction:column;gap:8px}
+.qs button{text-align:left;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:10px 12px}
+.qs button:hover{border-color:var(--accent)}
+.qs button.asked{color:var(--muted)}
+.qs button.asked::after{content:" ✓";color:var(--ok)}
+/* monitor */
+.monitor{background:var(--mon-bg);border-radius:14px;padding:18px;border:10px solid #2a2f35;font-family:var(--font-data);color:#cfd6dc;display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:14px}
+.mcell{border:1px solid #1d252c;border-radius:8px;padding:10px 12px}
+.mcell .k{font-size:.75rem;letter-spacing:.08em}
+.mcell .v{font-size:2.6rem;font-weight:600;line-height:1.1;font-variant-numeric:tabular-nums}
+.mcell .u{font-size:.8rem;opacity:.8}
+.wave{grid-column:1/-1;height:70px}
+/* chart (EHR) */
+.ehr{background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.ehr-top{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center;background:var(--accent);color:var(--accent-ink);padding:10px 16px;font-size:.88rem}
+.ehr-top b{font-family:var(--font-head);font-size:1.05rem}
+.ehr-top .alert{background:var(--flag);color:#3a2c00;border-radius:4px;padding:1px 8px;font-weight:700;font-size:.78rem}
+.tabs{display:flex;flex-wrap:wrap;border-bottom:1px solid var(--line);background:var(--panel-2)}
+.tabs button{background:transparent;border:0;border-bottom:3px solid transparent;padding:10px 16px;font-weight:700;color:var(--muted)}
+.tabs button[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--accent);background:var(--panel)}
+.tabpanel{padding:16px;overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:.92rem}
+th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid var(--line)}
+th{font-size:.75rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+td.k{font-weight:700;width:30%;min-width:140px}
+.mono{font-family:var(--font-data);font-size:.88rem}
+.note{background:var(--panel-2);border:1px solid var(--line);border-radius:8px;padding:12px 14px;margin-bottom:12px}
+.note h4{margin:0 0 6px;font-size:.95rem}
+.note p{margin:0}
+/* morse */
+.mitem{display:grid;grid-template-columns:minmax(0,1fr);gap:10px}
+.mitem h3{font-size:1.05rem}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opt{display:flex;gap:10px;align-items:center;background:var(--panel-2);border:1px solid var(--line);border-radius:8px;padding:9px 12px}
+.opt .pts{font-family:var(--font-data);font-weight:600;min-width:2.2em;text-align:right;color:var(--muted)}
+.opt[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent)}
+.opt[aria-pressed="true"] .pts{color:var(--accent)}
+.totalbar{position:sticky;bottom:0;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 18px;display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;box-shadow:0 -6px 18px color-mix(in srgb,var(--ink) 10%,transparent)}
+.totalbar .num{font-family:var(--font-data);font-size:1.8rem;font-weight:600;font-variant-numeric:tabular-nums}
+.risk{border-radius:999px;padding:4px 12px;font-weight:700;font-size:.9rem;border:1px solid var(--line)}
+.risk.low{background:var(--ok-soft);color:var(--ok)}
+.risk.mod{background:var(--flag-soft);color:var(--flag-ink)}
+.risk.high{background:var(--bad-soft);color:var(--bad)}
+.scale{display:flex;gap:8px;flex-wrap:wrap;font-size:.82rem;color:var(--muted)}
+/* home q */
+.hq{display:grid;gap:10px}
+.hq .said{background:var(--panel-2);border-left:4px solid var(--flag);padding:8px 12px;border-radius:0 8px 8px 0}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.seg button{border:1px solid var(--line);background:var(--panel-2);border-radius:999px;padding:5px 14px}
+.seg button[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.progress{font-family:var(--font-data);font-size:.85rem;color:var(--muted)}
+/* IP */
+.steps{display:flex;gap:6px;flex-wrap:wrap}
+.steps button{border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:5px 12px;font-size:.88rem}
+.steps button[aria-current="true"]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.steps button.done:not([aria-current="true"]){border-color:var(--ok);color:var(--ok)}
+.choice{display:block;width:100%;text-align:left;background:var(--panel-2);border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin-bottom:8px}
+.choice[aria-pressed="true"]{border-color:var(--accent);background:var(--accent-soft)}
+.fb{border-radius:8px;padding:10px 12px;font-size:.92rem}
+.fb.ok{background:var(--ok-soft);color:var(--ok)}
+.fb.no{background:var(--bad-soft);color:var(--bad)}
+/* report */
+.report h3{font-size:1.1rem;margin-bottom:8px}
+.report section{border-top:1px solid var(--line);padding-top:14px}
+.flagline{background:var(--flag-soft);color:var(--flag-ink);border-radius:8px;padding:10px 12px;font-size:.9rem}
+.miss{color:var(--bad);font-style:italic}
+/* modal */
+.modal{position:fixed;inset:0;background:color-mix(in srgb,var(--ink) 55%,transparent);display:grid;place-items:center;padding-inline:16px;z-index:20}
+.modal .card{max-width:520px;width:100%;display:flex;flex-direction:column;gap:12px}
+.modal input{width:100%;background:var(--panel-2);border:1px solid var(--line);border-radius:8px;padding:10px 12px}
+@media (max-width:860px){
+  .app{grid-template-columns:minmax(0,1fr)}
+  .side{position:static;height:auto;border-right:0;border-bottom:1px solid var(--line)}
+  .navwrap{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .side .tip{display:none}
+  .talk{grid-template-columns:minmax(0,1fr)}
+  .main{padding-inline:16px}
+}
+@media (max-width:480px){.navwrap{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+@keyframes blip{0%{stroke-dashoffset:600}100%{stroke-dashoffset:0}}
+.ekg{stroke-dasharray:600;animation:blip 3s linear infinite}
+</style>
+
+<style>
+/* Practice bank: centered single column; a top bar with progress, one question card at a time. */
+.wrap{max-width:860px;margin:0 auto;padding-block:24px 64px;padding-inline:16px;display:flex;flex-direction:column;gap:18px}
+.top{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+.top h1{font-size:1.5rem}
+.top .sub{color:var(--muted);font-size:.9rem}
+.topics{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+.tcard{text-align:left;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:6px}
+.tcard:hover{border-color:var(--accent)}
+.tcard b{font-family:var(--font-head);font-size:1.1rem}
+.tcard span{color:var(--muted);font-size:.88rem}
+.tcard.mixed{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.tcard.mixed span{color:var(--accent-ink);opacity:.85}
+.bar{height:6px;background:var(--line);border-radius:3px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--accent)}
+.qmeta{display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:space-between;font-size:.88rem;color:var(--muted)}
+.qcard{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:22px;display:flex;flex-direction:column;gap:14px}
+.stem{font-size:1.08rem;line-height:1.55;margin:0}
+.kind{font-size:.72rem;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.opt2{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;background:var(--panel-2);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.opt2 .mk{width:20px;height:20px;flex:0 0 20px;border:2px solid var(--muted);display:grid;place-items:center;margin-top:1px;font-size:12px}
+.opt2 .mk.r{border-radius:50%}
+.opt2 .mk.s{border-radius:4px}
+.opt2[aria-pressed="true"]{border-color:var(--accent);background:var(--accent-soft)}
+.opt2[aria-pressed="true"] .mk{border-color:var(--accent);background:var(--accent);color:var(--accent-ink)}
+.opt2.good{border-color:var(--ok);background:var(--ok-soft)}
+.opt2.bad{border-color:var(--bad);background:var(--bad-soft)}
+.opt2.miss{border-color:var(--ok);border-style:dashed}
+.opt2[disabled]{cursor:default;color:var(--ink)}
+.olist{display:flex;flex-direction:column;gap:8px}
+.oitem{display:flex;gap:10px;align-items:center;background:var(--panel-2);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.oitem .n{font-family:var(--font-data);font-weight:600;width:1.6em}
+.oitem .t{flex:1;min-width:0}
+.oitem button{background:var(--panel);border:1px solid var(--line);border-radius:6px;width:34px;height:30px}
+.oitem button:disabled{opacity:.35;cursor:default}
+.oitem.good{border-color:var(--ok);background:var(--ok-soft)}
+.oitem.bad{border-color:var(--bad);background:var(--bad-soft)}
+.grid{overflow-x:auto}
+.grid table{min-width:520px}
+.grid td,.grid th{text-align:center;vertical-align:middle}
+.grid td:first-child,.grid th:first-child{text-align:left}
+.grid input{width:20px;height:20px;accent-color:var(--accent)}
+.grid tr.good td:first-child{color:var(--ok);font-weight:700}
+.grid tr.bad td:first-child{color:var(--bad);font-weight:700}
+.grid .key{outline:2px solid var(--ok);outline-offset:2px;border-radius:50%}
+.cloze{font-size:1.05rem;line-height:2.2}
+.cloze select{font:inherit;background:var(--panel-2);border:1px solid var(--accent);border-radius:6px;padding:3px 8px;color:var(--ink)}
+.cloze select.good{border-color:var(--ok);background:var(--ok-soft)}
+.cloze select.bad{border-color:var(--bad);background:var(--bad-soft)}
+.note2{background:var(--panel-2);border:1px solid var(--line);border-radius:10px;padding:14px 16px;line-height:1.9;font-family:var(--font-data);font-size:.92rem}
+.hl{cursor:pointer;border-radius:4px;padding:1px 3px;border-bottom:2px dotted var(--muted)}
+.hl[aria-pressed="true"]{background:var(--flag-soft);color:var(--flag-ink);border-bottom-color:var(--flag)}
+.hl.good{background:var(--ok-soft);color:var(--ok);border-bottom-color:var(--ok)}
+.hl.bad{background:var(--bad-soft);color:var(--bad);border-bottom-color:var(--bad)}
+.hl.miss{outline:2px dashed var(--ok)}
+.bow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.bow .col{display:flex;flex-direction:column;gap:6px}
+.bow .col h4{margin:0;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.bow .opt2{padding:9px 10px;font-size:.92rem}
+.calc{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.calc input{font:inherit;font-family:var(--font-data);font-size:1.1rem;width:160px;background:var(--panel-2);border:1px solid var(--accent);border-radius:8px;padding:8px 10px}
+.calc input.good{border-color:var(--ok);background:var(--ok-soft)}
+.calc input.bad{border-color:var(--bad);background:var(--bad-soft)}
+.result{border-radius:10px;padding:14px 16px;display:flex;flex-direction:column;gap:6px}
+.result.full{background:var(--ok-soft)}
+.result.part{background:var(--flag-soft)}
+.result.zero{background:var(--bad-soft)}
+.result .h{font-family:var(--font-head);font-weight:700;font-size:1.1rem}
+.result.full .h{color:var(--ok)} .result.part .h{color:var(--flag-ink)} .result.zero .h{color:var(--bad)}
+.result p{margin:0;color:var(--ink)}
+.actions{display:flex;gap:10px;flex-wrap:wrap;justify-content:space-between;align-items:center}
+.score{font-family:var(--font-data);font-size:2.6rem;font-weight:600}
+.rlist{display:flex;flex-direction:column;gap:6px}
+.rrow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center;background:var(--panel-2);border:1px solid var(--line);border-radius:8px;padding:9px 12px;text-align:left;width:100%}
+.pill{font-family:var(--font-data);font-size:.82rem;border-radius:999px;padding:2px 10px}
+.pill.full{background:var(--ok-soft);color:var(--ok)} .pill.part{background:var(--flag-soft);color:var(--flag-ink)} .pill.zero{background:var(--bad-soft);color:var(--bad)}
+.hintline{font-size:.85rem;color:var(--muted)}
+@media (max-width:640px){.bow{grid-template-columns:minmax(0,1fr)}.qcard{padding:16px}}
+</style>
+
+<div class="wrap" id="app"></div>
+<div id="modalHost"></div>
+
+<script>
+const TOPICS=[{"id":"abg","name":"ABGs & Blood Transfusions"},{"id":"fe","name":"Fluids & Electrolytes"},{"id":"elim","name":"Elimination"},{"id":"nut","name":"Nutrition"},{"id":"math","name":"Dosage Calculation 3"}];
+
+const Q=[
+{"id":"abg2","topic":"abg","d":1,"type":"mc","stem":"A trauma client needs blood immediately, before type and crossmatch can be completed. Which blood type is considered the universal donor?","opts":["AB positive","O positive","O negative","AB negative"],"a":2,"why":"O negative has no A, B, or Rh antigens, so it is least likely to trigger an immune reaction and is the universal donor. AB positive is the universal recipient because it has all three antigens and makes no antibodies against them."},
+{"id":"abg3","topic":"abg","d":1,"type":"mc","stem":"A unit of packed red blood cells left the blood bank at 1000. By what time must the transfusion be completed?","opts":["1100","1200","1400","1600"],"a":2,"why":"A transfusion must be completed within 4 hours of the blood leaving the blood bank to reduce the risk of bacterial growth. 1000 plus 4 hours is 1400."},
+{"id":"abg4","topic":"abg","d":2,"type":"sata","stem":"The nurse is preparing to start a unit of packed red blood cells. Which actions are appropriate? Select all that apply.","opts":["Confirm a signed blood consent is on the chart","Obtain pre-infusion vital signs","Prime the tubing with dextrose 5% in water","Complete a two-nurse check of the client and the blood unit","Hang 0.9% sodium chloride as the only compatible fluid","Leave the room once the blood is infusing at 5 minutes"],"a":[0,1,3,4],"why":"Before a transfusion: signed consent, baseline vital signs, an 18–20 gauge IV, a two-nurse check, and 0.9% sodium chloride as the only compatible fluid. Dextrose causes red cells to clump and hemolyze. The nurse stays with the client for the first 15 minutes, the most common time for a reaction."},
+{"id":"abg5","topic":"abg","d":2,"type":"mc","stem":"A client is 10 minutes into a blood transfusion. The client reports chills and low back pain, and the temperature has risen from 98.6 °F to 101.2 °F. What is the nurse's first action?","opts":["Slow the transfusion rate and recheck vital signs in 15 minutes","Stop the transfusion","Give the PRN acetaminophen and continue the transfusion","Notify the blood bank to send a new unit"],"a":1,"why":"Fever, chills, and back pain early in a transfusion suggest an acute hemolytic reaction. If a reaction is suspected, the first action is always to stop the transfusion. Slowing it or treating the fever still lets incompatible blood reach the client."},
+{"id":"abg6","topic":"abg","d":2,"type":"order","stem":"A client is having a suspected transfusion reaction. Place the nurse's actions in the correct order.","items":["Stop the transfusion","Stay with the client and assess vital signs and breathing","Notify the provider","Send the blood bag and all tubing to the blood bank"],"why":"Stop the blood first so no more enters the client. Stay with the client and assess vital signs and breathing, then notify the provider. The blood bag and all tubing go back to the blood bank so the reaction can be investigated."},
+{"id":"abg7","topic":"abg","d":2,"type":"cloze","stem":"Interpret this ABG: pH 7.50, PaCO₂ 30 mmHg, HCO₃ 25 mEq/L. (Normal: pH 7.35–7.45 · PaCO₂ 35–45 mmHg · HCO₃ 22–26 mEq/L)","parts":["This ABG shows ",{"opts":["respiratory","metabolic"],"a":0}," ",{"opts":["acidosis","alkalosis"],"a":1}," that is ",{"opts":["uncompensated","partially compensated","fully compensated"],"a":0},"."],"why":"pH 7.50 is alkalotic. PaCO₂ 30 is low (alkaline), which matches the pH, so the lungs are to blame: respiratory alkalosis. HCO₃ 25 is normal, so the kidneys have not started compensating: uncompensated."},
+{"id":"abg8","topic":"abg","d":2,"type":"matrix","stem":"For each ABG, select the primary acid-base imbalance. (Normal: pH 7.35–7.45 · PaCO₂ 35–45 mmHg · HCO₃ 22–26 mEq/L)","cols":["Respiratory acidosis","Respiratory alkalosis","Metabolic acidosis","Metabolic alkalosis"],"rows":[{"t":"pH 7.24 · PaCO₂ 38 · HCO₃ 18","a":2},{"t":"pH 7.30 · PaCO₂ 56 · HCO₃ 25","a":0},{"t":"pH 7.49 · PaCO₂ 41 · HCO₃ 32","a":3},{"t":"pH 7.56 · PaCO₂ 20 · HCO₃ 24","a":1}],"why":"Use ROME: Respiratory Opposite, Metabolic Equal. In respiratory problems, pH and PaCO₂ move in opposite directions (low pH with high CO₂ is acidosis). In metabolic problems, pH and HCO₃ move in the same direction (low pH with low HCO₃ is metabolic acidosis; high pH with high HCO₃ is metabolic alkalosis)."},
+{"id":"abg9","topic":"abg","d":2,"type":"mc","stem":"A postoperative client received IV morphine 1 hour ago. The client is difficult to arouse with a respiratory rate of 8/min. Which ABG result does the nurse expect? (Normal: pH 7.35–7.45 · PaCO₂ 35–45 mmHg · HCO₃ 22–26 mEq/L)","opts":["pH 7.48, PaCO₂ 30, HCO₃ 24","pH 7.29, PaCO₂ 56, HCO₃ 24","pH 7.30, PaCO₂ 40, HCO₃ 18","pH 7.49, PaCO₂ 40, HCO₃ 30"],"a":1,"why":"Opioids depress breathing (the D in DEPRESS). Hypoventilation retains CO₂, so PaCO₂ rises and pH falls: respiratory acidosis. HCO₃ is still normal because the kidneys take hours to days to compensate. Have naloxone available and monitor sedation."},
+{"id":"abg10","topic":"abg","d":3,"type":"mc","stem":"A client's ABG is pH 7.43, PaCO₂ 48 mmHg, HCO₃ 30 mEq/L. (Normal: pH 7.35–7.45 · PaCO₂ 35–45 mmHg · HCO₃ 22–26 mEq/L) How would the nurse describe the compensation?","opts":["Uncompensated","Partially compensated","Fully compensated","Normal ABG, no imbalance"],"a":2,"why":"The pH is back in the normal range, but both PaCO₂ and HCO₃ are abnormal. When the pH is normal and both values are off, the body has fully compensated. If the pH were still abnormal with both values off, it would be partially compensated. It is not a normal ABG, because PaCO₂ and HCO₃ are both outside their ranges."},
+{"id":"abg11","topic":"abg","d":3,"type":"highlight","stem":"A client has had continuous NG tube suction for 4 days. Click the findings in the nurse's note that are consistent with metabolic alkalosis. (Normal potassium: 3.5–5.0 mEq/L)","segs":["0800. Client alert and oriented ×4. ",{"t":"Reports tingling in the fingers and toes.","ok":true}," ",{"t":"Muscle twitching noted in both hands.","ok":true}," ",{"t":"Respirations 10/min, slow and shallow.","ok":true}," ",{"t":"BP 126/78.","ok":false}," NG tube to low continuous suction, 900 mL bilious drainage in 24 h. ",{"t":"Potassium 3.1 mEq/L.","ok":true}," ",{"t":"Abdominal incision clean and dry.","ok":false}," ",{"t":"Urine output 50 mL/hr.","ok":false}],"why":"Losing stomach acid through NG suction removes H⁺, causing metabolic alkalosis. Tingling and twitching come from low ionized calcium in alkalosis. Slow, shallow breathing is the lungs holding CO₂ to compensate. Hypokalemia almost always occurs alongside it, because the same losses remove potassium. The BP, incision, and urine output are within expected limits."},
+{"id":"abg14","topic":"abg","d":3,"type":"cloze","stem":"Interpret this ABG: pH 7.31, PaCO₂ 34 mmHg, HCO₃ 21 mEq/L. (Normal: pH 7.35–7.45 · PaCO₂ 35–45 mmHg · HCO₃ 22–26 mEq/L)","parts":["This ABG shows ",{"opts":["respiratory","metabolic"],"a":1}," ",{"opts":["acidosis","alkalosis"],"a":0}," that is ",{"opts":["uncompensated","partially compensated","fully compensated"],"a":1},"."],"why":"pH 7.31 is acidotic. HCO₃ 21 is low (acidic), which matches the pH, so the kidneys are to blame: metabolic acidosis. PaCO₂ 34 is also abnormal and low, meaning the lungs are blowing off CO₂ to compensate. Because the pH is still abnormal, it is partially compensated."},
+{"id":"abg12","topic":"abg","d":3,"type":"bowtie","stem":"A client with COPD is drowsy and short of breath. ABG: pH 7.30, PaCO₂ 60 mmHg, HCO₃ 26 mEq/L. (Normal: pH 7.35–7.45 · PaCO₂ 35–45 mmHg · HCO₃ 22–26 mEq/L) Complete the diagram: the condition the client is most likely experiencing, two actions to take, and two parameters to monitor.","cond":{"opts":["Respiratory acidosis","Respiratory alkalosis","Metabolic acidosis","Metabolic alkalosis"],"a":0},"act":{"opts":["Position in high Fowler's","Apply a nonrebreather mask at 15 L/min","Encourage deep breathing and coughing","Have the client breathe into a paper bag","Give IV sodium bicarbonate"],"a":[0,2]},"mon":{"opts":["Level of consciousness","Deep tendon reflexes","Respiratory rate and depth","Blood glucose","Urine specific gravity"],"a":[0,2]},"why":"Low pH with high PaCO₂ and normal HCO₃ is uncompensated respiratory acidosis from COPD retaining CO₂. Improve ventilation: high Fowler's for lung expansion and deep breathing and coughing. High-flow oxygen can blunt the drive to breathe in COPD, and a paper bag adds CO₂. Worsening confusion means worsening acidosis, so monitor level of consciousness and breathing."},
+{"id":"fe14","topic":"fe","d":1,"type":"matrix","stem":"For each statement, select whether it describes hyponatremia or hypernatremia. (Normal sodium: 135–145 mEq/L)","cols":["Hyponatremia (below 135)","Hypernatremia (above 145)"],"rows":[{"t":"Fluid restriction is the most common first-line treatment","a":0},{"t":"Can be caused by an impaired thirst response or inability to ask for water","a":1},{"t":"Can be caused by heart failure with fluid retention","a":0},{"t":"Sodium must be lowered slowly to prevent cerebral edema","a":1},{"t":"Can be caused by drinking excessive amounts of water","a":0},{"t":"Can be caused by excessive sweating or burns","a":1}],"why":"Hyponatremia usually means too much water diluting the sodium, from excess water intake, heart failure, or cirrhosis, so fluid restriction is first-line. Hypernatremia means too little water relative to sodium, from sweating, burns, vomiting, or not being able to drink. It must be corrected slowly, because brain cells that shrank can swell too fast."},
+{"id":"fe2","topic":"fe","d":1,"type":"mc","stem":"A client's potassium is 6.4 mEq/L with peaked T waves. (Normal potassium: 3.5–5.0 mEq/L) Which provider order should the nurse carry out first?","opts":["Recheck the BMP in the morning","Start a low-potassium diet","Place the client on a continuous cardiac monitor","Give sodium polystyrene sulfonate (Kayexalate) PO"],"a":2,"why":"Hyperkalemia is the most dangerous electrolyte imbalance because it can cause fatal dysrhythmias. Continuous cardiac monitoring comes first so changes are caught right away. Kayexalate and diet changes lower potassium over hours to days."},
+{"id":"fe3","topic":"fe","d":2,"type":"mc","stem":"A client with hyperkalemia receives IV calcium gluconate. Which statement best explains why?","opts":["It lowers the serum potassium level","It stabilizes the heart muscle while other treatments lower potassium","It moves potassium into the cells","It increases potassium excretion in the urine"],"a":1,"why":"Calcium gluconate does not lower potassium. It protects the heart by stabilizing the cardiac cell membrane, buying time. Insulin moves potassium into cells temporarily, and diuretics, Kayexalate, or dialysis remove it."},
+{"id":"fe4","topic":"fe","d":2,"type":"sata","stem":"The nurse is giving IV potassium chloride to a client with hypokalemia. Which actions are appropriate? Select all that apply.","opts":["Give it as a slow IV push for a critically low level","Make sure it is diluted, no more than 10 mEq per 100 mL","Infuse no faster than 20 mEq/hr through a peripheral IV","Check renal function and urine output before giving it","Assess the IV site often for burning and irritation","Stop cardiac monitoring once the infusion starts"],"a":[1,2,3,4],"why":"IV potassium is a high-alert medication: never give it IV push, always dilute it, and no more than 20 mEq/hr peripherally. The kidneys excrete potassium, so confirm they work first. It burns veins, so check the site often, and keep the client on a cardiac monitor."},
+{"id":"fe5","topic":"fe","d":2,"type":"mc","stem":"A client taking furosemide has a potassium of 3.0 mEq/L. (Normal potassium: 3.5–5.0 mEq/L) Which finding does the nurse expect?","opts":["Peaked T waves","Hyperactive deep tendon reflexes","Muscle weakness and flat or inverted T waves","Facial twitching when the cheek is tapped"],"a":2,"why":"Loop diuretics like furosemide waste potassium. Hypokalemia causes muscle weakness, decreased reflexes, and flat or inverted T waves. Peaked T waves go with hyperkalemia; facial twitching (Chvostek's sign) goes with low calcium or magnesium."},
+{"id":"fe6","topic":"fe","d":3,"type":"mc","stem":"A client's potassium stays low despite 2 days of potassium replacement. Which lab value should the nurse check?","opts":["Magnesium","Sodium","Phosphorus","Albumin"],"a":0,"why":"Magnesium is needed for the kidneys to hold onto potassium. If magnesium is low, potassium keeps being lost no matter how much is replaced. Correct magnesium first or at the same time."},
+{"id":"fe7","topic":"fe","d":2,"type":"sata","stem":"A client with dilutional hyponatremia is on a fluid restriction. Which items count toward the client's fluid intake? Select all that apply.","opts":["Ice chips","Gelatin","Mashed potatoes","Soup","Ice cream","Saltine crackers"],"a":[0,1,3,4],"why":"Anything liquid at room temperature counts as fluid, including ice chips, gelatin, soup, and ice cream. Teaching the client what counts is essential and often missed. Mashed potatoes and crackers are solid foods."},
+{"id":"fe8","topic":"fe","d":2,"type":"mc","stem":"A client with a sodium of 152 mEq/L is receiving IV fluids. (Normal sodium: 135–145 mEq/L) The nurse knows the sodium must be lowered slowly to prevent which complication?","opts":["Cerebral edema","Hyperkalemia","Pulmonary embolism","Hypocalcemia"],"a":0,"why":"In hypernatremia, brain cells shrink. Lowering sodium too fast pulls water back into the brain cells too quickly, causing cerebral edema. Monitor neurologic status and sodium levels closely during correction."},
+{"id":"fe9","topic":"fe","d":2,"type":"highlight","stem":"A client had a thyroidectomy yesterday. Click the findings in the nurse's note that suggest hypocalcemia. (Normal calcium: 8.4–10.5 mg/dL)","segs":["0700. ",{"t":"Client reports numbness and tingling around the mouth.","ok":true}," ",{"t":"Carpal spasm when BP cuff inflated (positive Trousseau's sign).","ok":true}," ",{"t":"Incision clean, dry, and intact.","ok":false}," ",{"t":"Reports cramping in both calves.","ok":true}," ",{"t":"BP 122/76, HR 84.","ok":false}," ",{"t":"Pain 3/10 at incision.","ok":false}," ",{"t":"Serum calcium 7.6 mg/dL.","ok":true}],"why":"Thyroid and neck surgery can damage the parathyroid glands, lowering PTH and calcium. Hypocalcemia increases nerve and muscle excitability: tingling around the mouth, muscle cramps, and a positive Trousseau's sign. Calcium 7.6 is below 8.4. The incision, vital signs, and pain are expected after surgery."},
+{"id":"fe10","topic":"fe","d":2,"type":"mc","stem":"A client is receiving IV magnesium sulfate. Which finding should make the nurse stop the infusion and notify the provider?","opts":["Absent patellar (knee-jerk) reflex","Urine output 50 mL/hr","Respiratory rate 16/min","BP 118/72"],"a":0,"why":"Loss of deep tendon reflexes is an early sign of magnesium toxicity, before respiratory depression and cardiac arrest. Hold the magnesium and notify the provider. Calcium gluconate is the antidote and should be at the bedside."},
+{"id":"fe11","topic":"fe","d":2,"type":"matrix","stem":"For each finding, select whether it suggests fluid volume deficit or fluid volume excess.","cols":["Fluid volume deficit","Fluid volume excess"],"rows":[{"t":"Bounding pulse","a":1},{"t":"Increased urine specific gravity","a":0},{"t":"Crackles in the lungs","a":1},{"t":"Weak, thready pulse","a":0},{"t":"Distended neck veins","a":1},{"t":"Dry mucous membranes and poor skin turgor","a":0}],"why":"Deficit: less volume means a weak, fast pulse, concentrated urine (high specific gravity), dry mucous membranes, and poor turgor. Excess: extra volume means a bounding pulse, crackles, distended neck veins, edema, and weight gain."},
+{"id":"fe12","topic":"fe","d":3,"type":"bowtie","stem":"A client with heart failure gained 2 kg since yesterday. Findings: crackles in both lung bases, 2+ pitting edema in both ankles, distended neck veins, BP 158/92. Complete the diagram.","cond":{"opts":["Fluid volume deficit","Fluid volume excess","Hyponatremia","Hypokalemia"],"a":1},"act":{"opts":["Give the prescribed diuretic","Infuse a 1 L bolus of 0.9% sodium chloride","Restrict fluid and sodium intake","Encourage 3 L of oral fluid per day","Place the client flat in bed"],"a":[0,2]},"mon":{"opts":["Daily weight","Chvostek's sign","Lung sounds","Blood glucose","Stool for occult blood"],"a":[0,2]},"why":"Weight gain, crackles, edema, distended neck veins, and high BP point to fluid volume excess from heart failure. Remove fluid with diuretics and limit fluid and sodium intake. Daily weights and lung sounds show whether treatment is working. A saline bolus or extra oral fluid would make it worse."},
+{"id":"el1","topic":"elim","d":1,"type":"matrix","stem":"Match each urinary term with its meaning.","cols":["Painful urination","Diminished urine output","Urinating at night","Blood in the urine"],"rows":[{"t":"Dysuria","a":0},{"t":"Oliguria","a":1},{"t":"Nocturia","a":2},{"t":"Hematuria","a":3}],"why":"Dysuria is painful urination, oliguria is diminished output, nocturia is urinating at night, and hematuria is blood in the urine. Anuria means no urine output, and polyuria means excessive urination."},
+{"id":"el2","topic":"elim","d":1,"type":"mc","stem":"Where should the nurse hang the drainage bag of an indwelling urinary catheter?","opts":["On the side rail, level with the bladder","On a non-movable part of the bed frame, below the bladder","On the IV pole, above the bladder","On the floor beside the bed"],"a":1,"why":"The bag hangs below the bladder so urine drains by gravity and doesn't flow back, and on a non-movable part of the bed so it isn't pulled or raised when the side rail moves. It never touches the floor."},
+{"id":"el3","topic":"elim","d":1,"type":"mc","stem":"Which client statement fits the definition of constipation?","opts":["I have a bowel movement every morning.","I've only had two bowel movements this week, and they were hard.","I've had three loose stools today.","I have a bowel movement every other day, and it's soft."],"a":1,"why":"Constipation is fewer than three bowel movements in a week, often with dry, hard stool that is difficult to pass. Every other day with soft stool is within normal."},
+{"id":"el4","topic":"elim","d":2,"type":"sata","stem":"Which actions are appropriate when caring for a client with an indwelling urinary catheter? Select all that apply.","opts":["Confirm there is a provider order","Use sterile technique for insertion","Empty the drainage bag when it is about half full","Check the tubing for kinks if there is no drainage","Use clean technique for insertion to save time","Keep the catheter in until discharge for accurate I&O"],"a":[0,1,2,3],"why":"Catheters need a provider order and sterile insertion. Empty the bag around half full and check for kinks if it stops draining. Assess daily for removal: catheters left in longer than needed raise infection risk."},
+{"id":"el5","topic":"elim","d":2,"type":"mc","stem":"A client voided 100 mL 30 minutes ago and says, 'I still feel like I have to go.' The lower abdomen is distended. What should the nurse do next?","opts":["Insert a straight catheter","Use the bladder scanner to estimate the remaining urine","Encourage 1 L of oral fluids","Document the void and reassess in 4 hours"],"a":1,"why":"These findings suggest urinary retention. A bladder scan measures the post-void residual without an invasive procedure and helps avoid unnecessary catheterization. The nurse then uses the result, and any order, to decide about catheterizing."},
+{"id":"el6","topic":"elim","d":2,"type":"order","stem":"Place the steps of a 24-hour urine collection in the correct order.","items":["Explain the procedure and place the container on ice","When the client next voids, discard that urine and record the start time","Collect all urine for the next 24 hours, keeping it on ice","At the end time, have the client void and add it to the container","Send the labeled container to the lab"],"why":"The first void is discarded because that urine was made before the test started, and the start time is recorded then. All other urine for 24 hours is saved and kept cold. The final void at the end time is included, then the container goes to the lab."},
+{"id":"el7","topic":"elim","d":2,"type":"mc","stem":"An older adult who has not had a bowel movement in 6 days now has small amounts of liquid stool leaking. What should the nurse suspect?","opts":["Clostridioides difficile infection","Fecal impaction","Viral gastroenteritis","Normal bowel pattern"],"a":1,"why":"With impaction, a hard mass of stool is stuck in the rectum or colon. Small amounts of liquid stool can leak around it, which can be mistaken for diarrhea. Unrelieved constipation in an older adult is a key clue."},
+{"id":"el8","topic":"elim","d":2,"type":"mc","stem":"A client on antibiotics develops foul-smelling, watery diarrhea and tests positive for C. diff. Which precautions should the nurse use?","opts":["Standard precautions only","Droplet precautions","Contact precautions","Airborne precautions"],"a":2,"why":"C. diff spreads by contact with stool and contaminated surfaces, so contact precautions are required. Antibiotic use is the biggest risk factor."},
+{"id":"el9","topic":"elim","d":2,"type":"mc","stem":"The nurse is giving a client an enema. The client reports abdominal cramping. What should the nurse do?","opts":["Stop the enema and document","Lower the height of the enema bag","Raise the height of the enema bag to finish faster","Turn the client to the right side"],"a":1,"why":"Lowering the bag slows the flow and usually eases the cramping. The client lies on the left side so the solution follows the shape of the colon, and the tube goes in 3–4 inches."},
+{"id":"el11","topic":"elim","d":2,"type":"matrix","stem":"For each ostomy location, select the expected stool consistency.","cols":["Liquid","Thick liquid","Soft","Formed"],"rows":[{"t":"Ileostomy","a":0},{"t":"Ascending colostomy","a":1},{"t":"Transverse colostomy","a":2},{"t":"Sigmoid colostomy","a":3}],"why":"The farther along the colon, the more water has been absorbed. Ileostomy stool is liquid, ascending is liquid but thicker, transverse is soft, descending is thick and almost formed, and sigmoid is formed."},
+{"id":"el12","topic":"elim","d":3,"type":"highlight","stem":"A client is on postoperative day 2 after a colostomy. Click the findings in the nurse's note that need to be reported to the provider.","segs":["0800. Abdomen soft, mildly tender at incision. ",{"t":"Stoma is dusky blue.","ok":true}," ",{"t":"Stoma is moist.","ok":false}," ",{"t":"Small amount of flatus in pouch.","ok":false}," ",{"t":"Peristomal skin red with two small open areas.","ok":true}," ",{"t":"Pain 3/10 with movement.","ok":false}," ",{"t":"Client asking questions about pouch changes.","ok":false}],"why":"A healthy stoma is moist and pink or red. A blue or dusky stoma means poor blood flow: call the provider, since it may be saved without surgery. A black stoma means tissue death. Broken-down skin around the stoma also needs attention. Flatus, mild pain, and questions are expected on day 2."},
+{"id":"el13","topic":"elim","d":2,"type":"mc","stem":"The nurse needs a fecal occult blood test. Which task can be delegated to the assistive personnel?","opts":["Collecting the stool sample","Placing the developer drops on the test card","Reading and interpreting the result","Deciding whether the test should be repeated"],"a":0,"why":"Collecting the stool sample can be delegated. Placing the drops and reading the test are point-of-care testing that stays with the nurse."},
+{"id":"el14","topic":"elim","d":3,"type":"mc","stem":"A provider orders a fecal management system for a client with liquid stool. Which finding in the client's history should the nurse question?","opts":["Bed rest after a stroke","Rectal surgery 2 weeks ago","Incontinence-associated dermatitis","Receiving tube feedings"],"a":1,"why":"Fecal management systems are contraindicated after rectal or anal surgery, and with rectal stricture, severe hemorrhoids, rectal tumors, or bowel obstruction or impaction. Protecting the skin of an incontinent client is exactly why it's used."},
+{"id":"nu2","topic":"nut","d":1,"type":"sata","stem":"A client is on a clear liquid diet. Which items can the nurse offer? Select all that apply.","opts":["Chicken broth","Apple juice without pulp","Lemon gelatin","Vanilla pudding","Milk","Tea"],"a":[0,1,2,5],"why":"Clear liquids are see-through and leave no residue: broth, pulp-free juice, gelatin, tea, water, and sports drinks. Pudding and milk are on a full liquid diet, not clear liquid."},
+{"id":"nu3","topic":"nut","d":1,"type":"mc","stem":"Which item is allowed on a full liquid diet but NOT on a clear liquid diet?","opts":["Broth","Ice cream","Gelatin","Apple juice"],"a":1,"why":"A full liquid diet adds foods that are liquid at room temperature but not clear, such as ice cream, pudding, milkshakes, and strained soups."},
+{"id":"nu4","topic":"nut","d":2,"type":"calc","stem":"A client weighs 70 kg. Using 25 kcal/kg/day, calculate the client's minimum daily calorie needs.","ans":1750,"tol":0,"unit":"kcal/day","why":"25 kcal × 70 kg = 1,750 kcal/day. General needs are 25–35 kcal/kg/day, more if critically ill."},
+{"id":"nu5","topic":"nut","d":2,"type":"mc","stem":"A client is on a calorie count. Which entry is documented correctly?","opts":["Ate a good lunch","Lunch: poor intake","Ate 50% of turkey sandwich and drank 240 mL milk","Client says she isn't hungry"],"a":2,"why":"Calorie counts record each item, the portion, and the percent eaten, including all liquids and supplements. Never document 'good' or 'poor'; always use percentages."},
+{"id":"nu7","topic":"nut","d":2,"type":"sata","stem":"Which findings suggest a client may have dysphagia? Select all that apply.","opts":["Coughing while eating","A wet or changed voice after swallowing","Food left in the mouth after swallowing","Regurgitation","Asking for second helpings","Drinking thin liquids without difficulty"],"a":[0,1,2,3],"why":"Signs of dysphagia include coughing while eating, a change in voice after swallowing, incomplete clearing of the mouth, abnormal tongue movements, and regurgitation. Consult speech therapy for a swallow study."},
+{"id":"nu8","topic":"nut","d":3,"type":"mc","stem":"After a swallow study, a client is ordered moderately thick liquids. The client's daughter brings in a regular milkshake. What should the nurse do?","opts":["Let the client have it, since milkshakes are already thick","Thin it with water so it's easier to swallow","Explain why it can't be given as is, and offer a drink at the ordered thickness","Ask the provider to upgrade the diet to thin liquids"],"a":2,"why":"A regular milkshake melts into a thin liquid and can be aspirated. The nurse never upgrades or downgrades a diet without an order, makes sure everyone (CNAs, dietary, family) knows the thickening requirement, and teaches the family why."},
+{"id":"nu14","topic":"nut","d":2,"type":"mc","stem":"A client is starting continuous tube feedings. The order is to start at 20 mL/hr and increase by 10 mL/hr every 4 hours until reaching the goal of 60 mL/hr. The client's son asks, 'Why not just start at 60?' What is the nurse's best response?","opts":["Starting slowly lets us see how well your father tolerates the feeding before we increase it.","The pump can't run faster than 20 mL/hr on the first day.","Starting slowly means we don't have to check the tube placement.","It saves formula in case he decides he doesn't like it."],"a":0,"why":"Enteral feedings are started slowly and advanced as tolerated so the nurse can watch for problems such as diarrhea, nausea, or a rising gastric residual before the rate is increased. Tube placement is still checked before feedings, no matter the rate."},
+{"id":"nu11","topic":"nut","d":2,"type":"matrix","stem":"For each food and medication combination, select the expected effect.","cols":["Drug toxicity","Reduced drug effect","Hypertensive crisis","Hyperkalemia"],"rows":[{"t":"Grapefruit juice + a statin","a":0},{"t":"Spinach and kale + warfarin","a":1},{"t":"Aged cheese + an MAOI","a":2},{"t":"Salt substitute + a potassium-sparing diuretic","a":3}],"why":"Grapefruit raises statin and calcium channel blocker levels. Vitamin K foods work against warfarin. Tyramine in aged cheese and cured meats with MAOIs can cause a life-threatening hypertensive crisis. Salt substitutes are potassium chloride, which adds to hyperkalemia risk."},
+{"id":"nu12","topic":"nut","d":3,"type":"cloze","stem":"Complete the nurse's teaching for a client starting warfarin.","parts":["Keep your intake of leafy green vegetables ",{"opts":["consistent from day to day","as low as possible","as high as possible"],"a":0},", because vitamin K ",{"opts":["increases","decreases"],"a":1}," the effect of warfarin. Tell your provider if your diet changes, because your ",{"opts":["INR","blood glucose","potassium"],"a":0}," may need to be checked."],"why":"Clients on warfarin don't need to avoid vitamin K foods; they need to eat about the same amount each day. Vitamin K reduces warfarin's effect, so a big change in intake changes the INR."},
+{"id":"nu13","topic":"nut","d":3,"type":"mc","stem":"A client with COPD has lost weight and gets short of breath during meals. Which recommendation is most appropriate?","opts":["Three large, high-carbohydrate meals a day","Small, frequent meals that are higher in fat and lower in carbohydrate","A clear liquid diet until breathing improves","Drink large amounts of fluid with each meal"],"a":1,"why":"Breathing work raises calorie needs in COPD. Carbohydrates produce more CO₂ when metabolized, so a higher-fat, lower-carbohydrate diet helps. Small, frequent meals put less pressure on the diaphragm. Oxygen during meals can help if needed."},
+{"id":"ma1","topic":"math","d":1,"type":"calc","stem":"A client weighs 154 lb. What is the client's weight in kilograms?","ans":70,"tol":0,"unit":"kg","why":"154 lb ÷ 2.2 lb/kg = 70 kg."},
+{"id":"ma2","topic":"math","d":1,"type":"matrix","stem":"For each frequency, select how many doses the client receives in 24 hours.","cols":["2","3","4","6"],"rows":[{"t":"Every 4 hours (q4h)","a":3},{"t":"Every 6 hours (q6h)","a":2},{"t":"Every 8 hours (q8h)","a":1},{"t":"Every 12 hours (q12h)","a":0}],"why":"Divide 24 hours by the interval: 24 ÷ 4 = 6, 24 ÷ 6 = 4, 24 ÷ 8 = 3, 24 ÷ 12 = 2."},
+{"id":"ma3","topic":"math","d":2,"type":"calc","stem":"The order is 15 mg/kg/day. The client weighs 132 lb. How many milligrams can the client receive per day?","ans":900,"tol":0,"unit":"mg/day","why":"132 lb ÷ 2.2 = 60 kg. 15 mg × 60 kg = 900 mg/day."},
+{"id":"ma4","topic":"math","d":2,"type":"calc","stem":"The order is 30 mg/kg/day divided every 6 hours. The client weighs 44 lb. How many milligrams per dose?","ans":150,"tol":0,"unit":"mg/dose","why":"44 lb ÷ 2.2 = 20 kg. 30 mg × 20 kg = 600 mg/day. Every 6 hours is 4 doses: 600 ÷ 4 = 150 mg per dose."},
+{"id":"ma5","topic":"math","d":2,"type":"calc","stem":"The order is lorazepam 0.05 mg/kg once before surgery. The client weighs 176 lb. Available: lorazepam 2 mg/mL. How many mL will the nurse give?","ans":2,"tol":0,"unit":"mL","why":"176 lb ÷ 2.2 = 80 kg. 0.05 mg × 80 kg = 4 mg. 4 mg ÷ 2 mg/mL = 2 mL."},
+{"id":"ma6","topic":"math","d":2,"type":"calc","stem":"The order is tobramycin 4 mg/kg/day given every 8 hours. The client weighs 75 kg. Available: tobramycin 40 mg/mL. How many mL per dose? Round to the nearest tenth.","ans":2.5,"tol":0,"unit":"mL/dose","why":"4 mg × 75 kg = 300 mg/day. Every 8 hours is 3 doses: 300 ÷ 3 = 100 mg per dose. 100 mg ÷ 40 mg/mL = 2.5 mL."},
+{"id":"ma7","topic":"math","d":3,"type":"calc","stem":"You need to give hydromorphone 0.015 mg/kg to a client who weighs 165 lb. Available: hydromorphone 2 mg/mL. How many mL will you give? Round to two decimal places.","ans":0.56,"tol":0.005,"unit":"mL","why":"165 lb ÷ 2.2 = 75 kg. 0.015 mg × 75 kg = 1.125 mg. 1.125 mg ÷ 2 mg/mL = 0.5625, which rounds to 0.56 mL."},
+{"id":"ma8","topic":"math","d":3,"type":"calc","stem":"The order is amoxicillin 40 mg/kg/day divided every 12 hours. The child weighs 33 lb. Available: amoxicillin suspension 250 mg/5 mL. How many mL per dose?","ans":6,"tol":0,"unit":"mL/dose","why":"33 lb ÷ 2.2 = 15 kg. 40 mg × 15 kg = 600 mg/day. Every 12 hours is 2 doses: 300 mg per dose. 300 mg × 5 mL ÷ 250 mg = 6 mL."},
+{"id":"ma9","topic":"math","d":3,"type":"calc","stem":"The order is morphine 0.1 mg/kg IV once. The client weighs 198 lb. Available: morphine 10 mg/mL. How many mL will the nurse give? Round to the nearest tenth.","ans":0.9,"tol":0,"unit":"mL","why":"198 lb ÷ 2.2 = 90 kg. 0.1 mg × 90 kg = 9 mg. 9 mg ÷ 10 mg/mL = 0.9 mL."},
+{"id":"ma10","topic":"math","d":2,"type":"sata","stem":"Which elements must be included in a complete medication prescription? Select all that apply.","opts":["Client's full name","Name of the medication","Dose, frequency, and route","Prescriber's signature","Date and time written","Client's room number"],"a":[0,1,2,3,4],"why":"A complete prescription includes the date and time, client's full name, medication name, indication, dose, frequency, strength, route, any special instructions, and the prescriber's signature. Room numbers change and are not a valid identifier."},
+{"id":"ma11","topic":"math","d":2,"type":"mc","stem":"A prescription reads: 'Digoxin 0.125 mg PO QD.' What should the nurse do?","opts":["Give the dose once daily, since QD means daily","Give the dose four times daily","Contact the prescriber to clarify the order","Hold the medication until the next shift"],"a":2,"why":"QD is on the do-not-use list because it can be misread as QID (four times daily). The nurse should not guess; contact the prescriber to clarify. HS and DC are also on the list."},
+{"id":"ma12","topic":"math","d":3,"type":"mc","stem":"A child weighing 20 kg has an order for an antibiotic 500 mg every 6 hours. The safe dose range is 20–40 mg/kg/day. What should the nurse do?","opts":["Give the dose; it is within the safe range","Give half the dose to be safe","Hold the dose and contact the prescriber","Give the dose every 12 hours instead"],"a":2,"why":"Safe range: 20 × 20 = 400 mg/day to 40 × 20 = 800 mg/day. The order is 500 mg × 4 doses = 2,000 mg/day, well above the safe maximum. The nurse holds the dose and clarifies; changing the dose or frequency without an order is outside the nurse's scope."}
+];
+
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const byId=Object.fromEntries(Q.map(q=>[q.id,q]));
+const topicName=id=>TOPICS.find(t=>t.id===id).name;
+const modeName=m=>m==='mixed'?'Mixed practice':m==='review'?'Review set':topicName(m);
+const KIND={mc:'Select one',sata:'Select all that apply',order:'Put in order',calc:'Calculation',matrix:'Matrix',cloze:'Drop-down',highlight:'Highlight',bowtie:'Bowtie'};
+function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+
+/* state */
+const KEY='fundys-nclex-practice-v1';
+function blank(){return {screen:'home',mode:null,queue:[],idx:0,ord:{},resp:{},done:{}};}
+let S=blank();
+try{const r=localStorage.getItem(KEY); if(r) S=Object.assign(blank(),JSON.parse(r));}catch(e){}
+if(!S.queue.every(id=>byId[id])) S=blank();
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}}
+
+function start(mode,ids){
+  let list=ids||(mode==='mixed'?shuffle(Q.map(q=>q.id)):Q.filter(q=>q.topic===mode).sort((a,b)=>a.d-b.d).map(q=>q.id));
+  const ord={};
+  list.forEach(id=>{const q=byId[id];
+    if(q.type==='mc'||q.type==='sata') ord[id]=shuffle(q.opts.map((_,i)=>i));
+    if(q.type==='order'){let o=shuffle(q.items.map((_,i)=>i)); if(o.every((v,i)=>v===i)) o=o.reverse(); ord[id]=o;}
+    if(q.type==='bowtie') ord[id]={c:shuffle(q.cond.opts.map((_,i)=>i)),a:shuffle(q.act.opts.map((_,i)=>i)),m:shuffle(q.mon.opts.map((_,i)=>i))};
+  });
+  S={screen:'q',mode,queue:list,idx:0,ord,resp:{},done:{}}; save(); render(); window.scrollTo({top:0});
+}
+
+/* scoring: returns [points, max] */
+function score(q,r){
+  if(q.type==='mc') return [r===q.a?1:0,1];
+  if(q.type==='sata'){const sel=r||[]; let p=0; sel.forEach(i=>p+=q.a.includes(i)?1:-1); return [Math.max(0,p),q.a.length];}
+  if(q.type==='order'){const o=r||S.ord[q.id]; return [o.every((v,i)=>v===i)?1:0,1];}
+  if(q.type==='calc'){const v=parseFloat(String(r).replace(/,/g,'')); return [!isNaN(v)&&Math.abs(v-q.ans)<=q.tol+1e-9?1:0,1];}
+  if(q.type==='matrix'){const x=r||{}; return [q.rows.filter((row,i)=>x[i]===row.a).length,q.rows.length];}
+  if(q.type==='cloze'){const b=q.parts.filter(p=>typeof p==='object'); const x=r||{}; return [b.filter((p,i)=>+x[i]===p.a).length,b.length];}
+  if(q.type==='highlight'){const sel=r||[]; const c=q.segs.filter(s=>typeof s==='object'); let p=0; sel.forEach(i=>p+=c[i].ok?1:-1); return [Math.max(0,p),c.filter(s=>s.ok).length];}
+  if(q.type==='bowtie'){const x=r||{}; let p=0; if(x.c===q.cond.a)p++; (x.a||[]).forEach(i=>{if(q.act.a.includes(i))p++;}); (x.m||[]).forEach(i=>{if(q.mon.a.includes(i))p++;}); return [p,5];}
+}
+function answered(q,r){
+  if(r==null) return q.type==='order';
+  if(q.type==='sata'||q.type==='highlight') return r.length>0;
+  if(q.type==='calc') return String(r).trim()!=='' && !isNaN(parseFloat(String(r).replace(/,/g,'')));
+  if(q.type==='matrix') return q.rows.every((_,i)=>r[i]!=null);
+  if(q.type==='cloze') return q.parts.filter(p=>typeof p==='object').every((_,i)=>r[i]!=null&&r[i]!=='');
+  if(q.type==='bowtie') return r.c!=null&&(r.a||[]).length===2&&(r.m||[]).length===2;
+  return true;
+}
+
+/* screens */
+function home(){
+  const prog=S.mode&&S.screen!=='home'?'':(S.queue.length&&Object.keys(S.done).length<S.queue.length?`<div class="card row" style="justify-content:space-between"><span>You have a practice set in progress: <b>${esc(modeName(S.mode))}</b>, ${Object.keys(S.done).length} of ${S.queue.length} answered.</span><button class="btn" data-resume>Resume</button></div>`:'');
+  return `<div class="top"><div><h1>Fundamentals NCLEX Practice</h1><div class="sub">Practice questions from your lectures, with a rationale after every answer. Nothing here is graded.</div></div></div>
+  ${prog}
+  <div class="topics">
+   <button class="tcard mixed" data-start="mixed"><b>Mixed practice</b><span>All ${Q.length} questions from every topic, shuffled.</span></button>
+   ${TOPICS.map(t=>`<button class="tcard" data-start="${t.id}"><b>${esc(t.name)}</b><span>${Q.filter(q=>q.topic===t.id).length} questions</span></button>`).join('')}
+  </div>
+  <div class="card" style="display:grid;gap:6px"><b>How it works</b>
+   <span class="hintline">Answer a question, then click Submit to see the correct answer and why. Next Generation (NGN) items, like matrix, drop-down, highlight, and bowtie, earn partial credit the way the NCLEX scores them: for select-all and highlight items, each wrong choice cancels out a right one. Your progress saves in this browser.</span></div>`;
+}
+
+function qView(){
+  const id=S.queue[S.idx], q=byId[id], r=S.resp[id], sub=!!S.done[id];
+  const n=S.idx+1, N=S.queue.length;
+  let body='';
+  if(q.type==='mc'||q.type==='sata'){
+    const multi=q.type==='sata';
+    body=`<div style="display:flex;flex-direction:column;gap:8px">${S.ord[id].map(i=>{
+      const on=multi?(r||[]).includes(i):r===i; let cls='';
+      if(sub){const key=multi?q.a.includes(i):q.a===i; cls=on&&key?'good':on&&!key?'bad':!on&&key?'miss':'';}
+      return `<button class="opt2 ${cls}" aria-pressed="${on}" data-pick="${i}" ${sub?'disabled':''}><span class="mk ${multi?'s':'r'}">${on?'✓':''}</span><span>${esc(q.opts[i])}</span></button>`;}).join('')}</div>`;
+  }
+  if(q.type==='order'){
+    const o=r||S.ord[id];
+    body=`<div class="olist">${o.map((it,k)=>`<div class="oitem ${sub?(it===k?'good':'bad'):''}"><span class="n">${k+1}</span><span class="t">${esc(q.items[it])}</span>${sub?'':`<button aria-label="Move up" data-mv="${k}|-1" ${k===0?'disabled':''}>↑</button><button aria-label="Move down" data-mv="${k}|1" ${k===o.length-1?'disabled':''}>↓</button>`}</div>`).join('')}</div>
+    ${sub&&!o.every((v,i)=>v===i)?`<div><b>Correct order:</b><ol style="margin:6px 0 0">${q.items.map(t=>`<li>${esc(t)}</li>`).join('')}</ol></div>`:''}`;
+  }
+  if(q.type==='calc'){
+    const v=r??''; const ok=sub&&score(q,r)[0]===1;
+    body=`<div class="calc"><label for="calcIn" class="hintline">Your answer</label><input id="calcIn" inputmode="decimal" value="${esc(v)}" ${sub?`disabled class="${ok?'good':'bad'}"`:''}><span>${esc(q.unit)}</span></div>${sub&&!ok?`<div><b>Correct answer:</b> ${q.ans.toLocaleString()} ${esc(q.unit)}</div>`:''}`;
+  }
+  if(q.type==='matrix'){
+    const x=r||{};
+    body=`<div class="grid"><table><thead><tr><th></th>${q.cols.map(c=>`<th>${esc(c)}</th>`).join('')}</tr></thead><tbody>${q.rows.map((row,i)=>`<tr class="${sub?(x[i]===row.a?'good':'bad'):''}"><td>${esc(row.t)}</td>${q.cols.map((c,j)=>`<td><input type="radio" name="m${i}" aria-label="${esc(row.t)}: ${esc(c)}" data-mx="${i}|${j}" ${x[i]===j?'checked':''} ${sub?'disabled':''} class="${sub&&row.a===j?'key':''}"></td>`).join('')}</tr>`).join('')}</tbody></table></div>${sub?'<p class="hintline" style="margin:0">Circled = correct answer for each row.</p>':''}`;
+  }
+  if(q.type==='cloze'){
+    const x=r||{}; let b=-1;
+    body=`<div class="cloze">${q.parts.map(p=>{if(typeof p==='string') return esc(p); b++; const k=b; const cur=x[k]; const cls=sub?(+cur===p.a?'good':'bad'):'';
+      return `<select data-cz="${k}" class="${cls}" ${sub?'disabled':''} aria-label="Blank ${k+1}"><option value="">Select…</option>${p.opts.map((o,j)=>`<option value="${j}" ${String(cur)===String(j)?'selected':''}>${esc(o)}</option>`).join('')}</select>${sub&&+cur!==p.a?` <span style="color:var(--ok);font-weight:700">(${esc(p.opts[p.a])})</span>`:''}`;}).join('')}</div>`;
+  }
+  if(q.type==='highlight'){
+    const sel=r||[]; let c=-1;
+    body=`<div class="note2">${q.segs.map(s=>{if(typeof s==='string') return esc(s); c++; const k=c, on=sel.includes(k); let cls=''; if(sub) cls=on&&s.ok?'good':on&&!s.ok?'bad':!on&&s.ok?'miss':'';
+      return `<span class="hl ${cls}" role="button" tabindex="${sub?-1:0}" aria-pressed="${on}" data-hl="${k}">${esc(s.t)}</span>`;}).join('')}</div>
+    <p class="hintline" style="margin:0">${sub?'Green = correctly highlighted · red = should not be highlighted · dashed outline = missed.':'Click a phrase to highlight it. Click again to remove.'}</p>`;
+  }
+  if(q.type==='bowtie'){
+    const x=r||{a:[],m:[]}; const o=S.ord[id];
+    const col=(title,key,part,limit,multi)=>`<div class="col"><h4>${title} <span style="text-transform:none;letter-spacing:0">(choose ${limit})</span></h4>${o[key].map(i=>{
+      const on=multi?(x[part]||[]).includes(i):x[part]===i; let cls=''; if(sub){const k=multi?q[{a:'act',m:'mon'}[part]].a.includes(i):q.cond.a===i; cls=on&&k?'good':on&&!k?'bad':!on&&k?'miss':'';}
+      return `<button class="opt2 ${cls}" aria-pressed="${on}" data-bt="${part}|${i}" ${sub?'disabled':''}><span>${esc((part==='c'?q.cond:part==='a'?q.act:q.mon).opts[i])}</span></button>`;}).join('')}</div>`;
+    body=`<div class="bow">${col('Actions to take','a','a',2,true)}${col('Condition most likely','c','c',1,false)}${col('Parameters to monitor','m','m',2,true)}</div>`;
+  }
+  let res='';
+  if(sub){const [p,m]=score(q,r); const k=p===m?'full':p===0?'zero':'part';
+    res=`<div class="result ${k}"><span class="h">${k==='full'?'Correct':k==='zero'?'Incorrect':'Partly correct'} · ${p}/${m} ${m===1?'point':'points'}</span><p>${esc(q.why)}</p></div>`;}
+  const can=answered(q,r);
+  return `<div class="top"><div><h1 style="font-size:1.25rem">${esc(modeName(S.mode))}</h1></div><button class="back" data-home>All topics</button></div>
+  <div class="qmeta"><span>Question ${n} of ${N}</span>${S.mode==='mixed'||S.mode==='review'?`<span>${esc(topicName(q.topic))}</span>`:''}</div>
+  <div class="bar" aria-hidden="true"><i style="width:${Math.round(Object.keys(S.done).length/N*100)}%"></i></div>
+  <div class="qcard"><span class="kind">${KIND[q.type]}</span><p class="stem">${esc(q.stem)}</p>${body}${res}</div>
+  <div class="actions"><button class="btn ghost" data-prev ${S.idx===0?'disabled style="visibility:hidden"':''}>← Previous</button>
+   ${sub?`<button class="btn" data-next>${n===N?'See results':'Next question →'}</button>`:`<span class="row">${can?'':'<span class="hintline">'+(q.type==='bowtie'?'Choose 1 condition, 2 actions, and 2 parameters.':'Answer to submit.')+'</span>'}<button class="btn" data-submit ${can?'':'disabled style="opacity:.5"'}>Submit</button></span>`}</div>`;
+}
+
+function results(){
+  let P=0,M=0; const rows=S.queue.map((id,i)=>{const q=byId[id]; const [p,m]=S.done[id]?score(q,S.resp[id]):[0,score(q,null)[1]]; P+=p; M+=m; const k=!S.done[id]?'zero':p===m?'full':p===0?'zero':'part'; return {id,i,q,p,m,k,skip:!S.done[id]};});
+  const missed=rows.filter(x=>x.k!=='full').map(x=>x.id);
+  const byTopic=S.mode==='mixed'?TOPICS.map(t=>{const rs=rows.filter(x=>x.q.topic===t.id); const p=rs.reduce((a,x)=>a+x.p,0), m=rs.reduce((a,x)=>a+x.m,0); return `<tr><td class="k">${esc(t.name)}</td><td class="mono">${p}/${m}</td><td class="mono">${m?Math.round(p/m*100):0}%</td></tr>`;}).join(''):'';
+  return `<div class="top"><div><h1>${esc(modeName(S.mode))}: results</h1></div><button class="back" data-home>All topics</button></div>
+  <div class="card row" style="justify-content:space-between"><div><div class="eyebrow">Your score</div><span class="score">${M?Math.round(P/M*100):0}%</span> <span class="hintline">${P} of ${M} points</span></div>
+   <div class="row">${missed.length?`<button class="btn" data-review>Retry the ${missed.length} I missed</button>`:''}<button class="btn ghost" data-again>Start this set again</button></div></div>
+  ${byTopic?`<div class="card"><div class="eyebrow" style="margin-bottom:6px">By topic</div><table><tbody>${byTopic}</tbody></table></div>`:''}
+  <div class="card"><div class="eyebrow" style="margin-bottom:8px">Every question · click one to review it</div><div class="rlist">${rows.map(x=>`<button class="rrow" data-goto="${x.i}"><span>${x.i+1}. ${esc(x.q.stem.length>110?x.q.stem.slice(0,107)+'…':x.q.stem)}</span><span class="pill ${x.k}">${x.skip?'skipped':x.p+'/'+x.m}</span></button>`).join('')}</div></div>`;
+}
+
+function render(){
+  const v=S.screen==='home'?home():S.screen==='results'?results():qView();
+  $('#app').innerHTML=v+`<div class="row" style="justify-content:center"><button class="back" id="startOver">Start over</button></div>`;
+}
+
+/* events */
+document.addEventListener('click',e=>{
+  const t=e.target;
+  const st=t.closest('[data-start]'); if(st){start(st.dataset.start); return;}
+  if(t.closest('[data-resume]')){S.screen='q'; save(); render(); return;}
+  if(t.closest('[data-home]')){S.screen='home'; save(); render(); window.scrollTo({top:0}); return;}
+  const id=S.queue[S.idx], q=byId[id];
+  if(S.screen==='q'&&!S.done[id]){
+    const pk=t.closest('[data-pick]'); if(pk){const i=+pk.dataset.pick; if(q.type==='mc') S.resp[id]=i; else {const a=S.resp[id]||[]; const k=a.indexOf(i); k>=0?a.splice(k,1):a.push(i); S.resp[id]=a;} save(); keep(render); return;}
+    const mv=t.closest('[data-mv]'); if(mv){const [k,d]=mv.dataset.mv.split('|').map(Number); const o=(S.resp[id]||S.ord[id]).slice(); [o[k],o[k+d]]=[o[k+d],o[k]]; S.resp[id]=o; save(); keep(render); return;}
+    const hl=t.closest('[data-hl]'); if(hl){const i=+hl.dataset.hl; const a=S.resp[id]||[]; const k=a.indexOf(i); k>=0?a.splice(k,1):a.push(i); S.resp[id]=a; save(); keep(render); return;}
+    const bt=t.closest('[data-bt]'); if(bt){const [part,i]=bt.dataset.bt.split('|'); const n=+i; const x=S.resp[id]||{a:[],m:[]};
+      if(part==='c') x.c=n; else {const a=x[part]||[]; const k=a.indexOf(n); if(k>=0) a.splice(k,1); else {a.push(n); if(a.length>2) a.shift();} x[part]=a;}
+      S.resp[id]=x; save(); keep(render); return;}
+    const mx=t.closest('[data-mx]'); if(mx){const [i,j]=mx.dataset.mx.split('|').map(Number); const x=S.resp[id]||{}; x[i]=j; S.resp[id]=x; save(); keep(render); return;}
+  }
+  if(t.closest('[data-submit]')){if(!answered(q,S.resp[id])) return; if(q.type==='order'&&!S.resp[id]) S.resp[id]=S.ord[id].slice(); S.done[id]=true; save(); keep(render); return;}
+  if(t.closest('[data-next]')){if(S.idx<S.queue.length-1){S.idx++; S.screen='q';} else S.screen='results'; save(); render(); window.scrollTo({top:0}); return;}
+  if(t.closest('[data-prev]')){if(S.idx>0){S.idx--; save(); render(); window.scrollTo({top:0});} return;}
+  const g=t.closest('[data-goto]'); if(g){S.idx=+g.dataset.goto; S.screen='q'; save(); render(); window.scrollTo({top:0}); return;}
+  if(t.closest('[data-review]')){const missed=S.queue.filter(id=>{const q=byId[id]; if(!S.done[id]) return true; const [p,m]=score(q,S.resp[id]); return p<m;}); start('review',missed); return;}
+  if(t.closest('[data-again]')){const ids=S.mode==='review'?S.queue.slice():null; const m=S.mode; start(m==='review'?'review':m, m==='mixed'?null:ids); return;}
+  if(t.id==='startOver'){
+    $('#modalHost').innerHTML=`<div class="modal" role="dialog" aria-modal="true" aria-labelledby="rsT"><div class="card"><h2 id="rsT" style="font-size:1.3rem">Start over?</h2><p style="margin:0">This clears your current practice set and all answers saved in this browser.</p><div class="row" style="justify-content:flex-end"><button class="btn ghost" id="rsNo">Cancel</button><button class="btn warn" id="rsYes">Yes, clear everything</button></div></div></div>`; $('#rsNo').focus(); return;}
+  if(t.id==='rsNo'){$('#modalHost').innerHTML=''; return;}
+  if(t.id==='rsYes'){S=blank(); save(); $('#modalHost').innerHTML=''; render(); window.scrollTo({top:0}); return;}
+});
+document.addEventListener('input',e=>{
+  const id=S.queue[S.idx]; if(S.screen!=='q'||S.done[id]) return;
+  if(e.target.id==='calcIn'){S.resp[id]=e.target.value; save(); const b=$('[data-submit]'); const ok=answered(byId[id],S.resp[id]); if(b){b.disabled=!ok; b.style.opacity=ok?'':'.5';} return;}
+});
+document.addEventListener('change',e=>{
+  const id=S.queue[S.idx]; if(S.screen!=='q'||S.done[id]) return;
+  const cz=e.target.dataset?.cz; if(cz!=null){const x=S.resp[id]||{}; x[cz]=e.target.value; S.resp[id]=x; save(); keep(render);}
+});
+document.addEventListener('keydown',e=>{
+  const h=e.target.closest&&e.target.closest('[data-hl]'); if(h&&(e.key==='Enter'||e.key===' ')){e.preventDefault(); h.click();}
+  if(e.key==='Enter'&&e.target.id==='calcIn'){const b=$('[data-submit]'); if(b&&!b.disabled) b.click();}
+});
+function keep(fn){const y=window.scrollY; fn(); window.scrollTo(0,y);}
+render();
+</script>

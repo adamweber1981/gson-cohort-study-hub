@@ -7,6 +7,7 @@ const STUDY_HUB = [
         icon: "🧬",
         description: "Disease processes, mechanisms & clinical application",
         exams: [
+          {name:"Exam 5",updatedAt:"2026-12-05T07:00:00Z",versions:[{version:"Exam 5 — 140-question practice bank",file:"exam.html?bank=pathophysiology-exam-5-standard&v=exam5",description:"50 questions: the 40-question blueprint plus 10 mixed items. Custom practice and three five-question case studies."}]},
           // Exam 2: each entry below becomes one clickable practice-exam card.
           {
             name: "Exam 2", updatedAt: "2026-10-25T12:00:00Z",
