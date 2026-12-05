@@ -74,8 +74,15 @@ function showQuestion(){resetUI();selection=null;const q=engine.current();const 
  else if(q.type==="dosage"){const label=document.createElement("label");label.className="dosage-entry";const prompt=document.createElement("span");prompt.textContent=(q.instructions||"Enter a numeric answer")+" ("+(q.units||"units")+")";const input=document.createElement("input");input.setAttribute("aria-label","Calculated dose in "+(q.units||"units"));label.append(prompt);input.type="number";input.step="any";input.inputMode="decimal";input.disabled=submitted;if(submitted)input.value=prior.response;input.addEventListener("input",()=>{selection=input.value;submitButton.disabled=input.value.trim()===""});label.append(input);field.append(label)}
  root.append(field);root.append(reportLink(q,engine.index+1));let submitButton;
  if(!submitted){submitButton=button(q.type==="sata"?"Submit Answers":q.type==="matching"?"Submit Matches":"Submit Answer",()=>{engine.submit(selection);showQuestion()},q.type!=="ordering")}
- else if(activeCase){if(engine.index===engine.total-1)button("Score Case Study",showResults);else button("Next Question",()=>{engine.next();showQuestion()});}
- else{const feedback=document.createElement("section");feedback.className="feedback "+(prior.correct?"feedback-correct":"feedback-incorrect");feedback.setAttribute("role","status");const verdict=document.createElement("h2");verdict.textContent=prior.correct?"Correct":"Incorrect";feedback.append(verdict);const correct=document.createElement("p");correct.textContent="Correct answer: "+formatAnswer(q,q.correct);feedback.append(correct,Object.assign(document.createElement("p"),{textContent:q.rationale}),sourceLink(q));root.append(feedback);if(engine.index===engine.total-1)button("Score Exam",showResults);else button("Next Question",()=>{engine.next();showQuestion()})}
+ else if(activeCase&&activeCase.feedbackTiming!=="immediate"){if(engine.index===engine.total-1)button("Score Case Study",showResults);else button("Next Question",()=>{engine.next();showQuestion()});}
+ else{const feedback=document.createElement("section");feedback.className="feedback "+(prior.correct?"feedback-correct":"feedback-incorrect");feedback.setAttribute("role","status");const verdict=document.createElement("h2");verdict.textContent=prior.correct?"Correct":"Incorrect";feedback.append(verdict);const correct=document.createElement("p");correct.textContent="Correct answer: "+formatAnswer(q,q.correct);feedback.append(correct,Object.assign(document.createElement("p"),{textContent:q.rationale}),rationalePanel(q),sourceLink(q));root.append(feedback);if(engine.index===engine.total-1)button("Score Exam",showResults);else button("Next Question",()=>{engine.next();showQuestion()})}
+}
+function rationalePanel(q){
+ const panel=document.createElement("div");panel.className="option-rationales";
+ if(!q.optionRationales)return panel;
+ const items=q.type==="matching"?q.pairs.map(p=>({text:p.prompt,why:q.optionRationales[p.prompt]})):(q.options||[]).map(o=>({text:o.text,why:q.optionRationales[o.id]}));
+ for(const item of items)if(item.why){const p=document.createElement("p"),label=document.createElement("strong");label.textContent=item.text+" — ";p.append(label,document.createTextNode(item.why));panel.append(p)}
+ return panel;
 }
 function formatAnswer(q,key){if(q.type==="matching")return q.pairs.map(p=>p.prompt+" → "+(q.targets.find(t=>t.id===(key?.[p.id]||p.correct))?.text||(key?.[p.id]||p.correct))).join("; ");if(q.type==="dosage")return key+" "+(q.units||"");const ids=Array.isArray(key)?key:[key];return ids.map(id=>q.options?.find(o=>o.id===id)?.text||id).join("; ")}
 function showIntro(){
@@ -99,13 +106,13 @@ function showIntro(){
  }
  function selections(){const selected=new Map();for(const e of entries){if(!e.toggle.checked||!e.input.checked)continue;if(e.whole)selected.set(e.topic,null);else if(selected.get(e.topic)!==null){if(!selected.has(e.topic))selected.set(e.topic,[]);selected.get(e.topic).push(e.subtopic)}}return [...selected].map(([topic,subtopics])=>({topic,subtopics}))}
  function updateCount(){const n=ExamCore.customPool(engine.bank,selections()).length;count.max=n;count.value=n?Math.min(Number(count.value)||20,n):"";status.textContent=n?n+" questions available. Choose 1–"+n+".":"Select topics and subtopics with available questions.";start.disabled=mode.value==="custom"&&!n}
- if(["pathophysiology-exam-4-standard","pharmacology-exam-4-standard"].includes(bankId))for(let i=1;i<=3;i++)mode.append(new Option("Case Study "+i,"case-"+i));
+ if(["pathophysiology-exam-4-standard","pharmacology-exam-4-standard","pathophysiology-exam-5-standard"].includes(bankId))for(let i=1;i<=3;i++)mode.append(new Option("Case Study "+i,"case-"+i));
  mode.addEventListener("change",()=>{$("custom-settings").hidden=mode.value!=="custom";updateCount()});
  const start=button("Start Exam",async()=>{try{if(mode.value==="amy63"){location.href="exam.html?bank=fundamentals-exam-3-amy-review-63&v=amy63-20261111";return}if(/^case-[1-3]$/.test(mode.value)){
  const id=mode.value;
  start.disabled=true;
  try{
-  const response=await fetch("assets/question-banks/"+(bankId==="pharmacology-exam-4-standard"?"pharmacology":"pathophysiology")+"-exam-4-cases.json?v=pharm4-dev",{cache:"no-store"});
+  const response=await fetch((bankId==="pathophysiology-exam-5-standard"?"assets/question-banks/pathophysiology-exam-5-cases.json?v=exam5":"assets/question-banks/"+(bankId==="pharmacology-exam-4-standard"?"pharmacology":"pathophysiology")+"-exam-4-cases.json?v=pharm4-dev"),{cache:"no-store"});
   if(!response.ok)throw Error("Case studies unavailable");
   const cases=await response.json(),study=cases.find(item=>item.id===id);
   if(!study)throw Error("Case study unavailable");
@@ -115,7 +122,7 @@ function showIntro(){
  }else if(mode.value==="standard")engine.begin();else{const value=count.valueAsNumber;if(!count.checkValidity()||!Number.isInteger(value))throw Error("Choose a whole number within the available range.");engine.begin({selections:selections(),count:value})}showQuestion()}catch(err){alertBox.textContent=err.message}});updateCount();
 }
 function showResults(){const result=engine.score();resetUI();root.innerHTML="<h1>Exam results</h1><p class='score'>"+result.percent+"%</p><p>"+result.correct+" correct · "+result.incorrect+" incorrect · "+result.total+" questions</p>";button("Review Entire Exam",showReview)}
-function showReview(){const items=engine.review();resetUI();root.append(Object.assign(document.createElement("h1"),{textContent:"Read-only exam review"}));items.forEach(({question:q,answer:a},i)=>{const section=document.createElement("section");section.className="review-item";if(activeCase&&q.caseText)section.append(Object.assign(document.createElement("p"),{className:"case-panel",textContent:q.caseText}));section.append(Object.assign(document.createElement("h2"),{textContent:(i+1)+". "+q.stem}),Object.assign(document.createElement("p"),{textContent:"Your answer: "+formatAnswer(q,a.response)}),Object.assign(document.createElement("p"),{textContent:"Correct answer: "+formatAnswer(q,q.correct)}),Object.assign(document.createElement("p"),{textContent:a.correct?"Correct":"Incorrect"}),Object.assign(document.createElement("p"),{textContent:q.rationale}),sourceLink(q),reportLink(q,i+1));root.append(section)})}
+function showReview(){const items=engine.review();resetUI();root.append(Object.assign(document.createElement("h1"),{textContent:"Read-only exam review"}));items.forEach(({question:q,answer:a},i)=>{const section=document.createElement("section");section.className="review-item";if(activeCase&&q.caseText)section.append(Object.assign(document.createElement("p"),{className:"case-panel",textContent:q.caseText}));section.append(Object.assign(document.createElement("h2"),{textContent:(i+1)+". "+q.stem}),Object.assign(document.createElement("p"),{textContent:"Your answer: "+formatAnswer(q,a.response)}),Object.assign(document.createElement("p"),{textContent:"Correct answer: "+formatAnswer(q,q.correct)}),Object.assign(document.createElement("p"),{textContent:a.correct?"Correct":"Incorrect"}),Object.assign(document.createElement("p"),{textContent:q.rationale}),rationalePanel(q),sourceLink(q),reportLink(q,i+1));root.append(section)})}
 
 // A Google Form destination must be configured by the owner before submissions are enabled.
 // The student can still prepare and copy a report without losing the exam attempt.

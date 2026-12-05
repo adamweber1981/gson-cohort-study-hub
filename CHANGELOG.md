@@ -1,3 +1,9 @@
+# December 5, 2026 — Pathophysiology Exam 5
+
+- Added 140 questions across the 14 blueprint rows, including original-source visual exhibits, option rationales, and per-question PDF page links.
+- Added 50-question standard attempts preserving all 40 blueprint slots plus 10 mixed questions, as requested. Added multi-topic custom practice and three five-question unfolding cases.
+- Preserved originals and created layout-preserving source PDFs with PowerPoint notes appendices. See docs/pathophysiology-exam-5-validation.md for allocation, checks, and cross-source decisions.
+
 # November 16, 2026 — Pharmacology Exam 4 development preview
 
 - Added a 50-question standard practice blueprint across 40 prototype entries, customizable practice, and three five-question cases.

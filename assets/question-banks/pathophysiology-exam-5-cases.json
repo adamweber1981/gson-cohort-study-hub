@@ -1,0 +1,1072 @@
+[
+  {
+    "id": "case-1",
+    "title": "Case Study 1",
+    "questions": [
+      {
+        "id": "patho-e5-case-1-1",
+        "topic": "Skin and Ortho",
+        "subtopic": "Fractures",
+        "stem": "Increasing pain, tight swelling, and tingling develop in the injured leg. Which nursing actions are appropriate? Select all that apply.",
+        "source": {
+          "name": "Exam 5 Worksheet Answers.pdf",
+          "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+          "page": 4
+        },
+        "approved": true,
+        "type": "sata",
+        "correct": [
+          "o0",
+          "o1"
+        ],
+        "options": [
+          {
+            "id": "o3",
+            "text": "Assume a palpable pulse rules out an evolving problem"
+          },
+          {
+            "id": "o0",
+            "text": "Promptly reassess distal sensation and circulation"
+          },
+          {
+            "id": "o1",
+            "text": "Escalate the new neurovascular changes"
+          },
+          {
+            "id": "o2",
+            "text": "Wait for the next routine assessment because swelling is expected"
+          }
+        ],
+        "rationale": "These symptoms can indicate rising compartment pressure and ischemia.",
+        "optionRationales": {
+          "o0": "These symptoms can indicate rising compartment pressure and ischemia.",
+          "o1": "These symptoms can indicate rising compartment pressure and ischemia.",
+          "o2": "Delaying ignores progressive neurovascular changes.",
+          "o3": "An isolated pulse does not assess all tissue and nerve compromise."
+        },
+        "stage": 1,
+        "caseText": "A 29-year-old is admitted after an open tibial fracture. The limb has been stabilized, and the nurse is monitoring circulation and sensation."
+      },
+      {
+        "id": "patho-e5-case-1-2",
+        "topic": "Skin and Ortho",
+        "subtopic": "Fractures",
+        "stem": "The unit’s escalation sequence calls for recognizing the change, a focused assessment, immediate reporting, then reassessment during team-directed care. Put those milestones in order.",
+        "source": {
+          "name": "Exam 5 Worksheet Answers.pdf",
+          "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+          "page": 4
+        },
+        "approved": true,
+        "type": "ordering",
+        "correct": [
+          "o0",
+          "o1",
+          "o2",
+          "o3"
+        ],
+        "options": [
+          {
+            "id": "o2",
+            "text": "Report the findings promptly to the treating team"
+          },
+          {
+            "id": "o0",
+            "text": "Recognize worsening pain and swelling"
+          },
+          {
+            "id": "o3",
+            "text": "Reassess after team-directed interventions"
+          },
+          {
+            "id": "o1",
+            "text": "Perform the focused circulation and sensation assessment"
+          }
+        ],
+        "rationale": "The stated pathway establishes a sequence without ranking actions that may otherwise happen together.",
+        "optionRationales": {},
+        "stage": 2,
+        "caseText": "A 29-year-old is admitted after an open tibial fracture. The limb has been stabilized, and the nurse is monitoring circulation and sensation."
+      },
+      {
+        "id": "patho-e5-case-1-3",
+        "topic": "Skin and Ortho",
+        "subtopic": "Fractures",
+        "stem": "Why can edema after a fracture threaten perfusion within a muscle compartment?",
+        "source": {
+          "name": "Exam 5 Worksheet Answers.pdf",
+          "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+          "page": 4
+        },
+        "approved": true,
+        "type": "mcq",
+        "correct": "o0",
+        "options": [
+          {
+            "id": "o3",
+            "text": "Fracture pain permanently improves tissue oxygenation"
+          },
+          {
+            "id": "o0",
+            "text": "Pressure rises inside confined fascia and compromises circulation"
+          },
+          {
+            "id": "o1",
+            "text": "The fascia expands without any rise in pressure"
+          },
+          {
+            "id": "o2",
+            "text": "All swelling increases arterial flow enough to prevent ischemia"
+          }
+        ],
+        "rationale": "Confined swelling can compress vessels and nerves.",
+        "optionRationales": {
+          "o0": "Confined swelling can compress vessels and nerves.",
+          "o1": "The fascia limits expansion.",
+          "o2": "Increased swelling does not guarantee perfusion.",
+          "o3": "Pain does not protect oxygenation."
+        },
+        "stage": 3,
+        "caseText": "A 29-year-old is admitted after an open tibial fracture. The limb has been stabilized, and the nurse is monitoring circulation and sensation."
+      },
+      {
+        "id": "patho-e5-case-1-4",
+        "topic": "Skin and Ortho",
+        "subtopic": "Fractures",
+        "stem": "Which new symptom particularly adds concern for nerve involvement in the injured limb?",
+        "source": {
+          "name": "Exam 5 Worksheet Answers.pdf",
+          "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+          "page": 4
+        },
+        "approved": true,
+        "type": "mcq",
+        "correct": "o0",
+        "options": [
+          {
+            "id": "o3",
+            "text": "A normal sensation report without new symptoms"
+          },
+          {
+            "id": "o0",
+            "text": "Increasing altered sensation"
+          },
+          {
+            "id": "o1",
+            "text": "A stable longstanding birthmark"
+          },
+          {
+            "id": "o2",
+            "text": "An unchanged remote healed scar"
+          }
+        ],
+        "rationale": "Progressive paresthesia or sensory change can accompany nerve compromise.",
+        "optionRationales": {
+          "o0": "Progressive paresthesia or sensory change can accompany nerve compromise.",
+          "o1": "A birthmark does not indicate acute nerve injury.",
+          "o2": "A stable scar is not the new concern.",
+          "o3": "Normal unchanged sensation does not add the same concern."
+        },
+        "stage": 3,
+        "caseText": "A 29-year-old is admitted after an open tibial fracture. The limb has been stabilized, and the nurse is monitoring circulation and sensation."
+      },
+      {
+        "id": "patho-e5-case-1-5",
+        "topic": "Skin and Ortho",
+        "subtopic": "Fractures",
+        "stem": "Thirty hours later, the client becomes dyspneic and has a new petechial rash. Which complication needs urgent evaluation?",
+        "source": {
+          "name": "Exam 5 Worksheet Answers.pdf",
+          "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+          "page": 4
+        },
+        "approved": true,
+        "type": "mcq",
+        "correct": "o0",
+        "options": [
+          {
+            "id": "o3",
+            "text": "Progressive BPH"
+          },
+          {
+            "id": "o0",
+            "text": "Fat embolism after long-bone trauma"
+          },
+          {
+            "id": "o1",
+            "text": "Uncomplicated callus formation"
+          },
+          {
+            "id": "o2",
+            "text": "Localized eczema"
+          }
+        ],
+        "rationale": "The timing, long-bone injury, respiratory change, and petechiae support fat embolism concern.",
+        "optionRationales": {
+          "o0": "The timing, long-bone injury, respiratory change, and petechiae support fat embolism concern.",
+          "o1": "Callus formation does not explain systemic respiratory changes.",
+          "o2": "Eczema does not explain this postfracture pattern.",
+          "o3": "BPH does not explain dyspnea with petechiae."
+        },
+        "stage": 4,
+        "caseText": "A 29-year-old is admitted after an open tibial fracture. The limb has been stabilized, and the nurse is monitoring circulation and sensation."
+      },
+      {
+        "id": "patho-e5-case-1-6",
+        "topic": "Skin and Ortho",
+        "subtopic": "Fractures",
+        "stem": "The client has been immobile since the fracture. Which additional complication is linked to this risk?",
+        "source": {
+          "name": "Exam 5 Worksheet Answers.pdf",
+          "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+          "page": 4
+        },
+        "approved": true,
+        "type": "mcq",
+        "correct": "o0",
+        "options": [
+          {
+            "id": "o3",
+            "text": "A benign nevus becoming a strain"
+          },
+          {
+            "id": "o0",
+            "text": "DVT with possible pulmonary embolism"
+          },
+          {
+            "id": "o1",
+            "text": "Primary syphilis"
+          },
+          {
+            "id": "o2",
+            "text": "A new inherited atopic tendency"
+          }
+        ],
+        "rationale": "Immobility can promote venous thromboembolism.",
+        "optionRationales": {
+          "o0": "Immobility can promote venous thromboembolism.",
+          "o1": "Sexual infection is unrelated.",
+          "o2": "Atopy is inherited, not caused by immobilization.",
+          "o3": "A nevus does not become a tendon injury."
+        },
+        "stage": 4,
+        "caseText": "A 29-year-old is admitted after an open tibial fracture. The limb has been stabilized, and the nurse is monitoring circulation and sensation."
+      },
+      {
+        "id": "patho-e5-case-1-7",
+        "topic": "Skin and Ortho",
+        "subtopic": "Fractures",
+        "stem": "During recovery, which two findings in the history can delay healing? Select exactly two.",
+        "source": {
+          "name": "Exam 5 Worksheet Answers.pdf",
+          "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+          "page": 4
+        },
+        "approved": true,
+        "type": "select-n",
+        "selectCount": 2,
+        "correct": [
+          "o0",
+          "o1"
+        ],
+        "options": [
+          {
+            "id": "o0",
+            "text": "Poor nutritional intake"
+          },
+          {
+            "id": "o1",
+            "text": "Impaired circulation"
+          },
+          {
+            "id": "o2",
+            "text": "Adequate tissue oxygenation"
+          },
+          {
+            "id": "o3",
+            "text": "Stable alignment"
+          },
+          {
+            "id": "o4",
+            "text": "Adequate protein intake"
+          }
+        ],
+        "rationale": "Nutrition and perfusion support repair, and deficiencies delay it.",
+        "optionRationales": {
+          "o0": "Nutrition and perfusion support repair, and deficiencies delay it.",
+          "o1": "Nutrition and perfusion support repair, and deficiencies delay it.",
+          "o2": "Adequate oxygenation supports repair.",
+          "o3": "Stable alignment supports healing.",
+          "o4": "Adequate protein supports tissue repair."
+        },
+        "stage": 5,
+        "caseText": "A 29-year-old is admitted after an open tibial fracture. The limb has been stabilized, and the nurse is monitoring circulation and sensation."
+      },
+      {
+        "id": "patho-e5-case-1-8",
+        "topic": "Skin and Ortho",
+        "subtopic": "Fractures",
+        "stem": "Match each fracture description to its meaning.",
+        "source": {
+          "name": "Exam 5 Worksheet Answers.pdf",
+          "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+          "page": 3
+        },
+        "approved": true,
+        "type": "matching",
+        "targets": [
+          {
+            "id": "o2",
+            "text": "Bone is broken into multiple fragments"
+          },
+          {
+            "id": "o1",
+            "text": "Bone fragments are not aligned"
+          },
+          {
+            "id": "o0",
+            "text": "Skin at the fracture site is non-intact"
+          }
+        ],
+        "pairs": [
+          {
+            "id": "p0",
+            "prompt": "Open",
+            "correct": "o0"
+          },
+          {
+            "id": "p1",
+            "prompt": "Displaced",
+            "correct": "o1"
+          },
+          {
+            "id": "p2",
+            "prompt": "Comminuted",
+            "correct": "o2"
+          }
+        ],
+        "rationale": "These descriptions address skin integrity, alignment, and fragmentation.",
+        "optionRationales": {
+          "Open": "Open corresponds to skin at the fracture site is non-intact.",
+          "Displaced": "Displaced corresponds to bone fragments are not aligned.",
+          "Comminuted": "Comminuted corresponds to bone is broken into multiple fragments."
+        },
+        "stage": 5,
+        "caseText": "A 29-year-old is admitted after an open tibial fracture. The limb has been stabilized, and the nurse is monitoring circulation and sensation."
+      }
+    ],
+    "feedbackTiming": "immediate"
+  },
+  {
+    "id": "case-2",
+    "title": "Case Study 2",
+    "questions": [
+      {
+        "id": "patho-e5-case-2-1",
+        "topic": "Skin and Ortho",
+        "subtopic": "Burns",
+        "stem": "Which assessment should receive the highest priority on arrival?",
+        "source": {
+          "name": "Exam 5 Worksheet Answers.pdf",
+          "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+          "page": 3
+        },
+        "approved": true,
+        "type": "mcq",
+        "correct": "o0",
+        "options": [
+          {
+            "id": "o3",
+            "text": "Future return-to-work paperwork"
+          },
+          {
+            "id": "o0",
+            "text": "Breathing and possible inhalation injury"
+          },
+          {
+            "id": "o1",
+            "text": "The long-term appearance of scars"
+          },
+          {
+            "id": "o2",
+            "text": "The client’s preferred scar cream"
+          }
+        ],
+        "rationale": "Enclosed-fire exposure raises immediate concern for toxic inhalation and respiratory compromise.",
+        "optionRationales": {
+          "o0": "Enclosed-fire exposure raises immediate concern for toxic inhalation and respiratory compromise.",
+          "o1": "Scars are a later issue.",
+          "o2": "Product preference does not address the acute threat.",
+          "o3": "Paperwork follows stabilization."
+        },
+        "stage": 1,
+        "caseText": "A 42-year-old is brought to the emergency department after a fire in an enclosed workshop. The client has burns over the trunk and both arms."
+      },
+      {
+        "id": "patho-e5-case-2-2",
+        "topic": "Skin and Ortho",
+        "subtopic": "Burns",
+        "stem": "The facility sequence for this scenario is an immediate breathing assessment, activation of help for respiratory compromise, assistance with team-directed stabilization, then reassessment. Put the steps in order.",
+        "source": {
+          "name": "Exam 5 Worksheet Answers.pdf",
+          "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+          "page": 3
+        },
+        "approved": true,
+        "type": "ordering",
+        "correct": [
+          "o0",
+          "o1",
+          "o2",
+          "o3"
+        ],
+        "options": [
+          {
+            "id": "o2",
+            "text": "Assist with the team’s directed stabilization"
+          },
+          {
+            "id": "o0",
+            "text": "Assess breathing and recognize compromise"
+          },
+          {
+            "id": "o3",
+            "text": "Reassess respiratory status and perfusion"
+          },
+          {
+            "id": "o1",
+            "text": "Activate the emergency response"
+          }
+        ],
+        "rationale": "The sequence follows the explicitly supplied pathway.",
+        "optionRationales": {},
+        "stage": 2,
+        "caseText": "A 42-year-old is brought to the emergency department after a fire in an enclosed workshop. The client has burns over the trunk and both arms."
+      },
+      {
+        "id": "patho-e5-case-2-3",
+        "topic": "Skin and Ortho",
+        "subtopic": "Burns",
+        "stem": "The client develops falling blood pressure and increasing edema after the burn. Which mechanism best explains the combination?",
+        "source": {
+          "name": "Exam 5 Worksheet Answers.pdf",
+          "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+          "page": 3
+        },
+        "approved": true,
+        "type": "mcq",
+        "correct": "o0",
+        "options": [
+          {
+            "id": "o3",
+            "text": "Skin loss directly raises serum albumin"
+          },
+          {
+            "id": "o0",
+            "text": "Increased capillary permeability moves fluid into tissues"
+          },
+          {
+            "id": "o1",
+            "text": "Fluid is permanently confined within intact vessels"
+          },
+          {
+            "id": "o2",
+            "text": "Vasodilation guarantees adequate circulating volume"
+          }
+        ],
+        "rationale": "Fluid can leave circulation and collect in tissue while circulating volume falls.",
+        "optionRationales": {
+          "o0": "Fluid can leave circulation and collect in tissue while circulating volume falls.",
+          "o1": "Inflammation permits leakage.",
+          "o2": "Vasodilation does not guarantee perfusion.",
+          "o3": "Skin loss does not directly increase albumin."
+        },
+        "stage": 3,
+        "caseText": "A 42-year-old is brought to the emergency department after a fire in an enclosed workshop. The client has burns over the trunk and both arms."
+      },
+      {
+        "id": "patho-e5-case-2-4",
+        "topic": "Skin and Ortho",
+        "subtopic": "Burns",
+        "stem": "The forearm wound is moist, blistered, and painful, with part of the dermis involved. What depth is most consistent?",
+        "source": {
+          "name": "Burn Table.pdf",
+          "path": "Pathophysiology/Exam%205/Burn%20Table.pdf",
+          "page": 1
+        },
+        "approved": true,
+        "type": "mcq",
+        "correct": "o0",
+        "options": [
+          {
+            "id": "o3",
+            "text": "Epidermal-only erythema"
+          },
+          {
+            "id": "o0",
+            "text": "Second-degree partial thickness"
+          },
+          {
+            "id": "o1",
+            "text": "First-degree superficial"
+          },
+          {
+            "id": "o2",
+            "text": "Fourth-degree deep structural injury"
+          }
+        ],
+        "rationale": "Partial dermal damage with blisters fits second degree.",
+        "optionRationales": {
+          "o0": "Partial dermal damage with blisters fits second degree.",
+          "o1": "Superficial injury does not extend into dermis.",
+          "o2": "No muscle or bone involvement is described.",
+          "o3": "Epidermal-only injury is more superficial."
+        },
+        "stage": 3,
+        "caseText": "A 42-year-old is brought to the emergency department after a fire in an enclosed workshop. The client has burns over the trunk and both arms."
+      },
+      {
+        "id": "patho-e5-case-2-5",
+        "topic": "Skin and Ortho",
+        "subtopic": "Burns",
+        "stem": "Which two complications should the nurse continue monitoring during acute care? Select exactly two.",
+        "source": {
+          "name": "Exam 5 Worksheet Answers.pdf",
+          "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+          "page": 3
+        },
+        "approved": true,
+        "type": "select-n",
+        "selectCount": 2,
+        "correct": [
+          "o0",
+          "o1"
+        ],
+        "options": [
+          {
+            "id": "o0",
+            "text": "Hypovolemic shock"
+          },
+          {
+            "id": "o1",
+            "text": "Infection"
+          },
+          {
+            "id": "o2",
+            "text": "BPH"
+          },
+          {
+            "id": "o3",
+            "text": "Primary syphilis"
+          },
+          {
+            "id": "o4",
+            "text": "An inherited atopic tendency"
+          }
+        ],
+        "rationale": "Fluid loss and skin barrier disruption increase these risks.",
+        "optionRationales": {
+          "o0": "Fluid loss and skin barrier disruption increase these risks.",
+          "o1": "Fluid loss and skin barrier disruption increase these risks.",
+          "o2": "BPH is unrelated.",
+          "o3": "Syphilis is unrelated.",
+          "o4": "Inherited allergy is not produced by the burn."
+        },
+        "stage": 4,
+        "caseText": "A 42-year-old is brought to the emergency department after a fire in an enclosed workshop. The client has burns over the trunk and both arms."
+      },
+      {
+        "id": "patho-e5-case-2-6",
+        "topic": "Skin and Ortho",
+        "subtopic": "Burns",
+        "stem": "Why can nutritional requirements increase during recovery?",
+        "source": {
+          "name": "Exam 5 Worksheet Answers.pdf",
+          "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+          "page": 3
+        },
+        "approved": true,
+        "type": "mcq",
+        "correct": "o0",
+        "options": [
+          {
+            "id": "o3",
+            "text": "The absence of pain prevents tissue repair"
+          },
+          {
+            "id": "o0",
+            "text": "Stress-related hypermetabolism and heat loss raise energy needs"
+          },
+          {
+            "id": "o1",
+            "text": "The injury eliminates metabolic demands"
+          },
+          {
+            "id": "o2",
+            "text": "Loss of skin improves insulation"
+          }
+        ],
+        "rationale": "Major burns increase metabolic demand and heat loss.",
+        "optionRationales": {
+          "o0": "Major burns increase metabolic demand and heat loss.",
+          "o1": "Metabolism is not eliminated.",
+          "o2": "Skin loss reduces protection from heat loss.",
+          "o3": "Pain intensity does not determine whether tissue repair occurs."
+        },
+        "stage": 4,
+        "caseText": "A 42-year-old is brought to the emergency department after a fire in an enclosed workshop. The client has burns over the trunk and both arms."
+      },
+      {
+        "id": "patho-e5-case-2-7",
+        "topic": "Skin and Ortho",
+        "subtopic": "Burns",
+        "stem": "For an adult estimate, each entire arm equals 9% and the anterior trunk equals 18%. What burn area is represented by both arms and the anterior trunk?",
+        "source": {
+          "name": "Exam 5 Worksheet Answers.pdf",
+          "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+          "page": 3
+        },
+        "approved": true,
+        "type": "mcq",
+        "correct": "o0",
+        "options": [
+          {
+            "id": "o3",
+            "text": "45%"
+          },
+          {
+            "id": "o0",
+            "text": "36%"
+          },
+          {
+            "id": "o1",
+            "text": "27%"
+          },
+          {
+            "id": "o2",
+            "text": "18%"
+          }
+        ],
+        "rationale": "9 plus 9 plus 18 equals 36%.",
+        "optionRationales": {
+          "o0": "9 plus 9 plus 18 equals 36%.",
+          "o1": "27 counts one arm and trunk.",
+          "o2": "18 omits either the arms or trunk.",
+          "o3": "45 adds an extra region."
+        },
+        "stage": 5,
+        "caseText": "A 42-year-old is brought to the emergency department after a fire in an enclosed workshop. The client has burns over the trunk and both arms."
+      },
+      {
+        "id": "patho-e5-case-2-8",
+        "topic": "Skin and Ortho",
+        "subtopic": "Burns",
+        "stem": "Match each burn depth to the tissue involvement.",
+        "source": {
+          "name": "Burn Table.pdf",
+          "path": "Pathophysiology/Exam%205/Burn%20Table.pdf",
+          "page": 1
+        },
+        "approved": true,
+        "type": "matching",
+        "targets": [
+          {
+            "id": "o3",
+            "text": "Muscle or bone involved"
+          },
+          {
+            "id": "o2",
+            "text": "All of the dermis"
+          },
+          {
+            "id": "o1",
+            "text": "Part of the dermis"
+          },
+          {
+            "id": "o0",
+            "text": "Epidermis only"
+          }
+        ],
+        "pairs": [
+          {
+            "id": "p0",
+            "prompt": "First degree",
+            "correct": "o0"
+          },
+          {
+            "id": "p1",
+            "prompt": "Second degree",
+            "correct": "o1"
+          },
+          {
+            "id": "p2",
+            "prompt": "Third degree",
+            "correct": "o2"
+          },
+          {
+            "id": "p3",
+            "prompt": "Fourth degree",
+            "correct": "o3"
+          }
+        ],
+        "rationale": "Depth is based on the deepest structures injured.",
+        "optionRationales": {
+          "First degree": "First degree corresponds to epidermis only.",
+          "Second degree": "Second degree corresponds to part of the dermis.",
+          "Third degree": "Third degree corresponds to all of the dermis.",
+          "Fourth degree": "Fourth degree corresponds to muscle or bone involved."
+        },
+        "stage": 5,
+        "caseText": "A 42-year-old is brought to the emergency department after a fire in an enclosed workshop. The client has burns over the trunk and both arms."
+      }
+    ],
+    "feedbackTiming": "immediate"
+  },
+  {
+    "id": "case-3",
+    "title": "Case Study 3",
+    "questions": [
+      {
+        "id": "patho-e5-case-3-1",
+        "topic": "Rheumatic and Reproductive/STI",
+        "subtopic": "Female Reproductive Disorders",
+        "stem": "Which additional findings support evaluating this client for PID? Select all that apply.",
+        "source": {
+          "name": "Exam 5 Worksheet Answers.pdf",
+          "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+          "page": 8
+        },
+        "approved": true,
+        "type": "sata",
+        "correct": [
+          "o0",
+          "o1"
+        ],
+        "options": [
+          {
+            "id": "o3",
+            "text": "An isolated shortened rotated leg"
+          },
+          {
+            "id": "o0",
+            "text": "Fever or chills"
+          },
+          {
+            "id": "o1",
+            "text": "Mucopurulent discharge"
+          },
+          {
+            "id": "o2",
+            "text": "A painless changing mole"
+          }
+        ],
+        "rationale": "Fever and discharge fit the worksheet’s PID pattern.",
+        "optionRationales": {
+          "o0": "Fever and discharge fit the worksheet’s PID pattern.",
+          "o1": "Fever and discharge fit the worksheet’s PID pattern.",
+          "o2": "A pigmented lesion is a different concern.",
+          "o3": "The limb finding suggests fracture."
+        },
+        "stage": 1,
+        "caseText": "A 23-year-old reports lower abdominal pain, painful intercourse, and new vaginal discharge. There is a previous history of an STI."
+      },
+      {
+        "id": "patho-e5-case-3-2",
+        "topic": "Rheumatic and Reproductive/STI",
+        "subtopic": "Female Reproductive Disorders",
+        "stem": "The clinic’s assessment pathway is to obtain the symptom and sexual history, complete the focused assessment, report findings, then implement and evaluate the prescribed plan. Put these milestones in order.",
+        "source": {
+          "name": "Exam 5 Worksheet Answers.pdf",
+          "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+          "page": 8
+        },
+        "approved": true,
+        "type": "ordering",
+        "correct": [
+          "o0",
+          "o1",
+          "o2",
+          "o3"
+        ],
+        "options": [
+          {
+            "id": "o2",
+            "text": "Report the pattern to the treating clinician"
+          },
+          {
+            "id": "o0",
+            "text": "Obtain the relevant symptom and exposure history"
+          },
+          {
+            "id": "o3",
+            "text": "Implement the prescribed plan and reassess symptoms"
+          },
+          {
+            "id": "o1",
+            "text": "Complete the focused assessment including vital signs"
+          }
+        ],
+        "rationale": "The stated pathway establishes the order for this encounter.",
+        "optionRationales": {},
+        "stage": 2,
+        "caseText": "A 23-year-old reports lower abdominal pain, painful intercourse, and new vaginal discharge. There is a previous history of an STI."
+      },
+      {
+        "id": "patho-e5-case-3-3",
+        "topic": "Rheumatic and Reproductive/STI",
+        "subtopic": "Female Reproductive Disorders",
+        "stem": "Which structures can be involved in PID?",
+        "source": {
+          "name": "3140_10_Disorders of the Female Reproductive System.pdf",
+          "path": "Pathophysiology/Exam%205/3140_10_Disorders%20of%20the%20Female%20Reproductive%20System.pdf",
+          "page": 4
+        },
+        "approved": true,
+        "type": "mcq",
+        "correct": "o0",
+        "options": [
+          {
+            "id": "o3",
+            "text": "Articular cartilage and ligaments"
+          },
+          {
+            "id": "o0",
+            "text": "Uterus, fallopian tubes, and ovaries"
+          },
+          {
+            "id": "o1",
+            "text": "Prostate and bladder outlet"
+          },
+          {
+            "id": "o2",
+            "text": "Only the epidermis"
+          }
+        ],
+        "rationale": "PID affects the upper reproductive tract.",
+        "optionRationales": {
+          "o0": "PID affects the upper reproductive tract.",
+          "o1": "A prostate is not part of this anatomy.",
+          "o2": "PID is deeper than skin.",
+          "o3": "Joint structures are not the reproductive tract."
+        },
+        "stage": 3,
+        "caseText": "A 23-year-old reports lower abdominal pain, painful intercourse, and new vaginal discharge. There is a previous history of an STI."
+      },
+      {
+        "id": "patho-e5-case-3-4",
+        "topic": "Rheumatic and Reproductive/STI",
+        "subtopic": "Female Reproductive Disorders",
+        "stem": "Which historical detail strengthens concern for PID?",
+        "source": {
+          "name": "Exam 5 Worksheet Answers.pdf",
+          "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+          "page": 8
+        },
+        "approved": true,
+        "type": "mcq",
+        "correct": "o0",
+        "options": [
+          {
+            "id": "o3",
+            "text": "A remote treated sunburn"
+          },
+          {
+            "id": "o0",
+            "text": "Previous STI"
+          },
+          {
+            "id": "o1",
+            "text": "A resolved ankle sprain"
+          },
+          {
+            "id": "o2",
+            "text": "A stable childhood nevus"
+          }
+        ],
+        "rationale": "Previous STI is a listed PID risk.",
+        "optionRationales": {
+          "o0": "Previous STI is a listed PID risk.",
+          "o1": "A sprain is unrelated.",
+          "o2": "A nevus is unrelated.",
+          "o3": "A sunburn does not explain ascending reproductive infection risk."
+        },
+        "stage": 3,
+        "caseText": "A 23-year-old reports lower abdominal pain, painful intercourse, and new vaginal discharge. There is a previous history of an STI."
+      },
+      {
+        "id": "patho-e5-case-3-5",
+        "topic": "Rheumatic and Reproductive/STI",
+        "subtopic": "Female Reproductive Disorders",
+        "stem": "The client asks why follow-up matters when the pain begins to improve. Which complication explains the need?",
+        "source": {
+          "name": "3140_10_Disorders of the Female Reproductive System.pdf",
+          "path": "Pathophysiology/Exam%205/3140_10_Disorders%20of%20the%20Female%20Reproductive%20System.pdf",
+          "page": 5
+        },
+        "approved": true,
+        "type": "mcq",
+        "correct": "o0",
+        "options": [
+          {
+            "id": "o3",
+            "text": "Latent VZV reactivation as the defining outcome"
+          },
+          {
+            "id": "o0",
+            "text": "Infertility from reproductive tract damage"
+          },
+          {
+            "id": "o1",
+            "text": "Immediate osteoporosis"
+          },
+          {
+            "id": "o2",
+            "text": "Primary BPH"
+          }
+        ],
+        "rationale": "The supplied slides identify infertility as a possible PID complication.",
+        "optionRationales": {
+          "o0": "The supplied slides identify infertility as a possible PID complication.",
+          "o1": "Bone loss is unrelated.",
+          "o2": "BPH is a prostate process.",
+          "o3": "VZV is a separate infection."
+        },
+        "stage": 4,
+        "caseText": "A 23-year-old reports lower abdominal pain, painful intercourse, and new vaginal discharge. There is a previous history of an STI."
+      },
+      {
+        "id": "patho-e5-case-3-6",
+        "topic": "Rheumatic and Reproductive/STI",
+        "subtopic": "Female Reproductive Disorders",
+        "stem": "Testing identifies a bacterial STI associated with the history. Which listed infection is bacterial?",
+        "source": {
+          "name": "Exam 5 Worksheet Answers.pdf",
+          "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+          "page": 6
+        },
+        "approved": true,
+        "type": "mcq",
+        "correct": "o0",
+        "options": [
+          {
+            "id": "o3",
+            "text": "Trichomoniasis"
+          },
+          {
+            "id": "o0",
+            "text": "Chlamydia"
+          },
+          {
+            "id": "o1",
+            "text": "HSV"
+          },
+          {
+            "id": "o2",
+            "text": "HPV"
+          }
+        ],
+        "rationale": "The worksheet classifies chlamydia as bacterial.",
+        "optionRationales": {
+          "o0": "The worksheet classifies chlamydia as bacterial.",
+          "o1": "HSV is viral.",
+          "o2": "HPV is viral.",
+          "o3": "Trichomoniasis is protozoal."
+        },
+        "stage": 4,
+        "caseText": "A 23-year-old reports lower abdominal pain, painful intercourse, and new vaginal discharge. There is a previous history of an STI."
+      },
+      {
+        "id": "patho-e5-case-3-7",
+        "topic": "Rheumatic and Reproductive/STI",
+        "subtopic": "Female Reproductive Disorders",
+        "stem": "Which statement shows understanding of partner follow-up after an STI diagnosis?",
+        "source": {
+          "name": "STI Chart.pdf",
+          "path": "Pathophysiology/Exam%205/STI%20Chart.pdf",
+          "page": 1
+        },
+        "approved": true,
+        "type": "mcq",
+        "correct": "o0",
+        "options": [
+          {
+            "id": "o3",
+            "text": "A partner is protected because my pain is improving"
+          },
+          {
+            "id": "o0",
+            "text": "A partner can be infected without symptoms and should follow testing and treatment advice"
+          },
+          {
+            "id": "o1",
+            "text": "An asymptomatic partner cannot have an infection"
+          },
+          {
+            "id": "o2",
+            "text": "Testing is needed only after visible ulcers appear"
+          }
+        ],
+        "rationale": "The STI chart notes incubation and asymptomatic infection and recommends partner follow-up.",
+        "optionRationales": {
+          "o0": "The STI chart notes incubation and asymptomatic infection and recommends partner follow-up.",
+          "o1": "Symptoms are not required.",
+          "o2": "Several STIs have no ulcers.",
+          "o3": "One person’s improvement does not establish another’s status."
+        },
+        "stage": 5,
+        "caseText": "A 23-year-old reports lower abdominal pain, painful intercourse, and new vaginal discharge. There is a previous history of an STI."
+      },
+      {
+        "id": "patho-e5-case-3-8",
+        "topic": "Rheumatic and Reproductive/STI",
+        "subtopic": "Female Reproductive Disorders",
+        "stem": "Which two symptom trends would support improvement in the acute PID findings? Select exactly two.",
+        "source": {
+          "name": "Exam 5 Worksheet Answers.pdf",
+          "path": "Pathophysiology/Exam%205/Exam%205%20Worksheet%20Answers.pdf",
+          "page": 8
+        },
+        "approved": true,
+        "type": "select-n",
+        "selectCount": 2,
+        "correct": [
+          "o0",
+          "o1"
+        ],
+        "options": [
+          {
+            "id": "o0",
+            "text": "Less lower abdominal pain"
+          },
+          {
+            "id": "o1",
+            "text": "Resolution of fever"
+          },
+          {
+            "id": "o2",
+            "text": "Increasing mucopurulent discharge"
+          },
+          {
+            "id": "o3",
+            "text": "Worsening pain with movement"
+          },
+          {
+            "id": "o4",
+            "text": "New chills"
+          }
+        ],
+        "rationale": "Reduced pain and fever indicate improvement in the acute inflammatory findings.",
+        "optionRationales": {
+          "o0": "Reduced pain and fever indicate improvement in the acute inflammatory findings.",
+          "o1": "Reduced pain and fever indicate improvement in the acute inflammatory findings.",
+          "o2": "More discharge can indicate ongoing infection.",
+          "o3": "Worsening pain is deterioration.",
+          "o4": "New chills warrant reassessment."
+        },
+        "stage": 5,
+        "caseText": "A 23-year-old reports lower abdominal pain, painful intercourse, and new vaginal discharge. There is a previous history of an STI."
+      }
+    ],
+    "feedbackTiming": "immediate"
+  }
+]
