@@ -29,7 +29,7 @@ async function renderOriginalSourceImage(question,container){
   const canvas=document.createElement("canvas");
   canvas.width=Math.round((bounds[2]-bounds[0])*scale);
   canvas.height=Math.round((bounds[3]-bounds[1])*scale);
-  canvas.style.display="block";canvas.style.maxWidth="100%";canvas.style.height="auto";canvas.style.margin="0 auto";
+  canvas.style.display="block";canvas.style.maxWidth="100%";canvas.style.height="auto";canvas.style.margin="0 auto";if(spec.minWidth){container.style.overflowX="auto";container.tabIndex=0;canvas.style.minWidth=spec.minWidth+"px";canvas.style.maxWidth="none";canvas.style.width=spec.minWidth+"px";const hint=document.createElement("p");hint.className="muted";hint.textContent="Scroll horizontally if needed to read the original table.";container.append(hint)}
   const ctx=canvas.getContext("2d");
   await page.render({canvasContext:ctx,viewport,transform:[1,0,0,1,-bounds[0]*scale,-bounds[1]*scale]}).promise;
   if(!container.isConnected)return;
@@ -42,7 +42,7 @@ async function renderOriginalSourceImage(question,container){
 }
 let activeCase=null;
 function showQuestion(){resetUI();selection=null;const q=engine.current();const submitted=engine.phase==="submitted";const prior=engine.answer;meta.textContent=engine.bank.course+" · "+engine.bank.examNumber+" · "+(activeCase?.title||engine.bank.practiceName);root.append(Object.assign(document.createElement("p"),{className:"muted",textContent:"Question "+(engine.index+1)+" of "+engine.total}));if(q.exhibit)root.append(Object.assign(document.createElement("aside"),{className:"case-panel",textContent:q.exhibit.title+": "+q.exhibit.text}));if(q.caseText)root.append(Object.assign(document.createElement("aside"),{className:"case-panel",textContent:q.caseText}));root.append(Object.assign(document.createElement("h1"),{textContent:q.stem}));if(q.diagram&&window.HealthAssessmentDiagrams?.[q.diagram]){const figure=document.createElement("figure");figure.className="assessment-diagram";figure.innerHTML=window.HealthAssessmentDiagrams[q.diagram];figure.setAttribute("aria-label","Assessment illustration");root.append(figure)}
- if(q.sourceImage){const figure=document.createElement("figure");figure.className="original-source-image";figure.style.margin="1rem 0";figure.setAttribute("aria-label","Original image from "+q.source.name);root.append(figure);renderOriginalSourceImage(q,figure)}
+ if(q.sourceImage){const figure=document.createElement("figure");figure.className="original-source-image";figure.style.margin="1rem 0";figure.setAttribute("aria-label",q.sourceImage.alt||"Original image from "+q.source.name);root.append(figure);renderOriginalSourceImage(q,figure)}
  const field=document.createElement("fieldset");const legend=document.createElement("legend");legend.textContent=q.type==="ordering"?"Arrange in order":q.type==="select-n"?"Select exactly "+q.selectCount:q.type==="sata"?"Select all that apply":q.type==="matching"?"Match every item":q.type==="dosage"?"Enter the calculated dose":"Choose one answer";field.append(legend);
  if(["mcq","visual","sata","select-n","truefalse"].includes(q.type)){const choices=q.options;const multi=["sata","select-n"].includes(q.type);const status=document.createElement("p");if(q.type==="select-n"&&!submitted){status.setAttribute("role","status");status.textContent="0 of "+q.selectCount+" selected";field.append(status)}for(const option of choices){const label=document.createElement("label");label.className="answer-option";label.style.setProperty("--answer-index",String(choices.indexOf(option)%4));label.classList.add("answer-color-"+(choices.indexOf(option)%4));const input=document.createElement("input");input.type=multi?"checkbox":"radio";input.name="answer";input.value=option.id;input.disabled=submitted;input.checked=submitted?(multi?prior.response.includes(option.id):prior.response===option.id):false;input.addEventListener("change",()=>{selection=multi?[...field.querySelectorAll("input:checked")].map(x=>x.value):input.value;submitButton.disabled=Array.isArray(selection)?!selection.length:!selection;if(q.type==="select-n"){submitButton.disabled=selection.length!==q.selectCount;status.textContent=selection.length+" of "+q.selectCount+" selected";for(const choice of field.querySelectorAll("input"))choice.disabled=!choice.checked&&selection.length>=q.selectCount}});label.append(input,document.createTextNode(" "+option.text));field.append(label)}}
  else if(q.type==="ordering"){
@@ -90,6 +90,7 @@ function showIntro(){
  resetUI();meta.textContent=engine.bank.course+" · "+engine.bank.examNumber+" · "+engine.bank.practiceName;
  root.innerHTML="<h1>Ready to practice?</h1><p>Answer each question and select Submit to see feedback. You can only move forward until the exam is scored.</p>";
  if(!engine.bank.blueprint){root.append(Object.assign(document.createElement("p"),{textContent:(engine.bank.previewCount||engine.bank.questions.length)+" questions per attempt."}));button("Start Exam",()=>{engine.begin();showQuestion()});return}
+ if(engine.bank.notice)root.append(Object.assign(document.createElement("p"),{className:"muted",textContent:engine.bank.notice}));
  const bp=engine.bank.blueprint;
  const setup=document.createElement("div");setup.className="practice-setup";
  setup.innerHTML='<label for="practice-mode">Practice mode</label><select id="practice-mode"><option value="standard">'+escapeHTML(bp.standardLabel||('Full blueprint exam ('+bp.total+' questions)'))+'</option><option value="custom">Custom practice</option>'+(bankId==="fundamentals-exam-3-standard"?'<option value="amy63">Fundies Review — 63-question exam</option>':"")+'</select><div id="custom-settings" hidden><p>Choose one or more topics, then select the subtopics you want.</p><div id="practice-groups"></div><label for="practice-count">Number of questions</label><input id="practice-count" type="number" min="1" step="1" inputmode="numeric"><p id="practice-availability" role="status"></p><p class="muted">Custom practice draws randomly from the selected questions. It does not enforce the full exam’s topic or question-type quotas.</p></div>';root.append(setup);
@@ -99,20 +100,28 @@ function showIntro(){
   const section=document.createElement("fieldset");section.className="practice-group";
   const label=document.createElement("label");label.className="practice-group-label";const toggle=document.createElement("input");toggle.type="checkbox";label.append(toggle,document.createTextNode(" "+groupName));section.append(label);
   const children=document.createElement("div");children.className="practice-subtopics";children.hidden=true;section.append(children);
-  for(const topic of topics){const subs=Object.keys(bp.selectionSubtopics?.[topic]||bp.subtopics?.[topic]||{});const choices=subs.length?subs:[null];if(subs.length&&engine.bank.questions.some(q=>q.approved===true&&q.topic===topic&&q.subtopic==null))choices.push(null);
-   for(const subtopic of choices){const choice=document.createElement("label");choice.className="practice-choice";const input=document.createElement("input");input.type="checkbox";input.checked=true;const name=subtopic===null?(subs.length?"Other questions in "+topic:topic):subtopic;choice.append(input,document.createTextNode(" "+name));children.append(choice);entries.push({toggle,input,topic,subtopic,whole:subs.length===0});input.addEventListener("change",updateCount)}
+  for(const topic of topics){
+   let topicToggle=null,topicContainer=children;
+   if(bankId==="pharmacology-exam-5-standard"){
+    topicContainer=document.createElement("fieldset");const title=document.createElement("legend"),label=document.createElement("label");
+    topicToggle=document.createElement("input");topicToggle.type="checkbox";topicToggle.checked=true;
+    label.append(topicToggle,document.createTextNode(" "+topic));title.append(label);topicContainer.append(title);children.append(topicContainer);
+    topicToggle.addEventListener("change",()=>{for(const input of topicContainer.querySelectorAll(".practice-choice input"))input.checked=topicToggle.checked;updateCount()});
+   }
+   const subs=Object.keys(bp.selectionSubtopics?.[topic]||bp.subtopics?.[topic]||{});const choices=subs.length?subs:[null];if(subs.length&&engine.bank.questions.some(q=>q.approved===true&&q.topic===topic&&q.subtopic==null))choices.push(null);
+   for(const subtopic of choices){const choice=document.createElement("label");choice.className="practice-choice";const input=document.createElement("input");input.type="checkbox";input.checked=true;const name=subtopic===null?(subs.length?"Other questions in "+topic:topic):subtopic;choice.append(input,document.createTextNode(" "+name));topicContainer.append(choice);entries.push({toggle,input,topic,subtopic,whole:subs.length===0});input.addEventListener("change",()=>{if(topicToggle){const inputs=[...topicContainer.querySelectorAll(".practice-choice input")];topicToggle.checked=inputs.every(x=>x.checked);topicToggle.indeterminate=inputs.some(x=>x.checked)&&!topicToggle.checked}updateCount()})}
   }
   toggle.addEventListener("change",()=>{children.hidden=!toggle.checked;updateCount()});groups.append(section)
  }
  function selections(){const selected=new Map();for(const e of entries){if(!e.toggle.checked||!e.input.checked)continue;if(e.whole)selected.set(e.topic,null);else if(selected.get(e.topic)!==null){if(!selected.has(e.topic))selected.set(e.topic,[]);selected.get(e.topic).push(e.subtopic)}}return [...selected].map(([topic,subtopics])=>({topic,subtopics}))}
  function updateCount(){const n=ExamCore.customPool(engine.bank,selections()).length;count.max=n;count.value=n?Math.min(Number(count.value)||20,n):"";status.textContent=n?n+" questions available. Choose 1–"+n+".":"Select topics and subtopics with available questions.";start.disabled=mode.value==="custom"&&!n}
- if(["pathophysiology-exam-4-standard","pharmacology-exam-4-standard","pathophysiology-exam-5-standard"].includes(bankId))for(let i=1;i<=3;i++)mode.append(new Option("Case Study "+i,"case-"+i));
+ if(["pathophysiology-exam-4-standard","pharmacology-exam-4-standard","pathophysiology-exam-5-standard","pharmacology-exam-5-standard"].includes(bankId))for(let i=1;i<=3;i++)mode.append(new Option("Case Study "+i,"case-"+i));
  mode.addEventListener("change",()=>{$("custom-settings").hidden=mode.value!=="custom";updateCount()});
  const start=button("Start Exam",async()=>{try{if(mode.value==="amy63"){location.href="exam.html?bank=fundamentals-exam-3-amy-review-63&v=amy63-20261111";return}if(/^case-[1-3]$/.test(mode.value)){
  const id=mode.value;
  start.disabled=true;
  try{
-  const response=await fetch((bankId==="pathophysiology-exam-5-standard"?"assets/question-banks/pathophysiology-exam-5-cases.json?v=exam5":"assets/question-banks/"+(bankId==="pharmacology-exam-4-standard"?"pharmacology":"pathophysiology")+"-exam-4-cases.json?v=pharm4-dev"),{cache:"no-store"});
+  const response=await fetch((bankId==="pharmacology-exam-5-standard"?"assets/question-banks/pharmacology-exam-5-cases.json?v=pharm5-20261211":bankId==="pathophysiology-exam-5-standard"?"assets/question-banks/pathophysiology-exam-5-cases.json?v=exam5":"assets/question-banks/"+(bankId==="pharmacology-exam-4-standard"?"pharmacology":"pathophysiology")+"-exam-4-cases.json?v=pharm4-dev"),{cache:"no-store"});
   if(!response.ok)throw Error("Case studies unavailable");
   const cases=await response.json(),study=cases.find(item=>item.id===id);
   if(!study)throw Error("Case study unavailable");
@@ -122,7 +131,7 @@ function showIntro(){
  }else if(mode.value==="standard")engine.begin();else{const value=count.valueAsNumber;if(!count.checkValidity()||!Number.isInteger(value))throw Error("Choose a whole number within the available range.");engine.begin({selections:selections(),count:value})}showQuestion()}catch(err){alertBox.textContent=err.message}});updateCount();
 }
 function showResults(){const result=engine.score();resetUI();root.innerHTML="<h1>Exam results</h1><p class='score'>"+result.percent+"%</p><p>"+result.correct+" correct · "+result.incorrect+" incorrect · "+result.total+" questions</p>";button("Review Entire Exam",showReview)}
-function showReview(){const items=engine.review();resetUI();root.append(Object.assign(document.createElement("h1"),{textContent:"Read-only exam review"}));items.forEach(({question:q,answer:a},i)=>{const section=document.createElement("section");section.className="review-item";if(activeCase&&q.caseText)section.append(Object.assign(document.createElement("p"),{className:"case-panel",textContent:q.caseText}));section.append(Object.assign(document.createElement("h2"),{textContent:(i+1)+". "+q.stem}),Object.assign(document.createElement("p"),{textContent:"Your answer: "+formatAnswer(q,a.response)}),Object.assign(document.createElement("p"),{textContent:"Correct answer: "+formatAnswer(q,q.correct)}),Object.assign(document.createElement("p"),{textContent:a.correct?"Correct":"Incorrect"}),Object.assign(document.createElement("p"),{textContent:q.rationale}),rationalePanel(q),sourceLink(q),reportLink(q,i+1));root.append(section)})}
+function showReview(){const items=engine.review();resetUI();root.append(Object.assign(document.createElement("h1"),{textContent:"Read-only exam review"}));items.forEach(({question:q,answer:a},i)=>{const section=document.createElement("section");section.className="review-item";if(activeCase&&q.caseText)section.append(Object.assign(document.createElement("p"),{className:"case-panel",textContent:q.caseText}));section.append(Object.assign(document.createElement("h2"),{textContent:(i+1)+". "+q.stem}),Object.assign(document.createElement("p"),{textContent:"Your answer: "+formatAnswer(q,a.response)}),Object.assign(document.createElement("p"),{textContent:"Correct answer: "+formatAnswer(q,q.correct)}),Object.assign(document.createElement("p"),{textContent:a.correct?"Correct":"Incorrect"}),Object.assign(document.createElement("p"),{textContent:q.rationale}),rationalePanel(q),sourceLink(q),reportLink(q,i+1));if(q.exhibit)section.prepend(Object.assign(document.createElement("aside"),{className:"case-panel",textContent:q.exhibit.title+": "+q.exhibit.text}));if(q.sourceImage){const figure=document.createElement("figure");figure.setAttribute("aria-label",q.sourceImage.alt||"Original source image");section.append(figure);renderOriginalSourceImage(q,figure)}root.append(section)})}
 
 // A Google Form destination must be configured by the owner before submissions are enabled.
 // The student can still prepare and copy a report without losing the exam attempt.
@@ -297,10 +306,3 @@ if(bankId==="fundamentals-exam-2-qa-standard"){
  }
 }
 engine=ExamCore.create(bank);showIntro()}catch(err){root.textContent="This exam is not ready: "+err.message}})();
-
-
-
-
-
-
-

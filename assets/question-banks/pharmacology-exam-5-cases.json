@@ -1,0 +1,691 @@
+[
+  {
+    "id": "case-1",
+    "title": "Case Study 1",
+    "feedbackTiming": "immediate",
+    "questions": [
+      {
+        "id": "pharm-e5-case-1-1",
+        "topic": "Rapid-Acting Insulin",
+        "subtopic": "lispro",
+        "type": "mcq",
+        "stem": "Which assessment should the nurse obtain first?",
+        "options": [
+          {
+            "id": "o3",
+            "text": "Current blood glucose"
+          },
+          {
+            "id": "o0",
+            "text": "The next scheduled A1C"
+          },
+          {
+            "id": "o1",
+            "text": "The average weekly body weight"
+          },
+          {
+            "id": "o2",
+            "text": "The last injection-site rotation entry"
+          }
+        ],
+        "correct": "o3",
+        "rationale": "Sweating, shakiness, and confusion after insulin suggest a low glucose.",
+        "optionRationales": {
+          "o3": "Sweating, shakiness, and confusion after insulin suggest a low glucose.",
+          "o0": "A1C does not establish the present glucose.",
+          "o2": "It does not explain the immediate symptom severity.",
+          "o1": "Weight does not assess the acute event."
+        },
+        "approved": true,
+        "source": {
+          "name": "Endocrine_Slide_Transcript.pdf",
+          "path": "References/Pharmacology/Exams/Exam%204/Endocrine_Slide_Transcript.pdf",
+          "page": 1
+        },
+        "stage": 1,
+        "caseText": "Home visit: a 62-year-old with diabetes took mealtime lispro but did not eat. The client is sweaty, shaky, and confused."
+      },
+      {
+        "id": "pharm-e5-case-1-2",
+        "topic": "Hyperglycemics",
+        "subtopic": "glucagon",
+        "type": "mcq",
+        "stem": "Which prescribed rescue drug best fits this setting?",
+        "options": [
+          {
+            "id": "o3",
+            "text": "Injectable glucagon"
+          },
+          {
+            "id": "o0",
+            "text": "Oral glucose while the client remains unresponsive"
+          },
+          {
+            "id": "o1",
+            "text": "D50W by mouth"
+          },
+          {
+            "id": "o2",
+            "text": "Routine glargine"
+          }
+        ],
+        "correct": "o3",
+        "rationale": "The course identifies glucagon as nonoral community rescue without IV access.",
+        "optionRationales": {
+          "o3": "The course identifies glucagon as nonoral community rescue without IV access.",
+          "o0": "The client cannot safely swallow.",
+          "o2": "More insulin would worsen the low glucose.",
+          "o1": "The course uses D50W intravenously, not orally in an unresponsive client."
+        },
+        "approved": true,
+        "source": {
+          "name": "Engage Pharm_Endocrine - Student.pdf",
+          "path": "References/Pharmacology/Exams/Exam%204/Engage%20Pharm_Endocrine%20-%20Student.pdf",
+          "page": 14
+        },
+        "stage": 2,
+        "caseText": "Glucose is 38 mg/dL (hypoglycemia below 70). The client is now unresponsive and cannot swallow. There is no IV access; prescribed glucagon is available."
+      },
+      {
+        "id": "pharm-e5-case-1-3",
+        "topic": "Hyperglycemics",
+        "subtopic": "glucagon",
+        "type": "mcq",
+        "stem": "When should glucose be rechecked to evaluate this treatment?",
+        "options": [
+          {
+            "id": "o3",
+            "text": "15 minutes after treatment"
+          },
+          {
+            "id": "o0",
+            "text": "At the next routine four-hour check"
+          },
+          {
+            "id": "o1",
+            "text": "At the next clinic A1C appointment"
+          },
+          {
+            "id": "o2",
+            "text": "Only when the client reports hunger"
+          }
+        ],
+        "correct": "o3",
+        "rationale": "The course calls for a 15-minute recheck after treating hypoglycemia.",
+        "optionRationales": {
+          "o3": "The course calls for a 15-minute recheck after treating hypoglycemia.",
+          "o0": "This delays evaluation of rescue response.",
+          "o2": "Appearance and symptoms do not replace timely reassessment.",
+          "o1": "A1C does not measure immediate correction."
+        },
+        "approved": true,
+        "source": {
+          "name": "Engage Pharm_Endocrine - Student.pdf",
+          "path": "References/Pharmacology/Exams/Exam%204/Engage%20Pharm_Endocrine%20-%20Student.pdf",
+          "page": 14
+        },
+        "stage": 3,
+        "caseText": "The emergency response plan has been activated and the prescribed nonoral rescue has been administered. The nurse is planning the glucose reassessment."
+      },
+      {
+        "id": "pharm-e5-case-1-4",
+        "topic": "Rapid-Acting Insulin",
+        "subtopic": "lispro",
+        "type": "sata",
+        "stem": "Which actions should be part of the medication review? Select all that apply.",
+        "options": [
+          {
+            "id": "o4",
+            "text": "Replace glargine with extra lispro without an order"
+          },
+          {
+            "id": "o3",
+            "text": "Check the prescribed dose with the treatment team"
+          },
+          {
+            "id": "o0",
+            "text": "Review the missed meal and lispro timing"
+          },
+          {
+            "id": "o1",
+            "text": "Assume all insulin should be permanently stopped"
+          },
+          {
+            "id": "o2",
+            "text": "Review glucose results and hypoglycemia symptoms"
+          }
+        ],
+        "correct": [
+          "o0",
+          "o2",
+          "o3"
+        ],
+        "rationale": "Rapid insulin requires food coordination. These help evaluate the episode and future safety. The rescue episode warrants review rather than independent dose changes.",
+        "optionRationales": {
+          "o0": "Rapid insulin requires food coordination.",
+          "o2": "These help evaluate the episode and future safety.",
+          "o3": "The rescue episode warrants review rather than independent dose changes.",
+          "o4": "Different profiles require a prescriber-directed plan.",
+          "o1": "An episode requires a safe revised plan, not unsupervised cessation."
+        },
+        "source": {
+          "name": "Endocrine_Slide_Transcript.pdf",
+          "path": "References/Pharmacology/Exams/Exam%204/Endocrine_Slide_Transcript.pdf",
+          "page": 4
+        },
+        "approved": true,
+        "stage": 4,
+        "caseText": "Emergency evaluation is complete and the client is alert. A meal had been delayed after lispro. The nurse reviews the plan with the diabetes team."
+      },
+      {
+        "id": "pharm-e5-case-1-5",
+        "topic": "Long-Acting Insulin",
+        "subtopic": "insulin glargine",
+        "type": "select-n",
+        "stem": "Which statements show an appropriate prevention plan? Select exactly 3 options.",
+        "options": [
+          {
+            "id": "o4",
+            "text": "Glargine cannot cause low glucose because it has little peak"
+          },
+          {
+            "id": "o3",
+            "text": "I will keep rapid glucose available for a low when I can swallow safely"
+          },
+          {
+            "id": "o0",
+            "text": "I will check glucose as instructed"
+          },
+          {
+            "id": "o1",
+            "text": "A good A1C means future bedside checks are unnecessary"
+          },
+          {
+            "id": "o2",
+            "text": "I will coordinate my mealtime insulin with available food"
+          }
+        ],
+        "correct": [
+          "o0",
+          "o2",
+          "o3"
+        ],
+        "rationale": "Monitoring remains necessary. This reduces mismatched meal coverage. Insulin education includes a rapid glucose supply.",
+        "optionRationales": {
+          "o0": "Monitoring remains necessary.",
+          "o2": "This reduces mismatched meal coverage.",
+          "o3": "Insulin education includes a rapid glucose supply.",
+          "o4": "All insulin can cause hypoglycemia.",
+          "o1": "An average does not rule out acute lows."
+        },
+        "source": {
+          "name": "Endocrine_Slide_Transcript.pdf",
+          "path": "References/Pharmacology/Exams/Exam%204/Endocrine_Slide_Transcript.pdf",
+          "page": 5
+        },
+        "approved": true,
+        "selectCount": 3,
+        "stage": 5,
+        "caseText": "At follow-up, the client is reviewing the home plan for prescribed glargine and mealtime lispro."
+      }
+    ]
+  },
+  {
+    "id": "case-2",
+    "title": "Case Study 2",
+    "feedbackTiming": "immediate",
+    "questions": [
+      {
+        "id": "pharm-e5-case-2-1",
+        "topic": "Opioid Analgesics",
+        "subtopic": "morphine",
+        "type": "mcq",
+        "stem": "Which assessment best establishes immediate medication safety?",
+        "options": [
+          {
+            "id": "o3",
+            "text": "Respiratory status and level of consciousness"
+          },
+          {
+            "id": "o0",
+            "text": "Bowel pattern alone"
+          },
+          {
+            "id": "o1",
+            "text": "The planned discharge date"
+          },
+          {
+            "id": "o2",
+            "text": "Pain rating alone"
+          }
+        ],
+        "correct": "o3",
+        "rationale": "Opioid safety requires assessment of breathing and sedation.",
+        "optionRationales": {
+          "o3": "Opioid safety requires assessment of breathing and sedation.",
+          "o0": "This matters but does not establish immediate respiratory safety.",
+          "o2": "Analgesia needs do not replace safety assessment.",
+          "o1": "Timing of discharge does not establish current dosing safety."
+        },
+        "approved": true,
+        "source": {
+          "name": "Engage Pharm_Pain.MSK.Headache - Student.pdf",
+          "path": "References/Pharmacology/Exams/Exam%204/Engage%20Pharm_Pain.MSK.Headache%20-%20Student.pdf",
+          "page": 7
+        },
+        "stage": 1,
+        "caseText": "Postoperative unit: a 47-year-old receiving morphine reports pain of 7/10 before the next PRN dose."
+      },
+      {
+        "id": "pharm-e5-case-2-2",
+        "topic": "Opioid Analgesics",
+        "subtopic": "morphine",
+        "type": "mcq",
+        "stem": "What is the priority nursing action?",
+        "options": [
+          {
+            "id": "o3",
+            "text": "Withhold further morphine and obtain urgent help"
+          },
+          {
+            "id": "o0",
+            "text": "Give the requested dose and reassess pain later"
+          },
+          {
+            "id": "o1",
+            "text": "Focus first on whether a bowel movement occurred"
+          },
+          {
+            "id": "o2",
+            "text": "Encourage oral fluid intake before reassessment"
+          }
+        ],
+        "correct": "o3",
+        "rationale": "Severe sedation with respiratory depression is an immediate threat.",
+        "optionRationales": {
+          "o3": "Severe sedation with respiratory depression is an immediate threat.",
+          "o0": "Further opioid can worsen respiratory depression.",
+          "o2": "The client is too sedated and breathing is the priority.",
+          "o1": "Bowel care is lower priority than breathing."
+        },
+        "approved": true,
+        "source": {
+          "name": "Engage Pharm_Pain.MSK.Headache - Student.pdf",
+          "path": "References/Pharmacology/Exams/Exam%204/Engage%20Pharm_Pain.MSK.Headache%20-%20Student.pdf",
+          "page": 7
+        },
+        "stage": 2,
+        "caseText": "Before dosing, the client is difficult to arouse and has shallow respirations of 6/min. Emergency support and prescribed opioid-reversal treatment are being arranged."
+      },
+      {
+        "id": "pharm-e5-case-2-3",
+        "topic": "Opioid Antagonists",
+        "subtopic": "naloxone",
+        "type": "mcq",
+        "stem": "Which finding best demonstrates the immediate reversal benefit?",
+        "options": [
+          {
+            "id": "o3",
+            "text": "Respirations improve to 14/min and the client responds to voice"
+          },
+          {
+            "id": "o0",
+            "text": "The pain score falls while arousal decreases"
+          },
+          {
+            "id": "o1",
+            "text": "The client is still unresponsive with a normal bowel sound pattern"
+          },
+          {
+            "id": "o2",
+            "text": "Respirations remain 6/min despite less pain"
+          }
+        ],
+        "correct": "o3",
+        "rationale": "Breathing and consciousness are the intended reversal outcomes.",
+        "optionRationales": {
+          "o3": "Breathing and consciousness are the intended reversal outcomes.",
+          "o0": "This does not indicate reversal of opioid depression.",
+          "o2": "The breathing threat has not resolved.",
+          "o1": "Bowel sounds do not establish rescue success."
+        },
+        "approved": true,
+        "source": {
+          "name": "Engage Pharm_Pain.MSK.Headache - Student.pdf",
+          "path": "References/Pharmacology/Exams/Exam%204/Engage%20Pharm_Pain.MSK.Headache%20-%20Student.pdf",
+          "page": 9
+        },
+        "stage": 3,
+        "caseText": "The prescribed naloxone has been administered. The nurse reassesses the client."
+      },
+      {
+        "id": "pharm-e5-case-2-4",
+        "topic": "Opioid Antagonists",
+        "subtopic": "naloxone",
+        "type": "mcq",
+        "stem": "Why is further treatment review needed now?",
+        "options": [
+          {
+            "id": "o3",
+            "text": "The opioid effect can outlast naloxone"
+          },
+          {
+            "id": "o0",
+            "text": "The first awakening permanently removed the opioid"
+          },
+          {
+            "id": "o1",
+            "text": "The pain source has been cured by naloxone"
+          },
+          {
+            "id": "o2",
+            "text": "The new sleepiness confirms ordinary restorative sleep"
+          }
+        ],
+        "correct": "o3",
+        "rationale": "Recurrent depression can require additional rescue dosing under the plan.",
+        "optionRationales": {
+          "o3": "Recurrent depression can require additional rescue dosing under the plan.",
+          "o0": "Naloxone does not prove drug elimination.",
+          "o2": "Return of slow breathing suggests recurrent depression.",
+          "o1": "Naloxone reverses opioid effects rather than the pain source."
+        },
+        "approved": true,
+        "source": {
+          "name": "Pain_MSK_Headache_Slide_Transcript.pdf",
+          "path": "References/Pharmacology/Exams/Exam%204/Pain_MSK_Headache_Slide_Transcript.pdf",
+          "page": 3
+        },
+        "stage": 4,
+        "caseText": "After an initial response, the client again becomes difficult to arouse with respirations of 8/min. The nurse urgently reassesses and follows the rescue plan."
+      },
+      {
+        "id": "pharm-e5-case-2-5",
+        "topic": "Opioid Analgesics",
+        "subtopic": "morphine",
+        "type": "select-n",
+        "stem": "Which instructions should be included in the revised home plan? Select exactly 4 options.",
+        "options": [
+          {
+            "id": "o4",
+            "text": "Treat a lower pain score as proof that breathing is safe"
+          },
+          {
+            "id": "o5",
+            "text": "Use fluids and activity as tolerated for constipation prevention"
+          },
+          {
+            "id": "o3",
+            "text": "Report severe sleepiness or slow breathing"
+          },
+          {
+            "id": "o0",
+            "text": "Avoid alcohol and unreviewed CNS depressants"
+          },
+          {
+            "id": "o1",
+            "text": "Use another household member’s sedating medicine to improve sleep"
+          },
+          {
+            "id": "o2",
+            "text": "Use only the prescribed dose"
+          }
+        ],
+        "correct": [
+          "o0",
+          "o2",
+          "o3",
+          "o5"
+        ],
+        "rationale": "Combined depressants can worsen sedation and breathing. Unsupervised escalation increases toxicity risk. These are opioid danger signs. This addresses slowed GI motility.",
+        "optionRationales": {
+          "o0": "Combined depressants can worsen sedation and breathing.",
+          "o2": "Unsupervised escalation increases toxicity risk.",
+          "o3": "These are opioid danger signs.",
+          "o5": "This addresses slowed GI motility.",
+          "o4": "Analgesia alone does not establish respiratory safety.",
+          "o1": "Unreviewed depressants can increase risk."
+        },
+        "source": {
+          "name": "Engage Pharm_Pain.MSK.Headache - Student.pdf",
+          "path": "References/Pharmacology/Exams/Exam%204/Engage%20Pharm_Pain.MSK.Headache%20-%20Student.pdf",
+          "page": 7
+        },
+        "approved": true,
+        "selectCount": 4,
+        "stage": 5,
+        "caseText": "After stabilization and a prescriber review of pain management, the nurse teaches the client and support person."
+      }
+    ]
+  },
+  {
+    "id": "case-3",
+    "title": "Case Study 3",
+    "feedbackTiming": "immediate",
+    "questions": [
+      {
+        "id": "pharm-e5-case-3-1",
+        "topic": "Bisphosphonates",
+        "subtopic": "alendronate",
+        "type": "mcq",
+        "stem": "Which explanation best describes the new drug’s purpose?",
+        "options": [
+          {
+            "id": "o3",
+            "text": "Slow osteoclast activity to reduce bone breakdown"
+          },
+          {
+            "id": "o0",
+            "text": "Provide immediate mu-receptor pain relief"
+          },
+          {
+            "id": "o1",
+            "text": "Increase bone removal to relieve stiffness"
+          },
+          {
+            "id": "o2",
+            "text": "Replace deficient thyroid hormone"
+          }
+        ],
+        "correct": "o3",
+        "rationale": "The supplied notes describe an antiresorptive action for osteoporosis.",
+        "optionRationales": {
+          "o3": "The supplied notes describe an antiresorptive action for osteoporosis.",
+          "o0": "Alendronate is not an opioid analgesic.",
+          "o2": "That is levothyroxine’s role.",
+          "o1": "Increased resorption is opposite the intended effect."
+        },
+        "approved": true,
+        "source": {
+          "name": "Pharm Exams.pdf",
+          "path": "References/Pharmacology/Exams/Exam%204/Pharm%20Exams.pdf",
+          "page": 2
+        },
+        "stage": 1,
+        "caseText": "Clinic visit: a 68-year-old with osteoporosis receives a new alendronate prescription. The client also takes levothyroxine and calcium."
+      },
+      {
+        "id": "pharm-e5-case-3-2",
+        "topic": "Bisphosphonates",
+        "subtopic": "alendronate",
+        "type": "sata",
+        "stem": "Which parts of the client’s proposed alendronate plan need correction? Select all that apply.",
+        "options": [
+          {
+            "id": "o4",
+            "text": "Use the medication for the prescribed osteoporosis treatment"
+          },
+          {
+            "id": "o3",
+            "text": "Review medication timing with the pharmacist"
+          },
+          {
+            "id": "o0",
+            "text": "Take the tablet after a full breakfast"
+          },
+          {
+            "id": "o1",
+            "text": "Report new heartburn"
+          },
+          {
+            "id": "o2",
+            "text": "Lie down immediately after the tablet"
+          }
+        ],
+        "correct": [
+          "o0",
+          "o2"
+        ],
+        "rationale": "The supplied notes specify an empty stomach. The notes require remaining upright for at least 30 minutes.",
+        "optionRationales": {
+          "o0": "The supplied notes specify an empty stomach.",
+          "o2": "The notes require remaining upright for at least 30 minutes.",
+          "o3": "Multiple morning medicines need a workable plan.",
+          "o4": "This matches the stated indication.",
+          "o1": "Heartburn is a listed adverse effect."
+        },
+        "source": {
+          "name": "Pharm Exams.pdf",
+          "path": "References/Pharmacology/Exams/Exam%204/Pharm%20Exams.pdf",
+          "page": 2
+        },
+        "approved": true,
+        "stage": 2,
+        "caseText": "The client proposes taking alendronate after breakfast and then returning to bed. The nurse reviews the supplied administration instructions."
+      },
+      {
+        "id": "pharm-e5-case-3-3",
+        "topic": "Bisphosphonates",
+        "subtopic": "alendronate",
+        "type": "mcq",
+        "stem": "Which response is most appropriate?",
+        "options": [
+          {
+            "id": "o3",
+            "text": "Review administration and contact the treatment team about the symptom"
+          },
+          {
+            "id": "o0",
+            "text": "Explain that heartburn proves bone protection is occurring"
+          },
+          {
+            "id": "o1",
+            "text": "Suggest taking future doses while lying down"
+          },
+          {
+            "id": "o2",
+            "text": "Recommend an extra tablet to offset poor absorption"
+          }
+        ],
+        "correct": "o3",
+        "rationale": "Heartburn is a listed adverse effect and the plan should be reviewed.",
+        "optionRationales": {
+          "o3": "Heartburn is a listed adverse effect and the plan should be reviewed.",
+          "o0": "An adverse effect is not a measure of treatment benefit.",
+          "o2": "Independent dose escalation is not supported.",
+          "o1": "This conflicts with the upright interval."
+        },
+        "approved": true,
+        "source": {
+          "name": "Pharm Exams.pdf",
+          "path": "References/Pharmacology/Exams/Exam%204/Pharm%20Exams.pdf",
+          "page": 2
+        },
+        "stage": 3,
+        "caseText": "At follow-up the client reports new heartburn after starting alendronate. There is no current respiratory or circulatory distress."
+      },
+      {
+        "id": "pharm-e5-case-3-4",
+        "topic": "Thyroid Hormone Replacement",
+        "subtopic": "levothyroxine",
+        "type": "mcq",
+        "stem": "Which schedule best follows the stated thyroid-medication instruction?",
+        "options": [
+          {
+            "id": "o3",
+            "text": "Separate calcium from levothyroxine by four hours"
+          },
+          {
+            "id": "o0",
+            "text": "Take calcium and levothyroxine together while fasting"
+          },
+          {
+            "id": "o1",
+            "text": "Omit levothyroxine on calcium days without review"
+          },
+          {
+            "id": "o2",
+            "text": "Take calcium immediately with the first bite of breakfast after levothyroxine"
+          }
+        ],
+        "correct": "o3",
+        "rationale": "Calcium can interfere with levothyroxine absorption.",
+        "optionRationales": {
+          "o3": "Calcium can interfere with levothyroxine absorption.",
+          "o0": "An empty stomach does not remove this interaction.",
+          "o2": "This does not ensure the required four-hour interval.",
+          "o1": "Separation is recommended rather than independent omission."
+        },
+        "approved": true,
+        "source": {
+          "name": "Engage Pharm_Endocrine - Student.pdf",
+          "path": "References/Pharmacology/Exams/Exam%204/Engage%20Pharm_Endocrine%20-%20Student.pdf",
+          "page": 17
+        },
+        "stage": 4,
+        "caseText": "The pharmacist is creating a full medication schedule. The client asks specifically how calcium should be timed relative to levothyroxine."
+      },
+      {
+        "id": "pharm-e5-case-3-5",
+        "topic": "Bisphosphonates",
+        "subtopic": "alendronate",
+        "type": "select-n",
+        "stem": "Which statements show understanding of alendronate therapy? Select exactly 3 options.",
+        "options": [
+          {
+            "id": "o4",
+            "text": "I should use joint pain to decide when extra doses are needed"
+          },
+          {
+            "id": "o3",
+            "text": "I will remain upright for at least 30 minutes"
+          },
+          {
+            "id": "o0",
+            "text": "It is used for osteoporosis rather than immediate pain relief"
+          },
+          {
+            "id": "o1",
+            "text": "New heartburn means the dose should be increased"
+          },
+          {
+            "id": "o2",
+            "text": "I will follow the empty-stomach morning instructions"
+          }
+        ],
+        "correct": [
+          "o0",
+          "o2",
+          "o3"
+        ],
+        "rationale": "Its purpose is to reduce bone loss. This is the source’s administration guidance. This follows the positional instruction.",
+        "optionRationales": {
+          "o0": "Its purpose is to reduce bone loss.",
+          "o2": "This is the source’s administration guidance.",
+          "o3": "This follows the positional instruction.",
+          "o4": "It is not an as-needed analgesic.",
+          "o1": "An adverse effect needs review, not independent escalation."
+        },
+        "source": {
+          "name": "Pharm Exams.pdf",
+          "path": "References/Pharmacology/Exams/Exam%204/Pharm%20Exams.pdf",
+          "page": 2
+        },
+        "approved": true,
+        "selectCount": 3,
+        "stage": 5,
+        "caseText": "The medication schedule has been reconciled with the treatment team. The nurse checks understanding before ending the visit."
+      }
+    ]
+  }
+]

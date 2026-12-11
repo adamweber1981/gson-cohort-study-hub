@@ -1,3 +1,11 @@
+# December 11, 2026 — Pharmacology Exam 5
+
+- Added a 272-question bank across 28 selectable prototypes, with the two-question calcium/vitamin D source limitation disclosed.
+- Standard attempts: 26 Endocrine, 12 Pain/MSK, and 12 GU/Reproductive questions; all six requested format groups.
+- Added three independent five-question cases, original insulin chart exhibits, per-option rationales, and exact PDF page links.
+- Added medication-class selection controls, retained exhibits/images in review, and kept original chart tables readable by horizontal scrolling on narrow screens.
+- Staged the supplied PDFs on pwa-redesign and added a reproducible validation script.
+
 # December 5, 2026 — Pathophysiology Exam 5
 
 - Added 140 questions across the 14 blueprint rows, including original-source visual exhibits, option rationales, and per-question PDF page links.
@@ -306,9 +314,3 @@ _Recorded in the existing HTML changelog; several legacy exam links were subsequ
 4. Never include secrets, admin tokens, push endpoints, personal data, or student-identifying analytics.
 5. Maintain the existing [public HTML changelog](References/changelogs/changelog.html) for students as needed; this Markdown file is the repository's detailed development/release history.
 6. Consult [GitHub commit history](https://github.com/adamweber1981/gson-cohort-study-hub/commits/main/) for individual file-level changes and exact chronology.
-
-
-
-
-
-
