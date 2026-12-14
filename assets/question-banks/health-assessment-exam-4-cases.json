@@ -1,0 +1,800 @@
+[
+  {
+    "id": "case-1",
+    "title": "Case Study 1",
+    "feedbackTiming": "immediate",
+    "questions": [
+      {
+        "id": "ha-e4-case-1-1",
+        "topic": "Violence Assessment",
+        "subtopic": "Interview considerations",
+        "type": "mcq",
+        "stem": "What should the nurse do next?",
+        "correct": "o3",
+        "options": [
+          {
+            "id": "o2",
+            "text": "Document abuse as confirmed from the interaction alone"
+          },
+          {
+            "id": "o3",
+            "text": "Arrange time to speak with the client privately"
+          },
+          {
+            "id": "o1",
+            "text": "Use the caregiver as the sole historian"
+          },
+          {
+            "id": "o0",
+            "text": "End the screen because the caregiver objects"
+          }
+        ],
+        "rationale": "A private history supports safe disclosure.",
+        "optionRationales": {
+          "o3": "A private history supports safe disclosure.",
+          "o1": "This can inhibit the client's account.",
+          "o0": "Caregiver objection does not remove the need for assessment.",
+          "o2": "The cue warrants further assessment rather than proof."
+        },
+        "source": {
+          "name": "Chapter 10 8th edition-2.pdf",
+          "path": "References/Assessment/Exams/Exam%204/Chapter%2010%208th%20edition-2.pdf",
+          "page": 23,
+          "relatedSources": [
+            {
+              "name": "NURS 3120 Health Assessment and Promotion Exam 4 Worksheet Answer Key Updated.pdf",
+              "path": "References/Assessment/Exams/Exam%204/NURS%203120%20Health%20Assessment%20and%20Promotion%20Exam%204%20Worksheet%20Answer%20Key%20Updated.pdf",
+              "page": 1
+            }
+          ]
+        },
+        "approved": true,
+        "stage": 1,
+        "caseText": "Urgent-care case: A 70-year-old client has poorly treated skin wounds. The adult caregiver answers every question and says private discussion is unnecessary."
+      },
+      {
+        "id": "ha-e4-case-1-2",
+        "topic": "Violence Assessment",
+        "subtopic": "Elder abuse challenges",
+        "type": "select-n",
+        "stem": "Which factors may inhibit this client's disclosure? Select exactly 3 options.",
+        "correct": [
+          "o0",
+          "o4",
+          "o3"
+        ],
+        "options": [
+          {
+            "id": "o2",
+            "text": "Clear access to independent help"
+          },
+          {
+            "id": "o0",
+            "text": "Dependence for transportation"
+          },
+          {
+            "id": "o1",
+            "text": "A comfortable private interview alone"
+          },
+          {
+            "id": "o4",
+            "text": "Fear of losing the caregiver"
+          },
+          {
+            "id": "o3",
+            "text": "Fear of leaving the home"
+          }
+        ],
+        "rationale": "Dependence can limit access and disclosure. Abandonment concerns are a stated barrier. A desire to remain home can suppress reporting.",
+        "optionRationales": {
+          "o0": "Dependence can limit access and disclosure.",
+          "o4": "Abandonment concerns are a stated barrier.",
+          "o3": "A desire to remain home can suppress reporting.",
+          "o1": "Privacy supports rather than inhibits disclosure.",
+          "o2": "That would be a resource."
+        },
+        "source": {
+          "name": "Chapter 10 8th edition-2.pdf",
+          "path": "References/Assessment/Exams/Exam%204/Chapter%2010%208th%20edition-2.pdf",
+          "page": 16,
+          "relatedSources": [
+            {
+              "name": "NURS 3120 Health Assessment and Promotion Exam 4 Worksheet Answer Key Updated.pdf",
+              "path": "References/Assessment/Exams/Exam%204/NURS%203120%20Health%20Assessment%20and%20Promotion%20Exam%204%20Worksheet%20Answer%20Key%20Updated.pdf",
+              "page": 2
+            }
+          ]
+        },
+        "approved": true,
+        "selectCount": 3,
+        "stage": 2,
+        "caseText": "Privately, the client says the caregiver controls transportation and that disclosure might lead to losing the home and caregiver."
+      },
+      {
+        "id": "ha-e4-case-1-3",
+        "topic": "Violence Assessment",
+        "subtopic": "Objective findings and abuse types",
+        "type": "mcq",
+        "stem": "Which type of mistreatment most specifically fits this report?",
+        "correct": "o3",
+        "options": [
+          {
+            "id": "o2",
+            "text": "A normal shared-budget arrangement"
+          },
+          {
+            "id": "o3",
+            "text": "Economic abuse"
+          },
+          {
+            "id": "o1",
+            "text": "Sexual abuse"
+          },
+          {
+            "id": "o0",
+            "text": "Physical abuse as the most specific category"
+          }
+        ],
+        "rationale": "The source lists unauthorized use and control of funds.",
+        "optionRationales": {
+          "o3": "The source lists unauthorized use and control of funds.",
+          "o1": "No forced sexual behavior is reported.",
+          "o0": "The described behavior concerns finances.",
+          "o2": "The use is without permission."
+        },
+        "source": {
+          "name": "Chapter 10 8th edition-2.pdf",
+          "path": "References/Assessment/Exams/Exam%204/Chapter%2010%208th%20edition-2.pdf",
+          "page": 7,
+          "relatedSources": [
+            {
+              "name": "NURS 3120 Health Assessment and Promotion Exam 4 Worksheet Answer Key Updated.pdf",
+              "path": "References/Assessment/Exams/Exam%204/NURS%203120%20Health%20Assessment%20and%20Promotion%20Exam%204%20Worksheet%20Answer%20Key%20Updated.pdf",
+              "page": 2
+            }
+          ]
+        },
+        "approved": true,
+        "stage": 3,
+        "caseText": "The client reports that the caregiver cashes checks without permission and limits access to personal funds."
+      },
+      {
+        "id": "ha-e4-case-1-4",
+        "topic": "Violence Assessment",
+        "subtopic": "Objective findings and abuse types",
+        "type": "sata",
+        "stem": "Which actions fit the next assessment step? Select all that apply.",
+        "correct": [
+          "o0",
+          "o4",
+          "o3"
+        ],
+        "options": [
+          {
+            "id": "o2",
+            "text": "Ignore care needs because the client wants to stay home"
+          },
+          {
+            "id": "o0",
+            "text": "Document relevant objective findings"
+          },
+          {
+            "id": "o1",
+            "text": "Conclude the caregiver caused every finding without more information"
+          },
+          {
+            "id": "o4",
+            "text": "Explore the findings with a private, nonjudgmental history"
+          },
+          {
+            "id": "o3",
+            "text": "Assess other body systems as appropriate"
+          }
+        ],
+        "rationale": "A systematic physical assessment is needed. Context helps interpretation. The source recommends general survey and system assessment.",
+        "optionRationales": {
+          "o0": "A systematic physical assessment is needed.",
+          "o4": "Context helps interpretation.",
+          "o3": "The source recommends general survey and system assessment.",
+          "o1": "Findings require interpretation and further assessment.",
+          "o2": "A preference does not establish safe care."
+        },
+        "source": {
+          "name": "Chapter 10 8th edition-2.pdf",
+          "path": "References/Assessment/Exams/Exam%204/Chapter%2010%208th%20edition-2.pdf",
+          "page": 25,
+          "relatedSources": [
+            {
+              "name": "NURS 3120 Health Assessment and Promotion Exam 4 Worksheet Answer Key Updated.pdf",
+              "path": "References/Assessment/Exams/Exam%204/NURS%203120%20Health%20Assessment%20and%20Promotion%20Exam%204%20Worksheet%20Answer%20Key%20Updated.pdf",
+              "page": 2
+            }
+          ]
+        },
+        "approved": true,
+        "stage": 4,
+        "caseText": "The nurse completes an examination after explaining it and obtaining cooperation. There are patterned marks, poor hygiene, and unmet wound-care needs."
+      },
+      {
+        "id": "ha-e4-case-1-5",
+        "topic": "Violence Assessment",
+        "subtopic": "Long-term emotional abuse effects",
+        "type": "mcq",
+        "stem": "Which interpretation is most appropriate?",
+        "correct": "o3",
+        "options": [
+          {
+            "id": "o2",
+            "text": "Conclude the symptoms prove an additional physical assault"
+          },
+          {
+            "id": "o3",
+            "text": "Assess long-term emotional harm despite absent visible injury"
+          },
+          {
+            "id": "o1",
+            "text": "Rule out harm because bruises are absent"
+          },
+          {
+            "id": "o0",
+            "text": "Attribute all symptoms to age without further assessment"
+          }
+        ],
+        "rationale": "Emotional abuse can have chronic physical and psychological effects.",
+        "optionRationales": {
+          "o3": "Emotional abuse can have chronic physical and psychological effects.",
+          "o1": "Visible injury is not required.",
+          "o0": "The abuse history is relevant.",
+          "o2": "They do not establish a separate event."
+        },
+        "source": {
+          "name": "Chapter 10 8th edition-2.pdf",
+          "path": "References/Assessment/Exams/Exam%204/Chapter%2010%208th%20edition-2.pdf",
+          "page": 18,
+          "relatedSources": [
+            {
+              "name": "NURS 3120 Health Assessment and Promotion Exam 4 Worksheet Answer Key Updated.pdf",
+              "path": "References/Assessment/Exams/Exam%204/NURS%203120%20Health%20Assessment%20and%20Promotion%20Exam%204%20Worksheet%20Answer%20Key%20Updated.pdf",
+              "page": 2
+            }
+          ]
+        },
+        "approved": true,
+        "stage": 5,
+        "caseText": "At follow-up, the client describes years of humiliation, insomnia, and social withdrawal. No new visible injury is found."
+      }
+    ]
+  },
+  {
+    "id": "case-2",
+    "title": "Case Study 2",
+    "feedbackTiming": "immediate",
+    "questions": [
+      {
+        "id": "ha-e4-case-2-1",
+        "topic": "Cultural Humility",
+        "subtopic": "Culturally competent nursing care",
+        "type": "mcq",
+        "stem": "Which action should the nurse take first?",
+        "correct": "o3",
+        "options": [
+          {
+            "id": "o2",
+            "text": "Document refusal before exploring the concern"
+          },
+          {
+            "id": "o3",
+            "text": "Clarify privacy needs using appropriate language assistance"
+          },
+          {
+            "id": "o1",
+            "text": "Proceed quickly before discussing preferences"
+          },
+          {
+            "id": "o0",
+            "text": "Use the support person as the default interpreter for every detail"
+          }
+        ],
+        "rationale": "Understanding preferences supports consent and accurate assessment.",
+        "optionRationales": {
+          "o3": "Understanding preferences supports consent and accurate assessment.",
+          "o1": "Speed does not replace communication and permission.",
+          "o0": "The source recommends a hospital-approved interpreter.",
+          "o2": "The barrier has not yet been clarified."
+        },
+        "source": {
+          "name": "3120 Assessing Culture Chapter 11 VO.pdf",
+          "path": "References/Assessment/Exams/Exam%204/3120%20Assessing%20Culture%20Chapter%2011%20VO.pdf",
+          "page": 14,
+          "relatedSources": [
+            {
+              "name": "NURS 3120 Health Assessment and Promotion Exam 4 Worksheet Answer Key Updated.pdf",
+              "path": "References/Assessment/Exams/Exam%204/NURS%203120%20Health%20Assessment%20and%20Promotion%20Exam%204%20Worksheet%20Answer%20Key%20Updated.pdf",
+              "page": 4
+            }
+          ]
+        },
+        "approved": true,
+        "stage": 1,
+        "caseText": "Hospital case: A capable adult with limited English proficiency is uncomfortable undressing. The client asks for privacy and wishes to include a chosen support person in treatment discussions."
+      },
+      {
+        "id": "ha-e4-case-2-2",
+        "topic": "Spiritual Assessment",
+        "subtopic": "Religion and spirituality",
+        "type": "mcq",
+        "stem": "How should the nurse interpret this statement?",
+        "correct": "o3",
+        "options": [
+          {
+            "id": "o2",
+            "text": "The client must select a religion before support is offered"
+          },
+          {
+            "id": "o3",
+            "text": "Spiritual needs may exist without organized religion"
+          },
+          {
+            "id": "o1",
+            "text": "A spiritual assessment is unnecessary"
+          },
+          {
+            "id": "o0",
+            "text": "The client is refusing medical treatment"
+          }
+        ],
+        "rationale": "Spirituality can involve personal meaning without affiliation.",
+        "optionRationales": {
+          "o3": "Spirituality can involve personal meaning without affiliation.",
+          "o1": "Membership is not required.",
+          "o0": "No refusal is stated.",
+          "o2": "Care does not require affiliation."
+        },
+        "source": {
+          "name": "Chapter 12 8th edition.pdf",
+          "path": "References/Assessment/Exams/Exam%204/Chapter%2012%208th%20edition.pdf",
+          "page": 4,
+          "relatedSources": [
+            {
+              "name": "NURS 3120 Health Assessment and Promotion Exam 4 Worksheet Answer Key Updated.pdf",
+              "path": "References/Assessment/Exams/Exam%204/NURS%203120%20Health%20Assessment%20and%20Promotion%20Exam%204%20Worksheet%20Answer%20Key%20Updated.pdf",
+              "page": 4
+            }
+          ]
+        },
+        "approved": true,
+        "stage": 2,
+        "caseText": "Using an approved interpreter, the client says a personal spiritual practice gives meaning to the illness but that there is no formal religious membership."
+      },
+      {
+        "id": "ha-e4-case-2-3",
+        "topic": "Spiritual Assessment",
+        "subtopic": "Integrating spiritual beliefs into care",
+        "type": "select-n",
+        "stem": "Which actions fit this request? Select exactly 3 options.",
+        "correct": [
+          "o0",
+          "o4",
+          "o3"
+        ],
+        "options": [
+          {
+            "id": "o2",
+            "text": "Cancel clinical treatment merely because meditation is requested"
+          },
+          {
+            "id": "o0",
+            "text": "Arrange a quiet period when feasible"
+          },
+          {
+            "id": "o1",
+            "text": "Require the nurse's own prayer routine"
+          },
+          {
+            "id": "o4",
+            "text": "Facilitate the requested spiritual-care referral"
+          },
+          {
+            "id": "o3",
+            "text": "Continue respectful assessment of evolving preferences"
+          }
+        ],
+        "rationale": "Silence can support meditation. Referral can meet specialized needs. Spiritual assessment is ongoing.",
+        "optionRationales": {
+          "o0": "Silence can support meditation.",
+          "o4": "Referral can meet specialized needs.",
+          "o3": "Spiritual assessment is ongoing.",
+          "o1": "This imposes a belief.",
+          "o2": "The request does not establish treatment refusal."
+        },
+        "source": {
+          "name": "Chapter 12 8th edition.pdf",
+          "path": "References/Assessment/Exams/Exam%204/Chapter%2012%208th%20edition.pdf",
+          "page": 8,
+          "relatedSources": [
+            {
+              "name": "NURS 3120 Health Assessment and Promotion Exam 4 Worksheet Answer Key Updated.pdf",
+              "path": "References/Assessment/Exams/Exam%204/NURS%203120%20Health%20Assessment%20and%20Promotion%20Exam%204%20Worksheet%20Answer%20Key%20Updated.pdf",
+              "page": 4
+            }
+          ]
+        },
+        "approved": true,
+        "selectCount": 3,
+        "stage": 3,
+        "caseText": "The client requests quiet meditation and asks whether a spiritual-care professional familiar with the practice is available."
+      },
+      {
+        "id": "ha-e4-case-2-4",
+        "topic": "Spiritual Assessment",
+        "subtopic": "Negative religious effects on health",
+        "type": "mcq",
+        "stem": "Which response best supports safe, respectful care?",
+        "correct": "o3",
+        "options": [
+          {
+            "id": "o2",
+            "text": "End all discussion after documenting refusal"
+          },
+          {
+            "id": "o3",
+            "text": "Explore acceptable alternatives with the team and desired spiritual support"
+          },
+          {
+            "id": "o1",
+            "text": "Ask family to override the client immediately"
+          },
+          {
+            "id": "o0",
+            "text": "Describe the belief as irrational to ensure treatment"
+          }
+        ],
+        "rationale": "Collaboration can address the conflict.",
+        "optionRationales": {
+          "o3": "Collaboration can address the conflict.",
+          "o1": "This bypasses the client.",
+          "o0": "Judgment undermines trust.",
+          "o2": "The client is willing to explore options."
+        },
+        "source": {
+          "name": "Chapter 12 8th edition.pdf",
+          "path": "References/Assessment/Exams/Exam%204/Chapter%2012%208th%20edition.pdf",
+          "page": 7,
+          "relatedSources": [
+            {
+              "name": "NURS 3120 Health Assessment and Promotion Exam 4 Worksheet Answer Key Updated.pdf",
+              "path": "References/Assessment/Exams/Exam%204/NURS%203120%20Health%20Assessment%20and%20Promotion%20Exam%204%20Worksheet%20Answer%20Key%20Updated.pdf",
+              "page": 4
+            }
+          ]
+        },
+        "approved": true,
+        "stage": 4,
+        "caseText": "A new treatment recommendation conflicts with the client's stated religious limits. The client wants to discuss options and remains able to participate in decisions."
+      },
+      {
+        "id": "ha-e4-case-2-5",
+        "topic": "Cultural Humility",
+        "subtopic": "Purpose of culturally competent care",
+        "type": "sata",
+        "stem": "Which findings support a successful plan? Select all that apply.",
+        "correct": [
+          "o0",
+          "o4",
+          "o3"
+        ],
+        "options": [
+          {
+            "id": "o2",
+            "text": "The client stops asking questions"
+          },
+          {
+            "id": "o0",
+            "text": "The client can explain how to use the plan"
+          },
+          {
+            "id": "o1",
+            "text": "The client adopts the nurse's beliefs"
+          },
+          {
+            "id": "o4",
+            "text": "The plan reflects the client's stated preferences"
+          },
+          {
+            "id": "o3",
+            "text": "Follow-up addresses whether the plan achieves health goals"
+          }
+        ],
+        "rationale": "Understanding supports practical care. Individualization avoids assumptions. Outcomes remain the central purpose.",
+        "optionRationales": {
+          "o0": "Understanding supports practical care.",
+          "o4": "Individualization avoids assumptions.",
+          "o3": "Outcomes remain the central purpose.",
+          "o1": "Conformity is not a goal.",
+          "o2": "Silence alone does not establish understanding."
+        },
+        "source": {
+          "name": "Chapter 11 8th edition.pdf",
+          "path": "References/Assessment/Exams/Exam%204/Chapter%2011%208th%20edition.pdf",
+          "page": 15,
+          "relatedSources": [
+            {
+              "name": "NURS 3120 Health Assessment and Promotion Exam 4 Worksheet Answer Key Updated.pdf",
+              "path": "References/Assessment/Exams/Exam%204/NURS%203120%20Health%20Assessment%20and%20Promotion%20Exam%204%20Worksheet%20Answer%20Key%20Updated.pdf",
+              "page": 3
+            }
+          ]
+        },
+        "approved": true,
+        "stage": 5,
+        "caseText": "After discussion, the client and team agree on a reviewed plan that accommodates privacy and spiritual needs. Teaching is delivered through appropriate language assistance."
+      }
+    ]
+  },
+  {
+    "id": "case-3",
+    "title": "Case Study 3",
+    "feedbackTiming": "immediate",
+    "questions": [
+      {
+        "id": "ha-e4-case-3-1",
+        "topic": "Stress Management",
+        "subtopic": "Coping strategies",
+        "type": "mcq",
+        "stem": "Who is the primary source for perceived stress and coping resources?",
+        "correct": "o3",
+        "options": [
+          {
+            "id": "o2",
+            "text": "The nurse's observations alone"
+          },
+          {
+            "id": "o3",
+            "text": "The client"
+          },
+          {
+            "id": "o1",
+            "text": "The partner alone"
+          },
+          {
+            "id": "o0",
+            "text": "The employer alone"
+          }
+        ],
+        "rationale": "The individual best describes personal perceptions and resources.",
+        "optionRationales": {
+          "o3": "The individual best describes personal perceptions and resources.",
+          "o1": "Another person cannot fully describe the client's stress.",
+          "o0": "Workplace knowledge does not replace the client's experience.",
+          "o2": "Observation does not capture all subjective stress."
+        },
+        "source": {
+          "name": "Kudzma chapter 13 Stress management.pdf",
+          "path": "References/Assessment/Exams/Exam%204/Kudzma%20chapter%2013%20Stress%20management.pdf",
+          "page": 8,
+          "relatedSources": [
+            {
+              "name": "NURS 3120 Health Assessment and Promotion Exam 4 Worksheet Answer Key Updated.pdf",
+              "path": "References/Assessment/Exams/Exam%204/NURS%203120%20Health%20Assessment%20and%20Promotion%20Exam%204%20Worksheet%20Answer%20Key%20Updated.pdf",
+              "page": 18
+            }
+          ]
+        },
+        "approved": true,
+        "stage": 1,
+        "caseText": "Community-clinic case: A client working rotating shifts reports worry, muscle tension, short sleep, and stress-related snacking. A partner says the client is exaggerating."
+      },
+      {
+        "id": "ha-e4-case-3-2",
+        "topic": "Stress Management",
+        "subtopic": "Stress management teaching",
+        "type": "select-n",
+        "stem": "Which nursing actions support the next planning step? Select exactly 3 options.",
+        "correct": [
+          "o0",
+          "o4",
+          "o3"
+        ],
+        "options": [
+          {
+            "id": "o2",
+            "text": "Require every behavior to change immediately"
+          },
+          {
+            "id": "o0",
+            "text": "Identify personally important priorities"
+          },
+          {
+            "id": "o1",
+            "text": "Impose the same schedule used by the nurse"
+          },
+          {
+            "id": "o4",
+            "text": "Develop achievable actions collaboratively"
+          },
+          {
+            "id": "o3",
+            "text": "Explore desired support and enjoyable activities"
+          }
+        ],
+        "rationale": "Values guide meaningful goals. Realistic goals support control. These can aid coping.",
+        "optionRationales": {
+          "o0": "Values guide meaningful goals.",
+          "o4": "Realistic goals support control.",
+          "o3": "These can aid coping.",
+          "o1": "The plan should fit the client.",
+          "o2": "This can be unrealistic."
+        },
+        "source": {
+          "name": "Kudzma chapter 13 Stress management.pdf",
+          "path": "References/Assessment/Exams/Exam%204/Kudzma%20chapter%2013%20Stress%20management.pdf",
+          "page": 19,
+          "relatedSources": [
+            {
+              "name": "NURS 3120 Health Assessment and Promotion Exam 4 Worksheet Answer Key Updated.pdf",
+              "path": "References/Assessment/Exams/Exam%204/NURS%203120%20Health%20Assessment%20and%20Promotion%20Exam%204%20Worksheet%20Answer%20Key%20Updated.pdf",
+              "page": 17
+            }
+          ]
+        },
+        "approved": true,
+        "selectCount": 3,
+        "stage": 2,
+        "caseText": "The client identifies late caffeine, skipped leisure, and worry about work as concerns. The client wants manageable changes rather than a strict program."
+      },
+      {
+        "id": "ha-e4-case-3-3",
+        "topic": "Stress Management",
+        "subtopic": "Sleep hygiene",
+        "type": "mcq",
+        "stem": "Which instruction best fits the supplied sleep guidance?",
+        "correct": "o3",
+        "options": [
+          {
+            "id": "o2",
+            "text": "Stop recording the pattern before changes are evaluated"
+          },
+          {
+            "id": "o3",
+            "text": "Work toward a regular cycle and shorter daytime naps"
+          },
+          {
+            "id": "o1",
+            "text": "Extend late naps whenever nighttime sleep is poor"
+          },
+          {
+            "id": "o0",
+            "text": "Use alcohol to guarantee sleep"
+          }
+        ],
+        "rationale": "The source recommends consistency and naps under 45 minutes.",
+        "optionRationales": {
+          "o3": "The source recommends consistency and naps under 45 minutes.",
+          "o1": "This may continue the disruption.",
+          "o0": "The source advises reducing alcohol.",
+          "o2": "Tracking can help assess progress."
+        },
+        "source": {
+          "name": "Kudzma chapter 13 Stress management.pdf",
+          "path": "References/Assessment/Exams/Exam%204/Kudzma%20chapter%2013%20Stress%20management.pdf",
+          "page": 17,
+          "relatedSources": [
+            {
+              "name": "NURS 3120 Health Assessment and Promotion Exam 4 Worksheet Answer Key Updated.pdf",
+              "path": "References/Assessment/Exams/Exam%204/NURS%203120%20Health%20Assessment%20and%20Promotion%20Exam%204%20Worksheet%20Answer%20Key%20Updated.pdf",
+              "page": 17
+            }
+          ]
+        },
+        "approved": true,
+        "stage": 3,
+        "caseText": "A sleep diary shows inconsistent sleep timing and two-hour naps late in the day. The client wants to improve nighttime rest."
+      },
+      {
+        "id": "ha-e4-case-3-4",
+        "topic": "Complementary and Holistic Care",
+        "subtopic": "Mind-body teaching",
+        "type": "mcq",
+        "stem": "Which coaching response is best?",
+        "correct": "o3",
+        "options": [
+          {
+            "id": "o2",
+            "text": "Hold the breath until all anxiety stops"
+          },
+          {
+            "id": "o3",
+            "text": "Gently return attention to the breath"
+          },
+          {
+            "id": "o1",
+            "text": "Keep attention on the worry until it disappears"
+          },
+          {
+            "id": "o0",
+            "text": "Stop the method permanently after a distraction"
+          }
+        ],
+        "rationale": "Focused attention can be practiced without treating distraction as failure.",
+        "optionRationales": {
+          "o3": "Focused attention can be practiced without treating distraction as failure.",
+          "o1": "This changes the intended focus.",
+          "o0": "One attempt does not establish failure.",
+          "o2": "This is not the stated meditation method."
+        },
+        "source": {
+          "name": "Kudzma chapter 14 Complementary, integrativem and alternative strategies.pdf",
+          "path": "References/Assessment/Exams/Exam%204/Kudzma%20chapter%2014%20Complementary%2C%20integrativem%20and%20alternative%20strategies.pdf",
+          "page": 15,
+          "relatedSources": [
+            {
+              "name": "NURS 3120 Health Assessment and Promotion Exam 4 Worksheet Answer Key Updated.pdf",
+              "path": "References/Assessment/Exams/Exam%204/NURS%203120%20Health%20Assessment%20and%20Promotion%20Exam%204%20Worksheet%20Answer%20Key%20Updated.pdf",
+              "page": 18
+            }
+          ]
+        },
+        "approved": true,
+        "stage": 4,
+        "caseText": "The client chooses breath meditation but reports distracting thoughts during the first attempt."
+      },
+      {
+        "id": "ha-e4-case-3-5",
+        "topic": "Physical Activity",
+        "subtopic": "Physical activity nursing care",
+        "type": "sata",
+        "stem": "Which findings support effective health-promotion progress? Select all that apply.",
+        "correct": [
+          "o0",
+          "o4",
+          "o3"
+        ],
+        "options": [
+          {
+            "id": "o2",
+            "text": "The nurse must replace the plan because it differs from a standard schedule"
+          },
+          {
+            "id": "o0",
+            "text": "The changes fit the client's routine"
+          },
+          {
+            "id": "o1",
+            "text": "All future stress must be absent before progress counts"
+          },
+          {
+            "id": "o4",
+            "text": "The client reports better daytime function"
+          },
+          {
+            "id": "o3",
+            "text": "The client uses chosen strategies despite remaining stress"
+          }
+        ],
+        "rationale": "Feasibility supports continuation. Function is a meaningful outcome. Coping need not remove all external stressors.",
+        "optionRationales": {
+          "o0": "Feasibility supports continuation.",
+          "o4": "Function is a meaningful outcome.",
+          "o3": "Coping need not remove all external stressors.",
+          "o1": "This is not a realistic requirement.",
+          "o2": "An effective individualized plan can be appropriate."
+        },
+        "source": {
+          "name": "Kudzma 11 and 12 combined.pdf",
+          "path": "References/Assessment/Exams/Exam%204/Kudzma%2011%20and%2012%20combined.pdf",
+          "page": 28,
+          "relatedSources": [
+            {
+              "name": "NURS 3120 Health Assessment and Promotion Exam 4 Worksheet Answer Key Updated.pdf",
+              "path": "References/Assessment/Exams/Exam%204/NURS%203120%20Health%20Assessment%20and%20Promotion%20Exam%204%20Worksheet%20Answer%20Key%20Updated.pdf",
+              "page": 17
+            }
+          ]
+        },
+        "approved": true,
+        "stage": 5,
+        "caseText": "At follow-up, the client reports taking brief enjoyable walks, reducing late caffeine, and feeling more rested. Some work stress remains."
+      }
+    ]
+  }
+]
