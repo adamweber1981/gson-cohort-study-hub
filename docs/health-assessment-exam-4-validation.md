@@ -80,4 +80,6 @@ Provider-order exhibits are counted separately from their response format. Under
 
 ## Live verification
 
-Pending the development deployment. Refresh clears an active attempt under the existing engine behavior; setup discloses this limit.
+Live Render verification passed: a complete 50-question standard attempt displayed 41 MC and nine alternate-format interactions, with one linked family case. Results review retained 50 answers/rationales, five family-case contexts, and three provider-order exhibits. All three standalone cases completed with five-question review. Custom practice displayed 365 eligible items, changed to 355 after excluding one 10-question subsection, rejected 366 and fractional counts, and completed a one-question attempt. Keyboard launch/radio submission and Select N caps (including count five) were exercised. The original slide-and-notes PDF opened on the requested page in the in-exam viewer. All 12 PDFs returned valid PDF bytes, and live bank/case JSON matched the validated files. The hub entry launched the correct exam.
+
+A physical phone/resized mobile viewport was not available for the final check; mobile interaction remains unverified. Refresh clears an active attempt under the existing engine behavior; setup discloses this limit.

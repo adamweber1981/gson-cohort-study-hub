@@ -9,16 +9,16 @@ for(const q of all){
  const e=ExamCore.create({...bank,blueprint:undefined,questions:[q]});e.begin();assert(e.submit(key(q)));assert.equal(e.score().percent,100);assert.equal(e.review().length,1);
  if(q.type==='select-n'){const e=ExamCore.create({...bank,blueprint:undefined,questions:[q]});e.begin();assert.throws(()=>e.submit(q.correct.slice(1)));}
 }
-const draws=new Set();for(let i=0;i<100;i++){
+const draws=new Set(),caseVariants=new Set();for(let i=0;i<100;i++){
  const e=ExamCore.create(bank);e.begin();const qs=e.questions;assert.equal(qs.length,50);assert.equal(new Set(qs.map(q=>q.id)).size,50);const types={};qs.forEach(q=>types[cat(q)]=(types[cat(q)]||0)+1);for(const[t,r]of Object.entries(bank.blueprint.types))assert.equal(types[t],r.min);
  assert.equal(types.mcq,41);assert.equal(qs.filter(q=>q.type!=='mcq').length,9);
  for(const[t,subs]of Object.entries(bank.blueprint.subtopics))for(const[s,n]of Object.entries(subs))assert.equal(qs.filter(q=>q.topic===t&&q.subtopic===s).length,n);
- const embedded=qs.filter(q=>q.caseId?.startsWith('ha4-standard-family'));assert.equal(embedded.length,5);assert.deepEqual(embedded.map(q=>q.stage),[1,2,3,4,5]);const p=qs.findIndex(q=>q.caseId?.startsWith('ha4-standard-family'));assert(qs.slice(p,p+5).every(q=>q.caseId?.startsWith('ha4-standard-family')));draws.add(qs.map(q=>q.id).join(','));
-}assert.equal(draws.size,100);
+ const embedded=qs.filter(q=>q.caseId?.startsWith('ha4-standard-family'));assert.equal(embedded.length,5);caseVariants.add(embedded[0].caseId);assert.deepEqual(embedded.map(q=>q.stage),[1,2,3,4,5]);const p=qs.findIndex(q=>q.caseId?.startsWith('ha4-standard-family'));assert(qs.slice(p,p+5).every(q=>q.caseId?.startsWith('ha4-standard-family')));draws.add(qs.map(q=>q.id).join(','));
+}assert.equal(draws.size,100);assert.equal(caseVariants.size,3);
 const selections=Object.keys(bank.blueprint.topics).map(topic=>({topic,subtopics:null}));assert.equal(ExamCore.customPool(bank,selections).length,365);
 for(const n of [1,365]){const e=ExamCore.create(bank);e.begin({selections,count:n});assert.equal(e.total,n);for(let j=0;j<n;j++){e.submit(key(e.current()));if(j<n-1)e.next()}assert.equal(e.score().percent,100);assert.equal(e.review().length,n);if(n===365){for(const c of bank.blueprint.embeddedCase.cases)assert.deepEqual(e.questions.filter(q=>q.caseId===c.id).map(q=>q.stage),[1,2,3,4,5]);}}
 for(const n of [0,-1,1.5,366])assert.throws(()=>ExamCore.create(bank).begin({selections,count:n}));
 for(const[topic,subs]of Object.entries(bank.blueprint.selectionSubtopics))for(const[s,n]of Object.entries(subs)){assert(n>=10&&n<=12);assert.equal(ExamCore.customPool(bank,[{topic,subtopics:[s]}]).length,n)}
 for(const c of cases)for(let run=0;run<10;run++){const e=ExamCore.create(bank);e.begin({caseStudy:c});assert.equal(e.total,5);assert.deepEqual(e.questions.map(q=>q.stage),[1,2,3,4,5]);for(let j=0;j<5;j++){e.submit(key(e.current()));if(j<4)e.next()}assert.equal(e.score().percent,100);assert.equal(e.review().length,5)}
 assert.throws(()=>ExamBlueprint.assemble(bank.questions.filter(q=>q.id!==bank.blueprint.embeddedCase.cases[0].questionIds[0]),bank.blueprint));
-console.log(JSON.stringify({validatedQuestions:all.length,mainBank:bank.questions.length,standardDraws:100,uniqueDraws:draws.size,mcPerStandard:41,alternatePerStandard:9,embeddedCaseLength:5,standaloneCaseRuns:30,customRange:'1–365',imageQuestions:0},null,2));
+console.log(JSON.stringify({validatedQuestions:all.length,mainBank:bank.questions.length,standardDraws:100,uniqueDraws:draws.size,mcPerStandard:41,alternatePerStandard:9,embeddedCaseLength:5,embeddedVariantsObserved:caseVariants.size,standaloneCaseRuns:30,customRange:'1–365',imageQuestions:0},null,2));
