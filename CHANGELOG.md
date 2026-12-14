@@ -1,3 +1,11 @@
+# December 14, 2026 — Health Assessment Exam 4
+
+- Added 365 shared-bank questions across all 36 blueprint rows, with 10–12 questions per selectable subsection.
+- Standard attempts preserve 41 MC, nine alternate formats, exact topic quotas, and one of three linked five-question family cases; no pictures.
+- Added three separate five-question cases with immediate feedback, option rationales, original PDF page links, and custom practice from 1 through the eligible count.
+- Added embedded-case blueprint assembly and ordered linked-case review/custom behavior, with regression checks for existing exams.
+- Reused the 12 already uploaded source PDFs and documented coverage, source conflicts, and validation.
+
 # December 11, 2026 — Pharmacology Exam 5
 
 - Added a 272-question bank across 28 selectable prototypes, with the two-question calcium/vitamin D source limitation disclosed.

@@ -2,6 +2,34 @@
 (function(root){
  function shuffle(items,random=Math.random){const a=[...items];for(let i=a.length-1;i>0;i--){const j=Math.floor(random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
  function assemble(questions,blueprint,random=Math.random){
+  if(blueprint?.embeddedCase){
+   const variants=blueprint.embeddedCase.cases||[blueprint.embeddedCase];
+   for(const variant of variants){if(!variant.id||!Array.isArray(variant.questionIds)||variant.questionIds.some(id=>!questions.some(q=>q.id===id&&q.approved===true)))throw Error("Invalid embedded case bundle");}
+   const spec=shuffle(variants,random)[0],ids=spec.questionIds;
+   if(!Array.isArray(ids)||!ids.length||new Set(ids).size!==ids.length)throw Error("Invalid embedded case IDs");
+   const selected=ids.map(id=>questions.find(q=>q.id===id&&q.approved===true));
+   if(selected.some(q=>!q)||selected.some(q=>q.caseId!==spec.id))throw Error("Missing embedded case question");
+   if(selected.some((q,i)=>q.stage!==i+1))throw Error("Invalid embedded case sequence");
+   const remaining={...blueprint,total:blueprint.total-selected.length,topics:{...blueprint.topics},subtopics:Object.fromEntries(Object.entries(blueprint.subtopics||{}).map(([t,v])=>[t,{...v}])),types:Object.fromEntries(Object.entries(blueprint.types||{}).map(([t,v])=>[t,{...v}]))};
+   delete remaining.embeddedCase;
+   const counts={};
+   for(const q of selected){
+    if(!Object.hasOwn(remaining.topics,q.topic))throw Error("Embedded case topic absent from blueprint");
+    remaining.topics[q.topic]--;
+    if(remaining.subtopics[q.topic]){
+     if(!Object.hasOwn(remaining.subtopics[q.topic],q.subtopic))throw Error("Embedded case subsection absent from blueprint");
+     remaining.subtopics[q.topic][q.subtopic]--;
+    }
+    const category=q.exhibit&&Object.hasOwn(remaining.types,"provider-order")?"provider-order":q.type;
+    counts[category]=(counts[category]||0)+1;
+   }
+   for(const [type,n] of Object.entries(counts))if(remaining.types[type]){
+    const rule=remaining.types[type];rule.min=Math.max(0,(rule.min||0)-n);rule.max=(rule.max??blueprint.total)-n;
+    if(rule.max<0)throw Error("Embedded case exceeds format quota");
+   }
+   const idSet=new Set(variants.flatMap(v=>v.questionIds)),rest=assemble(questions.filter(q=>!idSet.has(q.id)),remaining,random);
+   return [...selected,...rest];
+  }
   if(blueprint?.mixedExtra){
    const extra=blueprint.mixedExtra,baseTotal=blueprint.baseTotal;
    if(!Number.isInteger(extra)||extra<1||!Number.isInteger(baseTotal)||baseTotal+extra!==blueprint.total)throw Error("Invalid mixed allocation");
